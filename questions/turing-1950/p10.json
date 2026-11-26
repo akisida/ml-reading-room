@@ -1,0 +1,176 @@
+{
+ "n": 10,
+ "title": "The Mathematical Objection",
+ "minutes": 20,
+ "note": "End of objection (2) and objection (3): limits of machines from mathematical logic.",
+ "fixes": [
+  [
+   "Godel's theorem ( 1931 )",
+   "Godel's theorem (1931)"
+  ],
+  [
+   "limitations to the Powers If any particular machine",
+   "limitations to the powers of any particular machine"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Turing thinks the \"Heads in the Sand\" objection needs a detailed refutation.",
+     "a": "FALSE",
+     "ev": [
+      "I do not think that this argument is sufficiently substantial to require refutation"
+     ],
+     "ex": "Аргумент «недостаточно серьёзен, чтобы его опровергать». Вместо опровержения Тьюринг иронично предлагает «утешение»."
+    },
+    {
+     "q": "Gödel's theorem was published before Turing's own result on machines.",
+     "a": "TRUE",
+     "ev": [
+      "Godel's theorem (1931)",
+      "Turing (1937)"
+     ],
+     "ex": "1931 раньше 1937. Даты в скобках — это ссылки на публикации."
+    },
+    {
+     "q": "Turing's own result is the most convenient one to use because it deals directly with machines.",
+     "a": "TRUE",
+     "ev": [
+      "The latter result is the most convenient to consider, since it refers directly to machines"
+     ],
+     "ex": "the latter = последний из названных, то есть Turing (1937). Для теоремы Гёделя пришлось бы сначала описывать логические системы через машины."
+    },
+    {
+     "q": "A question that one machine cannot answer cannot be answered by any other machine.",
+     "a": "FALSE",
+     "ev": [
+      "questions which cannot be answered by one machine may be satisfactorily answered by another"
+     ],
+     "ex": "Прямо противоречит тексту: другая машина может ответить."
+    },
+    {
+     "q": "Church's result was more widely accepted than Gödel's at the time.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Church упомянут только в списке похожих результатов. Об их признании ничего не сказано."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "match",
+   "instructions": "Look at the following statements and the list of people below. Match each statement with the correct people, A, B or C.",
+   "options": [
+    {
+     "k": "A",
+     "t": "Turing"
+    },
+    {
+     "k": "B",
+     "t": "supporters of the mathematical objection"
+    },
+    {
+     "k": "C",
+     "t": "both Turing and the supporters"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Machines have a weakness that the human intellect does not share.",
+     "a": "B",
+     "ev": [
+      "it is argued that it proves a disability of machines to which the human intellect is not subject"
+     ],
+     "ex": "«it is argued» — это позиция сторонников возражения. Тьюринг отвечает, что это лишь утверждается без доказательства."
+    },
+    {
+     "q": "Any particular machine has limits to what it can do.",
+     "a": "C",
+     "ev": [
+      "it is established that there are limitations to the powers of any particular machine"
+     ],
+     "ex": "«it is established» — Тьюринг признаёт это доказанным, спор идёт только о людях."
+    },
+    {
+     "q": "People themselves often give wrong answers.",
+     "a": "A",
+     "ev": [
+      "We too often give wrong answers to questions ourselves"
+     ],
+     "ex": "Аргумент самого Тьюринга против «чувства превосходства»."
+    },
+    {
+     "q": "A man may be cleverer than one machine, while another machine may be cleverer than that man.",
+     "a": "A",
+     "ev": [
+      "there might be men cleverer than any given machine, but then again there might be other machines cleverer again"
+     ],
+     "ex": "Вывод Тьюринга: превосходство над одной машиной ничего не говорит о машинах вообще."
+    }
+   ]
+  },
+  {
+   "title": "Questions 10–11",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "The machine in Turing's result is essentially a digital computer with ______.",
+     "a": "infinite capacity",
+     "ev": [
+      "a digital computer with an infinite capacity"
+     ],
+     "ex": "«an infinite capacity» — три слова, поэтому без артикля."
+    },
+    {
+     "q": "Turing's own result is the easiest to use because, unlike the others, it refers directly to ______.",
+     "a": "machines",
+     "ev": [
+      "since it refers directly to machines"
+     ],
+     "ex": "«The latter result is the most convenient to consider, since it refers directly to machines». Ловушка: рядом есть «logical systems», но к ним относятся другие результаты, например теорема Гёделя."
+    }
+   ]
+  },
+  {
+   "title": "Questions 12–13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "What does Turing say about the feeling of superiority people have when a machine gives a wrong answer?",
+     "a": "B",
+     "ev": [
+      "It is no doubt quite genuine, but I do not think too much importance should be attached to it"
+     ],
+     "ex": "genuine = настоящий, но «too much importance should not be attached». Ловушка A: он прямо спрашивает «Is this feeling illusory?» и отвечает, что чувство настоящее.",
+     "opts": [
+      "It is an illusion.",
+      "It is real but should not be taken too seriously.",
+      "It proves that humans are superior to machines.",
+      "It applies to all machines at the same time."
+     ]
+    },
+    {
+     "q": "Why can this sense of triumph not be applied to machines in general?",
+     "a": "C",
+     "ev": [
+      "our superiority can only be felt on such an occasion in relation to the one machine over which we have scored our petty triumph"
+     ],
+     "ex": "«only... in relation to the one machine»; «no question of triumphing simultaneously over all machines».",
+     "opts": [
+      "because machines never give wrong answers",
+      "because humans are too slow to test many machines",
+      "because it only concerns the single machine that failed",
+      "because the questions are too difficult for humans"
+     ]
+    }
+   ]
+  }
+ ]
+}

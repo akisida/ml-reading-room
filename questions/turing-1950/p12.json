@@ -1,0 +1,180 @@
+{
+ "n": 12,
+ "title": "Arguments from Various Disabilities",
+ "minutes": 20,
+ "note": "End of the viva voce, end of objection (4), and objection (5): \"you will never be able to make one do X\".",
+ "fixes": [
+  [
+   "And so on, What would",
+   "And so on. What would"
+  ],
+  [
+   "in this connexion I offer",
+   "in this connexion. I offer"
+  ],
+  [
+   "in the present discussion,)",
+   "in the present discussion.)"
+  ],
+  [
+   "avoiding it, f should say",
+   "avoiding it, I should say"
+  ],
+  [
+   "(as most English 'Children do)",
+   "(as most English children do)"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "The witness agrees that Christmas would be a suitable comparison.",
+     "a": "FALSE",
+     "ev": [
+      "By a winter's day one means a typical winter's day, rather than a special one like Christmas."
+     ],
+     "ex": "Свидетель возражает: имеется в виду типичный зимний день, а не особый, как Рождество."
+    },
+    {
+     "q": "Turing is sure that Jefferson would call the machine's answers \"merely artificially signalling\".",
+     "a": "FALSE",
+     "ev": [
+      "I do not know whether he would regard the machine as \"merely artificially signalling\" these answers"
+     ],
+     "ex": "«I do not know» противоречит «is sure»."
+    },
+    {
+     "q": "People who list things machines will never do usually give no evidence for their claims.",
+     "a": "TRUE",
+     "ev": [
+      "No support is usually offered for these statements."
+     ],
+     "ex": "support = evidence; usually = usually."
+    },
+    {
+     "q": "Turing thinks the mysteries of consciousness must be solved before the main question of the paper can be answered.",
+     "a": "FALSE",
+     "ev": [
+      "I do not think these mysteries necessarily need to be solved before we can answer the question"
+     ],
+     "ex": "Ловушка: Тьюринг признаёт, что тайна сознания есть («I do not wish to give the impression that I think there is no mystery»), но решать её для ответа не обязательно."
+    },
+    {
+     "q": "Turing has tested whether machines can enjoy strawberries and cream.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Клубника со сливками есть только в списке «X». Об опытах ничего не сказано."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {
+     "q": "Turing thinks claims about machines' disabilities are mostly based on the principle of scientific ______.",
+     "a": "induction",
+     "ev": [
+      "founded on the principle of scientific induction"
+     ],
+     "ex": "induction = индукция: общий вывод из многих частных наблюдений."
+    },
+    {
+     "q": "Having seen thousands of machines, a person concludes, for example, that they are ______ and built for very limited purposes.",
+     "a": "ugly",
+     "ev": [
+      "They are ugly, each is designed for a very limited purpose"
+     ],
+     "ex": "Первый вывод из списка."
+    },
+    {
+     "q": "Many of these limitations are linked to the very small storage ______ of most machines.",
+     "a": "capacity",
+     "ev": [
+      "associated with the very small storage capacity of most machines"
+     ],
+     "ex": "storage capacity = объём памяти."
+    },
+    {
+     "q": "Such applications of the principle are mostly ______.",
+     "a": "unconscious",
+     "ev": [
+      "These applications of the principle are of course largely unconscious."
+     ],
+     "ex": "largely = mostly."
+    }
+   ]
+  },
+  {
+   "title": "Questions 10–11",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "What kind of device does Turing think Jefferson's phrase \"an easy contrivance\" refers to?",
+     "a": "A",
+     "ev": [
+      "the inclusion in the machine of a record of someone reading a sonnet"
+     ],
+     "ex": "contrivance = приспособление, уловка. Речь о записи чужого чтения, а не о настоящих ответах.",
+     "opts": [
+      "a machine that plays a recording of a person reading a poem",
+      "a machine that writes original sonnets",
+      "a person pretending to be a machine",
+      "a typewriter used by a poet"
+     ]
+    },
+    {
+     "q": "Why does Turing mention English children who decide that everybody speaks English?",
+     "a": "C",
+     "ev": [
+      "A very large part of space-time must be investigated, if reliable results are to be obtained."
+     ],
+     "ex": "Вывод из слишком узкой выборки ошибочен. В ML это проблема нерепрезентативных данных и плохой обобщающей способности модели.",
+     "opts": [
+      "to criticise the teaching of French in England",
+      "to show that children learn languages easily",
+      "to show that induction from too little evidence leads to false conclusions",
+      "to prove that scientific induction is useless"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions 12–13",
+   "kind": "short",
+   "limit": 3,
+   "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "Which child does Turing give as an example of someone applying scientific induction?",
+     "a": "a burnt child",
+     "ev": [
+      "When a burnt child fears the fire"
+     ],
+     "ex": "«a burnt child fears the fire» — английская поговорка, аналог «обжёгшись на молоке, дуют на воду».",
+     "alt": [
+      "burnt child"
+     ]
+    },
+    {
+     "q": "Rather than being forced into which position would most supporters of the argument from consciousness abandon it?",
+     "a": "the solipsist position",
+     "ev": [
+      "could be persuaded to abandon it rather than be forced into the solipsist position"
+     ],
+     "ex": "«rather than be forced into the solipsist position».",
+     "alt": [
+      "solipsist position"
+     ]
+    }
+   ]
+  }
+ ]
+}

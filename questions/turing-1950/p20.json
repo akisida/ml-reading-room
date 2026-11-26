@@ -1,0 +1,79 @@
+{
+ "n": 20,
+ "title": "Rewards, Punishments and Built-in Logic",
+ "note": "From \"We normally associate punishments and rewards...\" to \"Do not go too near the edge.\"",
+ "minutes": 20,
+ "fixes": [["machine, I have done", "machine. I have done"], ["built in.\"'", "built in.\""]],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "A machine that learns from reward and punishment signals would need to have feelings.", "a": "NO",
+     "ev": ["These definitions do not presuppose any feelings on the part of the machine"],
+     "ex": "do not presuppose = не предполагают. Сигнал награды — просто число, которое меняет вероятность действий. Так устроено обучение с подкреплением (reinforcement learning)."},
+    {"q": "Turing regards his own experiment with a child machine as a real success.", "a": "NO",
+     "ev": ["the teaching method was too unorthodox for the experiment to be considered really successful"],
+     "ex": "Он кое-чему научил машину (succeeded in teaching it a few things), но метод был слишком необычным, чтобы считать опыт по-настоящему успешным. Ловушка: слово succeeded в тексте есть."},
+    {"q": "Rewards and punishments on their own are enough to educate a machine.", "a": "NO",
+     "ev": ["The use of punishments and rewards can at best be a part of the teaching process."],
+     "ex": "at best a part = в лучшем случае лишь часть. Нужны и другие, «бесстрастные» каналы связи."},
+    {"q": "Teaching a machine to obey orders in a symbolic language would greatly reduce the number of rewards and punishments needed.", "a": "YES",
+     "ev": ["The use of this language will diminish greatly the number of punishments and rewards required."],
+     "ex": "diminish greatly = greatly reduce. Сегодня похоже работают языковые инструкции: модель учат следовать текстовым указаниям, а не только наградам."},
+    {"q": "Most researchers prefer to build a complete system of logical inference into the child machine.", "a": "NOT GIVEN",
+     "ev": ["Opinions may vary as to the complexity which is suitable in the child machine."],
+     "ex": "Сказано лишь, что мнения расходятся, и описаны два варианта. О большинстве исследователей ничего нет. Ловушка: слово most."}
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the notes. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "Events shortly before a ______ become less likely to be repeated.", "a": "punishment signal", "alt": ["punishment"],
+     "ev": ["events which shortly preceded the occurrence of a punishment signal are unlikely to be repeated"],
+     "ex": "«a punishment signal». Засчитывается и одно слово punishment."},
+    {"q": "Without other channels, the information reaching the pupil cannot exceed the total number of rewards and ______.", "a": "punishments",
+     "ev": ["does not exceed the total number of rewards and punishments applied"],
+     "ex": "Ключевая мысль: награда несёт очень мало информации. Поэтому чистое обучение с подкреплением такое медленное."},
+    {"q": "Discovering a poem through a \"______\" technique would be very painful if each wrong guess meant a blow.", "a": "Twenty Questions",
+     "ev": ["a \"Twenty Questions\" technique"],
+     "ex": "«Twenty Questions» — игра, где угадывают загаданное вопросами с ответом да/нет. Каждый ответ даёт всего 1 бит информации."},
+    {"q": "Other channels of communication, which Turing calls ______, are also necessary.", "a": "unemotional",
+     "ev": ["It is necessary therefore to have some other \"unemotional\" channels of communication."],
+     "ex": "unemotional = без наград и наказаний, просто передача информации, как обучение на размеченных примерах (supervised learning)."}
+   ]
+  },
+  {
+   "title": "Questions 10–13",
+   "kind": "match",
+   "instructions": "Complete each sentence with the correct ending, A–G.",
+   "options": [
+    {"k": "A", "t": "definitions and propositions."},
+    {"k": "B", "t": "the appropriate action takes place automatically."},
+    {"k": "C", "t": "need not satisfy the most demanding logicians."},
+    {"k": "D", "t": "can work like a warning not to go too near a cliff edge."},
+    {"k": "E", "t": "must include a strict hierarchy of types."},
+    {"k": "F", "t": "statements given only by the teacher."},
+    {"k": "G", "t": "cause the machine to stop working."}
+   ],
+   "questions": [
+    {"q": "If logical inference is built in, the machine's store would be largely occupied with", "a": "A",
+     "ev": ["the store would be largely occupied with definitions and propositions"],
+     "ex": "Почти дословно. F — ловушка: «statements given by an authority» — лишь один из видов утверждений."},
+    {"q": "As soon as an imperative is classed as \"well established\",", "a": "B",
+     "ev": ["as soon as an imperative is classed as \"well established\" the appropriate action automatically takes place"],
+     "ex": "Это пример с «Do your homework now»: как только приказ признан установленным фактом, действие запускается само."},
+    {"q": "The processes of inference used by the machine", "a": "C",
+     "ev": ["The processes of inference used by the machine need not be such as would satisfy the most exacting logicians."],
+     "ex": "exacting = demanding, требовательный. E противоречит тексту: «There might for instance be no hierarchy of types»."},
+    {"q": "Imperatives such as \"Do not use a class unless it is a subclass of one which has been mentioned by teacher\"", "a": "D",
+     "ev": ["can have a similar effect to \"Do not go too near the edge.\""],
+     "ex": "Такие правила защищают от логических ошибок так же, как совет не подходить к краю обрыва защищает от падения, хотя забора нет (unfenced cliffs)."}
+   ]
+  }
+ ]
+}

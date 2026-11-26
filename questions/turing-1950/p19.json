@@ -1,0 +1,92 @@
+{
+ "n": 19,
+ "title": "The Child Machine",
+ "note": "From \"In the process of trying to imitate an adult human mind...\" to the example of Helen Keller.",
+ "minutes": 20,
+ "fixes": [["should he able", "should be able"]],
+ "groups": [
+  {
+   "title": "Questions 1–3",
+   "kind": "match",
+   "instructions": "Turing compares the process of developing a child machine with evolution. Match each item (1–3) with its equivalent in evolution, A–E.",
+   "options": [
+    {"k": "A", "t": "hereditary material"},
+    {"k": "B", "t": "mutation"},
+    {"k": "C", "t": "natural selection"},
+    {"k": "D", "t": "the adult brain"},
+    {"k": "E", "t": "education"}
+   ],
+   "questions": [
+    {"q": "the structure of the child machine", "a": "A",
+     "ev": ["Structure of the child machine = hereditary material"],
+     "ex": "Структура машины соответствует наследственному материалу. D и E — слова из текста, но в списке соответствий их нет."},
+    {"q": "changes made to the child machine", "a": "B",
+     "ev": ["Changes of the child machine = mutation"],
+     "ex": "Изменения машины соответствуют мутациям. Сегодня это похоже на эволюционные алгоритмы и поиск архитектур нейросетей (neural architecture search)."},
+    {"q": "the judgment of the experimenter", "a": "C",
+     "ev": ["Natural selection = judgment of the experimenter"],
+     "ex": "Отбор делает экспериментатор: он решает, какая машина учится лучше. В современном ML ту же роль играет оценка на валидационной выборке."}
+   ]
+  },
+  {
+   "title": "Questions 4–8",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {"q": "Turing believes that programming a simulation of the adult mind directly is the better approach.", "a": "FALSE",
+     "ev": ["Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's?"],
+     "ex": "Тьюринг предлагает обратное: моделировать ум ребёнка и затем обучать его. По сути это идея современного ML: не прописывать знания вручную, а получать их обучением на данных."},
+    {"q": "Turing estimates that educating a child machine would take roughly as much work as educating a human child.", "a": "TRUE",
+     "ev": ["The amount of work in the education we can assume, as a first approximation, to be much the same as for the human child."],
+     "ex": "as a first approximation = в первом приближении, much the same = roughly as much. Это перефраз, а не точная цитата."},
+    {"q": "Turing expects that a good child machine will probably be found at the first attempt.", "a": "FALSE",
+     "ev": ["We cannot expect to find a good child machine at the first attempt."],
+     "ex": "Прямое противоречие: cannot expect. Нужно экспериментировать и сравнивать машины между собой."},
+    {"q": "Like evolution, the experimenter can only make random changes to the machine.", "a": "FALSE",
+     "ev": ["he is not restricted to random mutations"],
+     "ex": "Ловушка в слове «Like»: сравнение с эволюцией в тексте есть, но экспериментатор как раз не ограничен случайными мутациями. Он может найти причину слабости и исправить её целенаправленно."},
+    {"q": "Turing had already built a child machine that was equipped with eyes.", "a": "NOT GIVEN",
+     "ev": ["Possibly it might not have eyes."],
+     "ex": "Сказано только, что у машины, возможно, не будет глаз. О том, что Тьюринг уже что-то построил, на этой странице нет ни слова."}
+   ]
+  },
+  {
+   "title": "Questions 9–11",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {"q": "Turing suggests that a child's brain resembles a new ______ from a stationer's,", "a": "notebook",
+     "ev": ["something like a notebook as one buys it from the stationer's"],
+     "ex": "«like a notebook as one buys it from the stationer's» — тетрадь, только что купленная в канцелярском магазине."},
+    {"q": "...which contains very little ______ but many empty pages.", "a": "mechanism",
+     "ev": ["Rather little mechanism, and lots of blank sheets."],
+     "ex": "blank sheets = empty pages. Мало встроенного механизма и много места для записи. Похоже на нейросеть до обучения: архитектура задана, а знания появляются из данных."},
+    {"q": "He hopes that improving machines by experiment will be more ______ than natural evolution.", "a": "expeditious",
+     "ev": ["this process will be more expeditious than evolution"],
+     "ex": "expeditious = быстрый, оперативный. Полезное академическое слово. Синоним в тексте — speed it up."}
+   ]
+  },
+  {
+   "title": "Questions 12–13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "Why does Turing mention Helen Keller?", "a": "B",
+     "opts": ["to show that a learning machine must have eyes and legs",
+              "to show that education is possible if teacher and pupil can communicate in both directions",
+              "to argue that children with disabilities learn faster than other children",
+              "to give an example of a famous teacher"],
+     "ev": ["education can take place provided that communication in both directions between teacher and pupil can take place by some means or other"],
+     "ex": "Хелен Келлер была слепоглухой, но получила образование. Отсюда вывод: ноги и глаза не обязательны, нужен двусторонний канал связи. A — обратный смысл."},
+    {"q": "What does Turing say would happen if the machine were sent to school?", "a": "B",
+     "opts": ["It could not attend because it has no legs.",
+              "The other children would make fun of it too much.",
+              "The teachers would refuse to teach it.",
+              "It would learn faster than the other pupils."],
+     "ev": ["one could not send the creature to school without the other children making excessive fun of it"],
+     "ex": "make excessive fun of = чересчур смеяться над. Ловушка A: про ноги говорится раньше, в примере с ведром для угля, а не про школу."}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "n": 21,
+ "title": "Changing Rules and the Ignorant Teacher",
+ "note": "From \"The imperatives that can be obeyed by a machine that has no limbs...\" to \"...they could not be unlearnt.\"",
+ "minutes": 20,
+ "fixes": [
+  ["important amongst", "Important amongst"],
+  ["applied, For at each", "applied. For at each"],
+  ["make sense (if at all", "make sense of at all"],
+  ["order it to do,\"'", "order it to do,\""]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–2",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "According to Turing, the choice between alternative logical steps decides whether a reasoner is", "a": "B",
+     "opts": ["sound or fallacious.", "brilliant or poor.", "fast or slow.", "human or mechanical."],
+     "ev": ["These choices make the difference between a brilliant and a footling reasoner, not the difference between a sound and a fallacious one."],
+     "ex": "footling = никчёмный, слабый. Ловушка A: оба слова есть в тексте, но с отрицанием «not the difference between a sound and a fallacious one»."},
+    {"q": "How does Turing explain the apparent paradox of a learning machine?", "a": "B",
+     "opts": ["The teacher can rewrite the machine's basic rules of operation.",
+              "The rules that change are less fundamental ones with only temporary validity.",
+              "A learning machine has no fixed rules at all.",
+              "He admits that the paradox cannot be explained."],
+     "ev": ["the rules which get changed in the learning process are of a rather less pretentious kind, claiming only an ephemeral validity"],
+     "ex": "ephemeral = временный, less pretentious = скромнее. Аналогия с ML: код и архитектура модели неизменны, а меняются при обучении только веса."}
+   ]
+  },
+  {
+   "title": "Questions 3–8",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {"q": "All the imperatives that guide a learning machine must come from an authority.", "a": "FALSE",
+     "ev": ["Some of these may be \"given by authority,\" but others may be produced by the machine itself"],
+     "ex": "Ловушка в слове All: часть правил даётся извне, часть машина выводит сама."},
+    {"q": "A machine may produce some of its own rules by means of scientific induction.", "a": "TRUE",
+     "ev": ["others may be produced by the machine itself, e.g. by scientific induction"],
+     "ex": "Индукция — вывод общих правил из примеров. Ровно этим занимается машинное обучение."},
+    {"q": "The teacher of a learning machine will usually know exactly what is happening inside it.", "a": "FALSE",
+     "ev": ["its teacher will often be very largely ignorant of quite what is going on inside"],
+     "ex": "very largely ignorant = почти ничего не знает. Это проблема «чёрного ящика», которой сегодня занимается интерпретируемость (interpretability) нейросетей."},
+    {"q": "Turing first compared learning machines to the US Constitution in an earlier publication.", "a": "NOT GIVEN",
+     "ev": ["The reader may draw a parallel with the Constitution of the United States."],
+     "ex": "Конституция упомянута, но о прежних публикациях ничего не сказано. Если в утверждении есть детали, которых нет в тексте, ответ NOT GIVEN."},
+    {"q": "Keeping a clear picture of a machine's state during an ordinary computation is easy.", "a": "FALSE",
+     "ev": ["This object can only be achieved with a struggle."],
+     "ex": "with a struggle = с трудом. Противоречит easy."},
+    {"q": "Turing argues that a learnt process giving one hundred per cent certainty could not be unlearnt.", "a": "TRUE",
+     "ev": ["Processes that are learnt do not produce a hundred per cent certainty of result; if they did they could not be unlearnt."],
+     "ex": "Условие из второй половины предложения: if they did they could not be unlearnt. В ML похожая идея: модели выдают вероятности, а не полную уверенность, поэтому их можно дообучать."}
+   ]
+  },
+  {
+   "title": "Questions 9–10",
+   "kind": "short",
+   "limit": 3,
+   "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "Apart from random behaviour, what else should intelligent behaviour not lead to?", "a": "pointless repetitive loops", "alt": ["repetitive loops"],
+     "ev": ["which does not give rise to random behaviour, or to pointless repetitive loops"],
+     "ex": "give rise to = приводить к. Интеллект, по Тьюрингу, — небольшое отклонение от строгой дисциплины вычислений: ещё не хаос, но уже не зацикливание."},
+    {"q": "With which document does Turing suggest the reader compare a machine's changing rules?", "a": "Constitution", "alt": ["the Constitution"],
+     "ev": ["the Constitution of the United States"],
+     "ex": "«Constitution of the United States» — 5 слов, больше лимита, поэтому ответ Constitution. Аналогия: основной закон неизменен, но к нему принимают поправки."}
+   ]
+  },
+  {
+   "title": "Questions 11–13",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {"q": "Even if the teacher does not understand the machine's inner workings, he may still be able to ______ its behaviour to some extent.", "a": "predict",
+     "ev": ["he may still be able to some extent to predict his pupil's behavior"],
+     "ex": "Слово стоит в тексте после вставки «to some extent», поэтому его легко пропустить при поиске."},
+    {"q": "Intelligent behaviour probably involves a slight ______ from the completely disciplined behaviour of computation.", "a": "departure",
+     "ev": ["Intelligent behaviour presumably consists in a departure from the completely disciplined behaviour involved in computation"],
+     "ex": "departure from = отклонение от. В тексте «a rather slight one» стоит после слова, а в задании slight перенесено вперёд."},
+    {"q": "The view that a machine can only do what we know how to order it to do seems ______ in the light of this.", "a": "strange",
+     "ev": ["appears strange in face of this"],
+     "ex": "in face of this = in the light of this. Это ответ на возражение леди Лавлейс: обученная машина делает то, что учитель не программировал явно."}
+   ]
+  }
+ ]
+}

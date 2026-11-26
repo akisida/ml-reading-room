@@ -1,0 +1,159 @@
+{
+ "n": 1,
+ "title": "The Imitation Game",
+ "note": "From the start of the paper to \"...Can machines think?\"",
+ "minutes": 20,
+ "groups": [
+  {
+   "title": "Questions 1–6",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Turing regards the everyday use of words as a safe basis for defining \"machine\" and \"think\".",
+     "a": "FALSE",
+     "ev": [
+      "but this attitude is dangerous",
+      "But this is absurd"
+     ],
+     "ex": "Фраза «might be framed so as to reflect... the normal use» только вводит идею, а затем Тьюринг её отвергает: dangerous, absurd. Читай мысль до конца и ищи but, however, instead."
+    },
+    {
+     "q": "During the game, the interrogator is physically separated from both other players.",
+     "a": "TRUE",
+     "ev": [
+      "The interrogator stays in a room apart from the other two"
+     ],
+     "ex": "«stays in a room apart from the other two» = находится отдельно от обоих."
+    },
+    {
+     "q": "The role of interrogator must be taken by a man.",
+     "a": "FALSE",
+     "ev": [
+      "who may be of either sex"
+     ],
+     "ex": "«may be of either sex» = может быть любого пола. Это противоречит «must be a man»."
+    },
+    {
+     "q": "Turing had already tried out the game using a teleprinter.",
+     "a": "NOT GIVEN",
+     "ev": [
+      "The ideal arrangement is to have a teleprinter"
+     ],
+     "ex": "Телетайп назван «идеальным вариантом», но о проведённых опытах ничего не сказано."
+    },
+    {
+     "q": "The aims of player A and player B are in conflict.",
+     "a": "TRUE",
+     "ev": [
+      "try and cause C to make the wrong identification",
+      "The object of the game for the third player (B) is to help the interrogator"
+     ],
+     "ex": "A хочет, чтобы C ошибся, а B хочет помочь C. Цели противоположны. Ответ складывается из двух мест абзаца; object здесь значит «цель»."
+    },
+    {
+     "q": "In the version with a man and a woman, the interrogator is usually correct.",
+     "a": "NOT GIVEN",
+     "ev": [
+      "Will the interrogator decide wrongly as often"
+     ],
+     "ex": "Тьюринг только спрашивает, будет ли C ошибаться так же часто. Как часто он ошибается на самом деле, не сказано."
+    }
+   ]
+  },
+  {
+   "title": "Questions 7–10",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {
+     "q": "To ensure that a player's ______ does not assist the interrogator, replies should be given in writing",
+     "a": "voice",
+     "alt": [
+      "voices"
+     ],
+     "ev": [
+      "In order that tones of voice may not help the interrogator"
+     ],
+     "ex": "tones of voice → «voice»."
+    },
+    {
+     "q": "...and, preferably, be ______.",
+     "a": "typewritten",
+     "ev": [
+      "or better still, typewritten"
+     ],
+     "ex": "better still = preferably."
+    },
+    {
+     "q": "Ideally, a ______ would link the two rooms.",
+     "a": "teleprinter",
+     "ev": [
+      "The ideal arrangement is to have a teleprinter communicating between the two rooms"
+     ],
+     "ex": "ideal arrangement = ideally."
+    },
+    {
+     "q": "Another possibility is for an ______ to repeat what each side says.",
+     "a": "intermediary",
+     "ev": [
+      "repeated by an intermediary"
+     ],
+     "ex": "Alternatively = another possibility. Артикль «an» подсказывает, что слово начинается с гласной."
+    }
+   ]
+  },
+  {
+   "title": "Questions 11–12",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Why does Turing mention a Gallup poll?",
+     "a": "C",
+     "opts": [
+      "to recommend a way of collecting data",
+      "to report what the public believes about machines",
+      "to show that a certain approach leads to an unreasonable result",
+      "to compare two kinds of statistical survey"
+     ],
+     "ev": [
+      "But this is absurd"
+     ],
+     "ex": "absurd = unreasonable result. Для D нужны два вида опросов, а упомянут один."
+    },
+    {
+     "q": "What does Turing say about statements such as \"I am the woman\"?",
+     "a": "B",
+     "opts": [
+      "They are against the rules of the game.",
+      "They are ineffective because A can say similar things.",
+      "They are the best strategy available to B.",
+      "They are likely to confuse B."
+     ],
+     "ev": [
+      "but it will avail nothing as the man can make similar remarks"
+     ],
+     "ex": "avail nothing = ничего не даст. Лучшая стратегия для B — truthful answers, а такие фразы она лишь can add."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "short",
+   "limit": 1,
+   "instructions": "Choose ONE WORD ONLY from the passage.",
+   "questions": [
+    {
+     "q": "What physical feature is the subject of the example question put to X?",
+     "a": "hair",
+     "ev": [
+      "the length of his or her hair"
+     ],
+     "ex": "«the length of his or her hair»."
+    }
+   ]
+  }
+ ]
+}

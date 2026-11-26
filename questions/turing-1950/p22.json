@@ -1,0 +1,86 @@
+{
+ "n": 22,
+ "title": "Random Search and Where to Start",
+ "note": "From \"It is probably wise to include a random element...\" to the end of the paper.",
+ "minutes": 20,
+ "fixes": [["investigated first, Now", "investigated first. Now"]],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "match",
+   "instructions": "Look at the following statements (1–5) and the list of methods below. Match each statement with the correct method, A, B or C. You may use any letter more than once.",
+   "options": [
+    {"k": "A", "t": "the random method"},
+    {"k": "B", "t": "the systematic method"},
+    {"k": "C", "t": "both methods"}
+   ],
+   "questions": [
+    {"q": "It does not require a record of the values already tried.", "a": "A",
+     "ev": ["This method has the advantage that it is unnecessary to keep track of the values that have been tried"],
+     "ex": "«This method» относится к случайному выбору из предыдущего предложения. keep track of = вести учёт."},
+    {"q": "It may test the same value more than once.", "a": "A",
+     "ev": ["the disadvantage that one may try the same one twice"],
+     "ex": "Недостаток случайного метода, который неважен, если решений несколько."},
+    {"q": "It may waste effort on a large area that contains no solutions.", "a": "B",
+     "ev": ["The systematic method has the disadvantage that there may be an enormous block without any solutions in the region which has to be investigated first"],
+     "ex": "enormous block without any solutions = large area with no solutions. Этот аргумент через 60 лет подтвердили на практике: случайный поиск гиперпараметров часто лучше перебора по сетке (Bergstra, Bengio, 2012)."},
+    {"q": "It is used in the process of evolution.", "a": "A",
+     "ev": ["It should be noticed that it is used in the analogous process of evolution. But there the systematic method is not possible."],
+     "ex": "«it» = random method, а систематический метод в эволюции невозможен. Ловушка C: «both» здесь неверно."},
+    {"q": "It would test 51, then 52, and so on until a number worked.", "a": "B",
+     "ev": ["we might start at 51 then try 52 and go on until we got a number that worked"],
+     "ex": "Последовательный перебор — систематический метод. Кстати, ответ задачи — 81, потому что (8+1)² = 81."}
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "It is probably sensible to give a learning machine a random element.", "a": "YES",
+     "ev": ["It is probably wise to include a random element in a learning machine."],
+     "ex": "probably wise = probably sensible. Случайность есть и в современном обучении: случайная инициализация, стохастический градиентный спуск, исследование среды (exploration) в RL."},
+    {"q": "The random method is the better choice when a problem has only one solution.", "a": "NOT GIVEN",
+     "ev": ["Since there is probably a very large number of satisfactory solutions the random method seems to be better than the systematic."],
+     "ex": "Тьюринг хвалит случайный метод, когда решений много. Про задачу с одним решением он ничего не говорит. Ловушка: сделать вывод «от обратного»."},
+    {"q": "Turing is sure that chess is the best field for machines to begin with.", "a": "NO",
+     "ev": ["Again I do not know what the right answer is"],
+     "ex": "Шахматы предлагают «many people», а сам Тьюринг признаётся, что не знает ответа."},
+    {"q": "Turing believes that both the chess approach and the language-learning approach should be attempted.", "a": "YES",
+     "ev": ["but I think both approaches should be tried"],
+     "ex": "Обе линии в итоге сработали: шахматы — Deep Blue (1997) и AlphaZero, обучение языку — большие языковые модели."}
+   ]
+  },
+  {
+   "title": "Questions 10–12",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "Learning can be regarded as a search for behaviour that will satisfy the ______ or some other criterion.", "a": "teacher",
+     "ev": ["a search for a form of behaviour which will satisfy the teacher (or some other criterion)"],
+     "ex": "«Some other criterion» — по сути функция потерь (loss function). Обучение здесь описано как поиск."},
+    {"q": "One approach is to give the machine the best ______ that money can buy.", "a": "sense organs",
+     "ev": ["the best sense organs that money can buy"],
+     "ex": "sense organs = органы чувств, то есть камеры и микрофоны. Сегодня это мультимодальные модели."},
+    {"q": "The machine could then be taught to understand and speak ______.", "a": "English",
+     "ev": ["teach it to understand and speak English"],
+     "ex": "Ответ одним словом, с заглавной буквы. Регистр при проверке не важен."}
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "What does the final sentence of the paper suggest about Turing's attitude?", "a": "C",
+     "opts": ["He is pessimistic about the future of thinking machines.",
+              "He believes the main problems have already been solved.",
+              "He admits the limits of his foresight but sees much useful work to do.",
+              "He criticises other researchers for their lack of ambition."],
+     "ev": ["We can only see a short distance ahead, but we can see plenty there that needs to be done."],
+     "ex": "«only a short distance ahead» — скромность в прогнозах, «plenty that needs to be done» — оптимизм. В вопросах о позиции автора ищи ответ, который учитывает обе половины."}
+   ]
+  }
+ ]
+}

@@ -5,12 +5,13 @@
  "year": 1950,
  "venue": "Mind 59(236): 433–460",
  "about": "Тьюринг заменяет вопрос «может ли машина мыслить?» проверяемой игрой в имитацию и разбирает возражения. В конце статьи он предлагает учить машину как ребёнка, то есть описывает машинное обучение.",
+ "totalPages": 22,
  "pages": [
   {
    "n": 1,
    "title": "The Imitation Game",
-   "minutes": 20,
    "note": "From the start of the paper to \"...Can machines think?\"",
+   "minutes": 20,
    "text": [
     {
      "h": "1. The Imitation Game"
@@ -208,8 +209,8 @@
   {
    "n": 2,
    "title": "Critique of the New Problem",
-   "minutes": 20,
    "note": "Section 2, up to \"...troubled by this objection.\"",
+   "minutes": 20,
    "text": [
     {
      "h": "2. Critique of the New Problem"
@@ -415,8 +416,8 @@
   {
    "n": 3,
    "title": "The Machines Concerned in the Game",
-   "minutes": 20,
    "note": "From \"It might be urged...\" to the end of section 3.",
+   "minutes": 20,
    "text": [
     {
      "p": "It might be urged that when playing the \"imitation game\" the best strategy for the machine may possibly be something other than imitation of the behaviour of a man. This may be, but I think it is unlikely that there is any great effect of this kind. In any case there is no intention to investigate here the theory of the game, and it will be assumed that the best strategy is to try to provide answers that would naturally be given by a man."
@@ -594,6 +595,3800 @@
         "usually called an \"electronic computer\""
        ],
        "ex": "«usually called an \"electronic computer\" or \"digital computer\"».",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 4,
+   "title": "Digital Computers",
+   "note": "Section 4, from \"The idea behind digital computers...\" to \"...an instruction such as\"",
+   "minutes": 20,
+   "text": [
+    {
+     "h": "4. Digital Computers"
+    },
+    {
+     "p": "The idea behind digital computers may be explained by saying that these machines are intended to carry out any operations which could be done by a human computer. The human computer is supposed to be following fixed rules; he has no authority to deviate from them in any detail. We may suppose that these rules are supplied in a book, which is altered whenever he is put on to a new job. He has also an unlimited supply of paper on which he does his calculations. He may also do his multiplications and additions on a \"desk machine,\" but this is not important."
+    },
+    {
+     "p": "If we use the above explanation as a definition we shall be in danger of circularity of argument. We avoid this by giving an outline of the means by which the desired effect is achieved. A digital computer can usually be regarded as consisting of three parts:"
+    },
+    {
+     "p": "(i) Store."
+    },
+    {
+     "p": "(ii) Executive unit."
+    },
+    {
+     "p": "(iii) Control."
+    },
+    {
+     "p": "The store is a store of information, and corresponds to the human computer's paper, whether this is the paper on which he does his calculations or that on which his book of rules is printed. In so far as the human computer does calculations in his head a part of the store will correspond to his memory."
+    },
+    {
+     "p": "The executive unit is the part which carries out the various individual operations involved in a calculation. What these individual operations are will vary from machine to machine. Usually fairly lengthy operations can be done such as \"Multiply 3540675445 by 7076345687\" but in some machines only very simple ones such as \"Write down 0\" are possible."
+    },
+    {
+     "p": "We have mentioned that the \"book of rules\" supplied to the computer is replaced in the machine by a part of the store. It is then called the \"table of instructions.\" It is the duty of the control to see that these instructions are obeyed correctly and in the right order. The control is so constructed that this necessarily happens."
+    },
+    {
+     "p": "The information in the store is usually broken up into packets of moderately small size. In one machine, for instance, a packet might consist of ten decimal digits. Numbers are assigned to the parts of the store in which the various packets of information are stored, in some systematic manner. A typical instruction might say-"
+    },
+    {
+     "p": "\"Add the number stored in position 6809 to that in 4302 and put the result back into the latter storage position.\""
+    },
+    {
+     "p": "Needless to say it would not occur in the machine expressed in English. It would more likely be coded in a form such as 6809430217. Here 17 says which of various possible operations is to be performed on the two numbers. In this case the operation is that described above, viz., \"Add the number. . . .\" It will be noticed that the instruction takes up 10 digits and so forms one packet of information, very conveniently. The control will normally take the instructions to be obeyed in the order of the positions in which they are stored, but occasionally an instruction such as"
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "match",
+     "instructions": "Match each description with the correct part of a digital computer, A, B or C. You may use any letter more than once.",
+     "options": [
+      {
+       "k": "A",
+       "t": "the store"
+      },
+      {
+       "k": "B",
+       "t": "the executive unit"
+      },
+      {
+       "k": "C",
+       "t": "the control"
+      }
+     ],
+     "questions": [
+      {
+       "q": "It is the equivalent of the paper that a human computer uses.",
+       "a": "A",
+       "ev": [
+        "corresponds to the human computer's paper"
+       ],
+       "ex": "«corresponds to the human computer's paper» — store. Сюда относится и бумага для вычислений, и книга правил.",
+       "id": 1
+      },
+      {
+       "q": "It performs the separate operations that make up a calculation.",
+       "a": "B",
+       "ev": [
+        "The executive unit is the part which carries out the various individual operations involved in a calculation"
+       ],
+       "ex": "carries out the individual operations = performs the separate operations. Сегодня это называют АЛУ (арифметико-логическое устройство).",
+       "id": 2
+      },
+      {
+       "q": "It makes sure that instructions are carried out properly and in sequence.",
+       "a": "C",
+       "ev": [
+        "It is the duty of the control to see that these instructions are obeyed correctly and in the right order"
+       ],
+       "ex": "obeyed correctly and in the right order = carried out properly and in sequence. Это устройство управления.",
+       "id": 3
+      },
+      {
+       "q": "Part of it may be compared to a person's memory.",
+       "a": "A",
+       "ev": [
+        "a part of the store will correspond to his memory"
+       ],
+       "ex": "Store уже был ответом на вопрос 1. В matching буквы можно повторять, если инструкция это разрешает.",
+       "id": 4
+      },
+      {
+       "q": "What it can do differs from one machine to another.",
+       "a": "B",
+       "ev": [
+        "What these individual operations are will vary from machine to machine"
+       ],
+       "ex": "vary from machine to machine = differs from one machine to another. Сказано про операции executive unit, а не про control.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "A human computer may change the rules if he considers it necessary.",
+       "a": "FALSE",
+       "ev": [
+        "he has no authority to deviate from them in any detail"
+       ],
+       "ex": "no authority to deviate = не имеет права отступать от правил. Это прямо противоречит утверждению.",
+       "id": 6
+      },
+      {
+       "q": "The amount of paper available to a human computer is restricted.",
+       "a": "FALSE",
+       "ev": [
+        "He has also an unlimited supply of paper"
+       ],
+       "ex": "unlimited supply ≠ restricted. Неограниченная память — важная идеализация, как у машины Тьюринга с бесконечной лентой.",
+       "id": 7
+      },
+      {
+       "q": "Using a desk machine makes a human computer much faster.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Про desk machine сказано только «this is not important». Про скорость ничего нет. Ловушка: «not important» не значит «не ускоряет».",
+       "id": 8
+      },
+      {
+       "q": "Some machines are limited to extremely basic operations.",
+       "a": "TRUE",
+       "ev": [
+        "in some machines only very simple ones such as \"Write down 0\" are possible"
+       ],
+       "ex": "only very simple ones = limited to extremely basic operations.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Inside the machine, the human computer's book of rules becomes the \"table of ______\".",
+       "a": "instructions",
+       "ev": [
+        "It is then called the \"table of instructions.\""
+       ],
+       "ex": "«table of instructions» — по сути, программа в памяти. Это идея хранимой программы.",
+       "id": 10
+      },
+      {
+       "q": "Information in the store is divided into ______ of moderately small size.",
+       "a": "packets",
+       "ev": [
+        "broken up into packets of moderately small size"
+       ],
+       "ex": "broken up into = divided into. Сегодня такие пакеты называют машинными словами.",
+       "id": 11
+      },
+      {
+       "q": "In the coded instruction 6809430217, the number ______ shows which operation is to be performed.",
+       "a": "17",
+       "alt": [
+        "seventeen"
+       ],
+       "ev": [
+        "Here 17 says which of various possible operations is to be performed"
+       ],
+       "ex": "6809 и 4302 — адреса, а 17 — код операции (opcode).",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does Turing describe the parts of a digital computer instead of simply defining it as a machine that does what a human computer does?",
+       "a": "B",
+       "opts": [
+        "because human computers often make mistakes",
+        "to avoid a circular argument",
+        "because readers are unfamiliar with desk machines",
+        "to prove that computers work faster than people"
+       ],
+       "ev": [
+        "If we use the above explanation as a definition we shall be in danger of circularity of argument"
+       ],
+       "ex": "circularity of argument = круговое рассуждение. Определять компьютер через «человека-вычислителя» и наоборот было бы порочным кругом.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 5,
+   "title": "Instructions, Programming and Randomness",
+   "note": "Section 4, from \"Now obey the instruction...\" to \"...infinite capacity computers.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "\"Now obey the instruction stored in position 5606, and continue from there\""
+    },
+    {
+     "p": "may be encountered, or again"
+    },
+    {
+     "p": "\"If position 4505 contains 0 obey next the instruction stored in 6707, otherwise continue straight on.\""
+    },
+    {
+     "p": "Instructions of these latter types are very important because they make it possible for a sequence of operations to be repeated over and over again until some condition is fulfilled, but in doing so to obey, not fresh instructions on each repetition, but the same ones over and over again. To take a domestic analogy. Suppose Mother wants Tommy to call at the cobbler's every morning on his way to school to see if her shoes are done, she can ask him afresh every morning. Alternatively she can stick up a notice once and for all in the hall which he will see when he leaves for school and which tells him to call for the shoes, and also to destroy the notice when he comes back if he has the shoes with him."
+    },
+    {
+     "p": "The reader must accept it as a fact that digital computers can be constructed, and indeed have been constructed, according to the principles we have described, and that they can in fact mimic the actions of a human computer very closely."
+    },
+    {
+     "p": "The book of rules which we have described our human computer as using is of course a convenient fiction. Actual human computers really remember what they have got to do. If one wants to make a machine mimic the behaviour of the human computer in some complex operation one has to ask him how it is done, and then translate the answer into the form of an instruction table. Constructing instruction tables is usually described as \"programming.\" To \"programme a machine to carry out the operation A\" means to put the appropriate instruction table into the machine so that it will do A."
+    },
+    {
+     "p": "An interesting variant on the idea of a digital computer is a \"digital computer with a random element.\" These have instructions involving the throwing of a die or some equivalent electronic process; one such instruction might for instance be, \"Throw the die and put the resulting number into store 1000.\" Sometimes such a machine is described as having free will (though I would not use this phrase myself). It is not normally possible to determine from observing a machine whether it has a random element, for a similar effect can be produced by such devices as making the choices depend on the digits of the decimal for π."
+    },
+    {
+     "p": "Most actual digital computers have only a finite store. There is no theoretical difficulty in the idea of a computer with an unlimited store. Of course only a finite part can have been used at any one time. Likewise only a finite amount can have been constructed, but we can imagine more and more being added as required. Such computers have special theoretical interest and will be called infinite capacity computers."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Some instructions allow a sequence of operations to be ______ over and over again until a certain condition is met.",
+       "a": "repeated",
+       "ev": [
+        "to be repeated over and over again until some condition is fulfilled"
+       ],
+       "ex": "Это циклы и условные переходы. Без них программа не может повторять одни и те же инструкции.",
+       "id": 1
+      },
+      {
+       "q": "Turing explains this idea with the help of a ______ involving a mother and her son.",
+       "a": "domestic analogy",
+       "ev": [
+        "To take a domestic analogy."
+       ],
+       "ex": "domestic = бытовой, домашний. Ответ из двух слов укладывается в лимит.",
+       "id": 2
+      },
+      {
+       "q": "Instead of reminding Tommy every day, the mother could put up a ______ in the hall.",
+       "a": "notice",
+       "ev": [
+        "stick up a notice once and for all in the hall"
+       ],
+       "ex": "stick up = put up. Записка — это программа: её пишут один раз, а выполняют каждый день.",
+       "id": 3
+      },
+      {
+       "q": "Tommy should destroy it when he returns with the ______.",
+       "a": "shoes",
+       "ev": [
+        "to destroy the notice when he comes back if he has the shoes with him"
+       ],
+       "ex": "Это условие выхода из цикла: если ботинки у него, записку уничтожают.",
+       "id": 4
+      }
+     ]
+    },
+    {
+     "title": "Questions 5–8",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The book of rules is an accurate description of how real human computers work.",
+       "a": "NO",
+       "ev": [
+        "is of course a convenient fiction",
+        "Actual human computers really remember what they have got to do"
+       ],
+       "ex": "convenient fiction = удобный вымысел. Реальные вычислители помнят, что делать, а не читают книгу.",
+       "id": 5
+      },
+      {
+       "q": "To program a machine to copy a human task, one must first find out how a person does it.",
+       "a": "YES",
+       "ev": [
+        "one has to ask him how it is done, and then translate the answer into the form of an instruction table"
+       ],
+       "ex": "Сначала спросить человека, затем перевести ответ в таблицу инструкций. Интересно, что машинное обучение позже предложило другой путь: не спрашивать правила, а учиться на примерах.",
+       "id": 6
+      },
+      {
+       "q": "It is appropriate to describe a machine with a random element as having free will.",
+       "a": "NO",
+       "ev": [
+        "(though I would not use this phrase myself)"
+       ],
+       "ex": "Некоторые так говорят, но сам автор этого выражения не использовал бы. Ловушка: в вопросах YES/NO/NOT GIVEN важно мнение автора, а не то, что «иногда говорят».",
+       "id": 7
+      },
+      {
+       "q": "Machines with a random element are more useful than ordinary digital computers.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Машины со случайностью названы «interesting variant», но их полезность ни с чем не сравнивается.",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–10",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why is it usually impossible to tell by observation whether a machine has a random element?",
+       "a": "B",
+       "opts": [
+        "because the machine hides its instructions from the observer",
+        "because a similar effect can be produced by a fixed method, such as using the digits of π",
+        "because machines with a random element are very rare",
+        "because the random process is electronic and cannot be seen"
+       ],
+       "ev": [
+        "for a similar effect can be produced by such devices as making the choices depend on the digits of the decimal for π"
+       ],
+       "ex": "Цифры числа π выглядят случайными, хотя они полностью определены. Так работают и современные генераторы псевдослучайных чисел: random seed в PyTorch даёт «случайность», которую можно воспроизвести.",
+       "id": 9
+      },
+      {
+       "q": "What does the writer ask the reader to do?",
+       "a": "C",
+       "opts": [
+        "test a digital computer for himself",
+        "learn the principles of programming",
+        "accept that such computers exist and can closely imitate a human computer",
+        "compare digital computers with human memory"
+       ],
+       "ev": [
+        "The reader must accept it as a fact that digital computers can be constructed, and indeed have been constructed"
+       ],
+       "ex": "«must accept it as a fact» = принять как факт, без доказательств в статье. Упомянуто и что они «mimic the actions of a human computer very closely».",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–13",
+     "kind": "short",
+     "limit": 3,
+     "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "What is the usual name for constructing instruction tables?",
+       "a": "programming",
+       "ev": [
+        "Constructing instruction tables is usually described as \"programming.\""
+       ],
+       "ex": "В 1950 году слово «programming» было новым, поэтому Тьюринг берёт его в кавычки.",
+       "id": 11
+      },
+      {
+       "q": "What object is thrown in one example of a random instruction?",
+       "a": "die",
+       "alt": [
+        "the die",
+        "a die"
+       ],
+       "ev": [
+        "Throw the die"
+       ],
+       "ex": "die = игральная кость (мн. ч. dice).",
+       "id": 12
+      },
+      {
+       "q": "What does Turing call computers with an unlimited store?",
+       "a": "infinite capacity computers",
+       "alt": [
+        "infinite capacity"
+       ],
+       "ev": [
+        "will be called infinite capacity computers"
+       ],
+       "ex": "В скане опечатка «infinitive», правильно infinite. Такие машины интересны теоретически, а реальные всегда конечны.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 6,
+   "title": "Babbage and Discrete-State Machines",
+   "note": "End of section 4 and start of section 5, from \"The idea of a digital computer is an old one\" to \"...a finite number of possible states.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "The idea of a digital computer is an old one. Charles Babbage, Lucasian Professor of Mathematics at Cambridge from 1828 to 1839, planned such a machine, called the Analytical Engine, but it was never completed. Although Babbage had all the essential ideas, his machine was not at that time such a very attractive prospect. The speed which would have been available would be definitely faster than a human computer but something like 100 times slower than the Manchester machine, itself one of the slower of the modern machines. The storage was to be purely mechanical, using wheels and cards."
+    },
+    {
+     "p": "The fact that Babbage's Analytical Engine was to be entirely mechanical will help us to rid ourselves of a superstition. Importance is often attached to the fact that modern digital computers are electrical, and that the nervous system also is electrical. Since Babbage's machine was not electrical, and since all digital computers are in a sense equivalent, we see that this use of electricity cannot be of theoretical importance. Of course electricity usually comes in where fast signalling is concerned, so that it is not surprising that we find it in both these connections. In the nervous system chemical phenomena are at least as important as electrical. In certain computers the storage system is mainly acoustic. The feature of using electricity is thus seen to be only a very superficial similarity. If we wish to find such similarities we should look rather for mathematical analogies of function."
+    },
+    {
+     "h": "5. Universality of Digital Computers"
+    },
+    {
+     "p": "The digital computers considered in the last section may be classified amongst the \"discrete-state machines.\" These are the machines which move by sudden jumps or clicks from one quite definite state to another. These states are sufficiently different for the possibility of confusion between them to be ignored. Strictly speaking there are no such machines. Everything really moves continuously. But there are many kinds of machine which can profitably be thought of as being discrete-state machines. For instance in considering the switches for a lighting system it is a convenient fiction that each switch must be definitely on or definitely off. There must be intermediate positions, but for most purposes we can forget about them. As an example of a discrete-state machine we might consider a wheel which clicks round through 120° once a second, but may be stopped by a lever which can be operated from outside; in addition a lamp is to light in one of the positions of the wheel. This machine could be described abstractly as follows. The internal state of the machine (which is described by the position of the wheel) may be q1, q2 or q3. There is an input signal i0 or i1 (position of lever). The internal state at any moment is determined by the last state and input signal according to the table"
+    },
+    {
+     "pre": "Last state     q1   q2   q3\nInput i0   →   q2   q3   q1\nInput i1   →   q1   q2   q3"
+    },
+    {
+     "p": "The output signals, the only externally visible indication of the internal state (the light) are described by the table"
+    },
+    {
+     "pre": "State    q1   q2   q3\nOutput   o0   o0   o1"
+    },
+    {
+     "p": "This example is typical of discrete-state machines. They can be described by such tables provided they have only a finite number of possible states."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Babbage completed the Analytical Engine after leaving Cambridge.",
+       "a": "FALSE",
+       "ev": [
+        "but it was never completed"
+       ],
+       "ex": "never completed — машина так и не была достроена. Годы 1828–1839 относятся к его профессорству, а не к постройке машины.",
+       "id": 1
+      },
+      {
+       "q": "The Analytical Engine would have calculated faster than a human computer.",
+       "a": "TRUE",
+       "ev": [
+        "would be definitely faster than a human computer"
+       ],
+       "ex": "definitely faster than a human computer. Ловушка: сразу после этого сказано, что она медленнее Манчестерской машины, но это другое сравнение.",
+       "id": 2
+      },
+      {
+       "q": "The Manchester machine was one of the fastest computers of its time.",
+       "a": "FALSE",
+       "ev": [
+        "itself one of the slower of the modern machines"
+       ],
+       "ex": "one of the slower ≠ one of the fastest.",
+       "id": 3
+      },
+      {
+       "q": "Babbage received government money to build the Analytical Engine.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "О финансировании в тексте ничего нет. Знание истории тут не помогает: отвечай только по тексту.",
+       "id": 4
+      },
+      {
+       "q": "Some computers store information mainly by means of sound.",
+       "a": "TRUE",
+       "ev": [
+        "In certain computers the storage system is mainly acoustic"
+       ],
+       "ex": "acoustic = by means of sound. Это ртутные линии задержки, где биты хранились как звуковые импульсы.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "match",
+     "instructions": "Complete each sentence with the correct ending, A–F.",
+     "options": [
+      {
+       "k": "A",
+       "t": "where fast signalling is required."
+      },
+      {
+       "k": "B",
+       "t": "in mathematical analogies of function."
+      },
+      {
+       "k": "C",
+       "t": "the use of electricity is of no theoretical importance."
+      },
+      {
+       "k": "D",
+       "t": "are less important than electrical signals."
+      },
+      {
+       "k": "E",
+       "t": "are at least as important as electrical ones."
+      },
+      {
+       "k": "F",
+       "t": "in the physical materials that machines are made of."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Because Babbage's machine was not electrical, we can see that",
+       "a": "C",
+       "ev": [
+        "this use of electricity cannot be of theoretical importance"
+       ],
+       "ex": "Раз механическая машина Бэббиджа в принципе равносильна электрической, электричество не принципиально.",
+       "id": 6
+      },
+      {
+       "q": "Electricity usually appears",
+       "a": "A",
+       "ev": [
+        "electricity usually comes in where fast signalling is concerned"
+       ],
+       "ex": "comes in where fast signalling is concerned = appears where fast signalling is required.",
+       "id": 7
+      },
+      {
+       "q": "In the nervous system, chemical phenomena",
+       "a": "E",
+       "ev": [
+        "In the nervous system chemical phenomena are at least as important as electrical"
+       ],
+       "ex": "at least as important as — «не менее важны, чем». Вариант D говорит обратное.",
+       "id": 8
+      },
+      {
+       "q": "If we want real similarities between brains and machines, we should look",
+       "a": "B",
+       "ev": [
+        "we should look rather for mathematical analogies of function"
+       ],
+       "ex": "Сходство надо искать в математике функций, а не в материале (вариант F — ловушка). Так и нейросети связаны с мозгом скорее математикой, чем «железом».",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the sentences. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Discrete-state machines move from one definite state to another by sudden jumps or ______.",
+       "a": "clicks",
+       "ev": [
+        "move by sudden jumps or clicks"
+       ],
+       "ex": "«sudden jumps or clicks» — дискретные скачки между состояниями.",
+       "id": 10
+      },
+      {
+       "q": "Strictly speaking, no such machines exist, since everything really moves ______.",
+       "a": "continuously",
+       "ev": [
+        "Everything really moves continuously"
+       ],
+       "ex": "Нужно наречие: moves continuously.",
+       "id": 11
+      },
+      {
+       "q": "Treating every light switch as definitely on or off is a convenient ______.",
+       "a": "fiction",
+       "ev": [
+        "it is a convenient fiction that each switch must be definitely on or definitely off"
+       ],
+       "ex": "convenient fiction — то же выражение, что на странице 5 про книгу правил. Это удобное упрощение.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "In the example of the wheel, what is the role of the lamp?",
+       "a": "C",
+       "opts": [
+        "It is the input signal that stops the wheel.",
+        "It determines the internal state of the machine.",
+        "It is the only externally visible sign of the internal state.",
+        "It shows the position of the lever."
+       ],
+       "ev": [
+        "The output signals, the only externally visible indication of the internal state (the light)"
+       ],
+       "ex": "Лампа — выход (output), по которому снаружи судят о скрытом внутреннем состоянии. Та же схема есть в RNN: скрытое состояние меняется от входа, а наружу видно только выход.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 7,
+   "title": "Prediction and Storage Capacity",
+   "note": "Section 5, from \"It will seem that given the initial state...\" to \"...for each new machine which it is desired to mimic.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "It will seem that given the initial state of the machine and the input signals it is always possible to predict all future states. This is reminiscent of Laplace's view that from the complete state of the universe at one moment of time, as described by the positions and velocities of all particles, it should be possible to predict all future states. The prediction which we are considering is, however, rather nearer to practicability than that considered by Laplace. The system of the \"universe as a whole\" is such that quite small errors in the initial conditions can have an overwhelming effect at a later time. The displacement of a single electron by a billionth of a centimetre at one moment might make the difference between a man being killed by an avalanche a year later, or escaping. It is an essential property of the mechanical systems which we have called \"discrete-state machines\" that this phenomenon does not occur. Even when we consider the actual physical machines instead of the idealised machines, reasonably accurate knowledge of the state at one moment yields reasonably accurate knowledge any number of steps later."
+    },
+    {
+     "p": "As we have mentioned, digital computers fall within the class of discrete-state machines. But the number of states of which such a machine is capable is usually enormously large. For instance, the number for the machine now working at Manchester is about 2^165,000, i.e., about 10^50,000. Compare this with our example of the clicking wheel described above, which had three states. It is not difficult to see why the number of states should be so immense. The computer includes a store corresponding to the paper used by a human computer. It must be possible to write into the store any one of the combinations of symbols which might have been written on the paper. For simplicity suppose that only digits from 0 to 9 are used as symbols. Variations in handwriting are ignored. Suppose the computer is allowed 100 sheets of paper each containing 50 lines each with room for 30 digits. Then the number of states is 10^(100×50×30), i.e., 10^150,000. This is about the number of states of three Manchester machines put together. The logarithm to the base two of the number of states is usually called the \"storage capacity\" of the machine. Thus the Manchester machine has a storage capacity of about 165,000 and the wheel machine of our example about 1.6. If two machines are put together their capacities must be added to obtain the capacity of the resultant machine. This leads to the possibility of statements such as \"The Manchester machine contains 64 magnetic tracks each with a capacity of 2560, eight electronic tubes with a capacity of 1280. Miscellaneous storage amounts to about 300 making a total of 174,380.\""
+    },
+    {
+     "p": "Given the table corresponding to a discrete-state machine it is possible to predict what it will do. There is no reason why this calculation should not be carried out by means of a digital computer. Provided it could be carried out sufficiently quickly the digital computer could mimic the behavior of any discrete-state machine. The imitation game could then be played with the machine in question (as B) and the mimicking digital computer (as A) and the interrogator would be unable to distinguish them. Of course the digital computer must have an adequate storage capacity as well as working sufficiently fast. Moreover, it must be programmed afresh for each new machine which it is desired to mimic."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "How does the prediction Turing discusses differ from the one described by Laplace?",
+       "a": "A",
+       "opts": [
+        "It is closer to being achievable in practice.",
+        "It requires knowledge of the velocity of every particle.",
+        "It is impossible even in theory.",
+        "It is less accurate over long periods."
+       ],
+       "ev": [
+        "rather nearer to practicability than that considered by Laplace"
+       ],
+       "ex": "nearer to practicability = closer to being achievable in practice. Вариант B описывает идею Лапласа, а не Тьюринга.",
+       "id": 1
+      },
+      {
+       "q": "Why does Turing mention an electron and an avalanche?",
+       "a": "B",
+       "opts": [
+        "to show that physics can never make predictions",
+        "to illustrate how tiny differences at the start can have huge effects later",
+        "to explain how electrons are stored in a computer",
+        "to warn that machines may be dangerous"
+       ],
+       "ev": [
+        "quite small errors in the initial conditions can have an overwhelming effect at a later time"
+       ],
+       "ex": "Это то, что позже назовут «эффектом бабочки». Вариант A слишком сильный: про «never» в тексте нет.",
+       "id": 2
+      },
+      {
+       "q": "What is an essential property of discrete-state machines?",
+       "a": "D",
+       "opts": [
+        "Small errors in their state grow larger over time.",
+        "They cannot be described by tables.",
+        "They always have only three states.",
+        "Approximate knowledge of their state allows approximate prediction many steps ahead."
+       ],
+       "ev": [
+        "reasonably accurate knowledge of the state at one moment yields reasonably accurate knowledge any number of steps later"
+       ],
+       "ex": "У дискретных машин маленькие ошибки не разрастаются. Вариант A описывает Вселенную, а не дискретные машины.",
+       "id": 3
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–8",
+     "kind": "short",
+     "limit": 1,
+     "instructions": "Answer the questions. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "questions": [
+      {
+       "q": "How many states did the clicking wheel have?",
+       "a": "three",
+       "alt": [
+        "3"
+       ],
+       "ev": [
+        "which had three states"
+       ],
+       "ex": "q1, q2, q3 — три состояния.",
+       "id": 4
+      },
+      {
+       "q": "What kind of symbols does Turing allow in his simplified example of a store?",
+       "a": "digits",
+       "ev": [
+        "only digits from 0 to 9 are used as symbols"
+       ],
+       "ex": "Только цифры от 0 до 9, почерк не учитывается.",
+       "id": 5
+      },
+      {
+       "q": "How many sheets of paper does the computer have in this example?",
+       "a": "100",
+       "alt": [
+        "hundred"
+       ],
+       "ev": [
+        "allowed 100 sheets of paper"
+       ],
+       "ex": "100 листов × 50 строк × 30 цифр. Отсюда 10^150 000 состояний.",
+       "id": 6
+      },
+      {
+       "q": "Approximately what is the storage capacity of the Manchester machine?",
+       "a": "165,000",
+       "alt": [
+        "165000"
+       ],
+       "ev": [
+        "has a storage capacity of about 165,000"
+       ],
+       "ex": "Ловушка: 2^165 000 — это число состояний, а ёмкость — его логарифм по основанию 2, то есть 165 000 бит (около 20 КБ).",
+       "id": 7
+      },
+      {
+       "q": "How many magnetic tracks does the Manchester machine contain?",
+       "a": "64",
+       "alt": [
+        "sixty-four"
+       ],
+       "ev": [
+        "contains 64 magnetic tracks"
+       ],
+       "ex": "«64 magnetic tracks each with a capacity of 2560».",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–11",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Storage capacity is the logarithm to the base ten of the number of states.",
+       "a": "FALSE",
+       "ev": [
+        "The logarithm to the base two of the number of states"
+       ],
+       "ex": "base two, а не ten. Логарифм по основанию 2 — это просто количество бит. Та же логика стоит за энтропией и cross-entropy loss в битах.",
+       "id": 9
+      },
+      {
+       "q": "When two machines are combined, their storage capacities are added together.",
+       "a": "TRUE",
+       "ev": [
+        "If two machines are put together their capacities must be added"
+       ],
+       "ex": "Числа состояний умножаются, а их логарифмы складываются. Поэтому ёмкости и складываются.",
+       "id": 10
+      },
+      {
+       "q": "The Manchester machine was the largest computer in the world at that time.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Манчестерскую машину сравнивают только с колесом и с «тремя Манчестерскими машинами». С другими компьютерами мира её не сравнивают.",
+       "id": 11
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–13",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "A digital computer can imitate a discrete-state machine as long as it has enough storage and works ______.",
+       "a": "sufficiently fast",
+       "alt": [
+        "sufficiently quickly",
+        "fast"
+       ],
+       "ev": [
+        "as well as working sufficiently fast"
+       ],
+       "ex": "«adequate storage capacity as well as working sufficiently fast». Подходит и «sufficiently quickly» из предыдущего предложения.",
+       "id": 12
+      },
+      {
+       "q": "For every new machine that it imitates, the computer has to be ______.",
+       "a": "programmed afresh",
+       "ev": [
+        "it must be programmed afresh for each new machine"
+       ],
+       "ex": "afresh = заново. Один компьютер, разные программы — это идея универсальной машины, которая будет на следующей странице.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 8,
+   "title": "Universal Machines and Turing's Predictions",
+   "note": "End of section 5 and start of section 6, from \"This special property of digital computers...\" to \"...useful lines of research.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "This special property of digital computers, that they can mimic any discrete-state machine, is described by saying that they are universal machines. The existence of machines with this property has the important consequence that, considerations of speed apart, it is unnecessary to design various new machines to do various computing processes. They can all be done with one digital computer, suitably programmed for each case. It will be seen that as a consequence of this all digital computers are in a sense equivalent."
+    },
+    {
+     "p": "We may now consider again the point raised at the end of §3. It was suggested tentatively that the question, \"Can machines think?\" should be replaced by \"Are there imaginable digital computers which would do well in the imitation game?\" If we wish we can make this superficially more general and ask \"Are there discrete-state machines which would do well?\" But in view of the universality property we see that either of these questions is equivalent to this, \"Let us fix our attention on one particular digital computer C. Is it true that by modifying this computer to have an adequate storage, suitably increasing its speed of action, and providing it with an appropriate programme, C can be made to play satisfactorily the part of A in the imitation game, the part of B being taken by a man?\""
+    },
+    {
+     "h": "6. Contrary Views on the Main Question"
+    },
+    {
+     "p": "We may now consider the ground to have been cleared and we are ready to proceed to the debate on our question, \"Can machines think?\" and the variant of it quoted at the end of the last section. We cannot altogether abandon the original form of the problem, for opinions will differ as to the appropriateness of the substitution and we must at least listen to what has to be said in this connexion."
+    },
+    {
+     "p": "It will simplify matters for the reader if I explain first my own beliefs in the matter. Consider first the more accurate form of the question. I believe that in about fifty years' time it will be possible to programme computers, with a storage capacity of about 10^9, to make them play the imitation game so well that an average interrogator will not have more than 70 per cent chance of making the right identification after five minutes of questioning. The original question, \"Can machines think?\" I believe to be too meaningless to deserve discussion. Nevertheless I believe that at the end of the century the use of words and general educated opinion will have altered so much that one will be able to speak of machines thinking without expecting to be contradicted. I believe further that no useful purpose is served by concealing these beliefs. The popular view that scientists proceed inexorably from well-established fact to well-established fact, never being influenced by any improved conjecture, is quite mistaken. Provided it is made clear which are proved facts and which are conjectures, no harm can result. Conjectures are of great importance since they suggest useful lines of research."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What is the main practical consequence of the universality of digital computers?",
+       "a": "B",
+       "opts": [
+        "Each new computing task requires a newly designed machine.",
+        "Apart from speed, one suitably programmed computer can carry out any computing process.",
+        "All digital computers work at the same speed.",
+        "Digital computers are now able to think."
+       ],
+       "ev": [
+        "it is unnecessary to design various new machines to do various computing processes. They can all be done with one digital computer, suitably programmed for each case"
+       ],
+       "ex": "Ловушка: «considerations of speed apart» — по скорости машины различаются, поэтому C неверен. Отсюда и вывод, что все компьютеры «in a sense equivalent».",
+       "id": 1
+      },
+      {
+       "q": "Why is the question about discrete-state machines only \"superficially\" more general?",
+       "a": "C",
+       "opts": [
+        "because discrete-state machines do not really exist",
+        "because the imitation game cannot be played by such machines",
+        "because universality makes it equivalent to a question about one digital computer",
+        "because the interrogator cannot tell machines apart"
+       ],
+       "ev": [
+        "But in view of the universality property we see that either of these questions is equivalent to this"
+       ],
+       "ex": "superficially = только на первый взгляд. Из-за универсальности оба вопроса сводятся к одному компьютеру C.",
+       "id": 2
+      },
+      {
+       "q": "Which change to computer C is NOT mentioned in the final form of the question?",
+       "a": "D",
+       "opts": [
+        "giving it adequate storage",
+        "increasing its speed of action",
+        "providing it with an appropriate programme",
+        "redesigning its physical structure"
+       ],
+       "ev": [
+        "by modifying this computer to have an adequate storage, suitably increasing its speed of action, and providing it with an appropriate programme"
+       ],
+       "ex": "Названы память, скорость и программа. «Железо» менять не нужно. Очень похоже на современный рецепт: больше памяти и вычислений плюс правильное обучение.",
+       "id": 3
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–8",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the notes on Turing's prediction. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "questions": [
+      {
+       "q": "When: in about ______ years' time",
+       "a": "fifty",
+       "alt": [
+        "50"
+       ],
+       "ev": [
+        "in about fifty years' time"
+       ],
+       "ex": "Статья 1950 года, значит, речь о 2000 годе.",
+       "id": 4
+      },
+      {
+       "q": "Who is fooled: an ______ interrogator",
+       "a": "average",
+       "ev": [
+        "an average interrogator"
+       ],
+       "ex": "Речь о среднем, а не об опытном интервьюере.",
+       "id": 5
+      },
+      {
+       "q": "The interrogator's chance of a correct identification: no more than ______ per cent",
+       "a": "70",
+       "alt": [
+        "seventy"
+       ],
+       "ev": [
+        "will not have more than 70 per cent chance"
+       ],
+       "ex": "Ловушка: машина не обязана обманывать всегда. Достаточно, чтобы угадывали не чаще чем в 70% случаев.",
+       "id": 6
+      },
+      {
+       "q": "Length of questioning: ______ minutes",
+       "a": "five",
+       "alt": [
+        "5"
+       ],
+       "ev": [
+        "after five minutes of questioning"
+       ],
+       "ex": "В 2025 году в исследовании с трёхсторонним тестом GPT-4.5 принимали за человека примерно в 73% разговоров. Прогноз Тьюринга сбылся позже, но сбылся.",
+       "id": 7
+      },
+      {
+       "q": "Turing's view of the original question: too ______ to deserve discussion",
+       "a": "meaningless",
+       "ev": [
+        "too meaningless to deserve discussion"
+       ],
+       "ex": "Сильное заявление: исходный вопрос он считает бессмысленным, поэтому и заменил его игрой.",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–13",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The original form of the question can be completely ignored.",
+       "a": "NO",
+       "ev": [
+        "We cannot altogether abandon the original form of the problem"
+       ],
+       "ex": "cannot altogether abandon = нельзя полностью отбросить, ведь люди спорят, правомерна ли замена.",
+       "id": 9
+      },
+      {
+       "q": "By the end of the century, people will speak of machines thinking without expecting disagreement.",
+       "a": "YES",
+       "ev": [
+        "one will be able to speak of machines thinking without expecting to be contradicted"
+       ],
+       "ex": "without expecting to be contradicted = without expecting disagreement.",
+       "id": 10
+      },
+      {
+       "q": "Scientists normally move only from one established fact to another.",
+       "a": "NO",
+       "ev": [
+        "is quite mistaken"
+       ],
+       "ex": "Это «popular view», и автор называет его «quite mistaken». Ловушка: утверждение пересказывает чужое мнение, а не позицию автора.",
+       "id": 11
+      },
+      {
+       "q": "Conjectures are valuable because they suggest directions for research.",
+       "a": "YES",
+       "ev": [
+        "Conjectures are of great importance since they suggest useful lines of research"
+       ],
+       "ex": "lines of research = directions for research. Важно только ясно отделять гипотезы от доказанных фактов.",
+       "id": 12
+      },
+      {
+       "q": "Most scientists of the time shared Turing's predictions.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Тьюринг излагает свои убеждения. Что думали другие учёные, не сказано.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 9,
+   "title": "The Theological and \"Heads in the Sand\" Objections",
+   "note": "Section 6 begins: objections (1) and (2).",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "I now proceed to consider opinions opposed to my own."
+    },
+    {
+     "h": "(1) The Theological Objection"
+    },
+    {
+     "p": "Thinking is a function of man's immortal soul. God has given an immortal soul to every man and woman, but not to any other animal or to machines. Hence no animal or machine can think."
+    },
+    {
+     "p": "I am unable to accept any part of this, but will attempt to reply in theological terms. I should find the argument more convincing if animals were classed with men, for there is a greater difference, to my mind, between the typical animate and the inanimate than there is between man and the other animals. The arbitrary character of the orthodox view becomes clearer if we consider how it might appear to a member of some other religious community. How do Christians regard the Moslem view that women have no souls? But let us leave this point aside and return to the main argument. It appears to me that the argument quoted above implies a serious restriction of the omnipotence of the Almighty. It is admitted that there are certain things that He cannot do such as making one equal to two, but should we not believe that He has freedom to confer a soul on an elephant if He sees fit? We might expect that He would only exercise this power in conjunction with a mutation which provided the elephant with an appropriately improved brain to minister to the needs of this sort. An argument of exactly similar form may be made for the case of machines. It may seem different because it is more difficult to \"swallow.\" But this really only means that we think it would be less likely that He would consider the circumstances suitable for conferring a soul. The circumstances in question are discussed in the rest of this paper. In attempting to construct such machines we should not be irreverently usurping His power of creating souls, any more than we are in the procreation of children: rather we are, in either case, instruments of His will providing mansions for the souls that He creates."
+    },
+    {
+     "p": "However, this is mere speculation. I am not very impressed with theological arguments whatever they may be used to support. Such arguments have often been found unsatisfactory in the past. In the time of Galileo it was argued that the texts, \"And the sun stood still . . . and hasted not to go down about a whole day\" (Joshua x. 13) and \"He laid the foundations of the earth, that it should not move at any time\" (Psalm cv. 5) were an adequate refutation of the Copernican theory. With our present knowledge such an argument appears futile. When that knowledge was not available it made a quite different impression."
+    },
+    {
+     "h": "(2) The \"Heads in the Sand\" Objection"
+    },
+    {
+     "p": "The consequences of machines thinking would be too dreadful. Let us hope and believe that they cannot do so.\""
+    },
+    {
+     "p": "This argument is seldom expressed quite so openly as in the form above. But it affects most of us who think about it at all. We like to believe that Man is in some subtle way superior to the rest of creation. It is best if he can be shown to be necessarily superior, for then there is no danger of him losing his commanding position. The popularity of the theological argument is clearly connected with this feeling. It is likely to be quite strong in intellectual people, since they value the power of thinking more highly than others, and are more inclined to base their belief in the superiority of Man on this power."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing accepts the claim that only human beings have souls.",
+       "a": "NO",
+       "ev": [
+        "I am unable to accept any part of this"
+       ],
+       "ex": "«unable to accept any part of this» — он не принимает ни одной части аргумента. Ловушка: дальше он «отвечает в теологических терминах», но это не значит, что он согласен.",
+       "id": 1
+      },
+      {
+       "q": "Turing believes the difference between living and non-living things is greater than the difference between humans and animals.",
+       "a": "YES",
+       "ev": [
+        "there is a greater difference, to my mind, between the typical animate and the inanimate than there is between man and the other animals"
+       ],
+       "ex": "animate / inanimate = живое / неживое. to my mind = по моему мнению, поэтому это взгляд автора.",
+       "id": 2
+      },
+      {
+       "q": "Building thinking machines would be no more disrespectful to God than having children.",
+       "a": "YES",
+       "ev": [
+        "we should not be irreverently usurping His power of creating souls, any more than we are in the procreation of children"
+       ],
+       "ex": "irreverently = непочтительно; procreation of children = рождение детей. Конструкция not... any more than = «не больше, чем».",
+       "id": 3
+      },
+      {
+       "q": "Turing finds theological arguments generally convincing.",
+       "a": "NO",
+       "ev": [
+        "I am not very impressed with theological arguments whatever they may be used to support"
+       ],
+       "ex": "not very impressed = не впечатлён. Ловушка: Тьюринг сам использует теологические доводы, но только чтобы ответить оппонентам на их языке.",
+       "id": 4
+      },
+      {
+       "q": "Turing is himself a member of a religious community.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Он упоминает «member of some other religious community», но о своей вере ничего не говорит. Знакомые слова из текста не делают утверждение верным.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "In Galileo's time, some Bible texts were considered an adequate ______ of the Copernican theory.",
+       "a": "refutation",
+       "ev": [
+        "were an adequate refutation of the Copernican theory"
+       ],
+       "ex": "refutation = опровержение. После an adequate нужно существительное.",
+       "id": 6
+      },
+      {
+       "q": "With present knowledge, such an argument seems ______.",
+       "a": "futile",
+       "ev": [
+        "With our present knowledge such an argument appears futile"
+       ],
+       "ex": "futile = бесполезный, тщетный; appears = seems.",
+       "id": 7
+      },
+      {
+       "q": "The \"Heads in the Sand\" objection is seldom stated so ______.",
+       "a": "openly",
+       "ev": [
+        "This argument is seldom expressed quite so openly as in the form above"
+       ],
+       "ex": "seldom = rarely; expressed = stated. Нужно наречие.",
+       "id": 8
+      },
+      {
+       "q": "This feeling is probably strongest among ______ people, who value the power of thinking highly.",
+       "a": "intellectual",
+       "ev": [
+        "It is likely to be quite strong in intellectual people"
+       ],
+       "ex": "«intellectual people, since they value the power of thinking more highly than others».",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–11",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does Turing mention the Moslem view that women have no souls?",
+       "a": "B",
+       "ev": [
+        "The arbitrary character of the orthodox view becomes clearer if we consider how it might appear to a member of some other religious community"
+       ],
+       "ex": "Пример показывает, что решение о том, у кого есть душа, произвольно (arbitrary). Это не критика ислама: Тьюринг сразу «leave this point aside».",
+       "opts": [
+        "to criticise a particular religion",
+        "to show that deciding who has a soul can be arbitrary",
+        "to argue that men and women think differently",
+        "to support the theological objection"
+       ],
+       "id": 10
+      },
+      {
+       "q": "According to Turing, why do people prefer Man to be shown to be necessarily superior?",
+       "a": "A",
+       "ev": [
+        "for then there is no danger of him losing his commanding position"
+       ],
+       "ex": "«then there is no danger of him losing his commanding position». Сегодня похожий мотив виден в спорах о том, что ИИ «никогда не сможет» делать то, что умеет человек.",
+       "opts": [
+        "It means Man cannot lose his dominant position.",
+        "The theological argument has proved it.",
+        "Machines have been shown to be dangerous.",
+        "Intellectuals have demonstrated it scientifically."
+       ],
+       "id": 11
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–13",
+     "kind": "short",
+     "limit": 2,
+     "instructions": "Answer the questions. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Which animal does Turing use as an example of a creature that God might give a soul to?",
+       "a": "elephant",
+       "ev": [
+        "freedom to confer a soul on an elephant"
+       ],
+       "ex": "«confer a soul on an elephant». confer = даровать.",
+       "alt": [
+        "an elephant"
+       ],
+       "id": 12
+      },
+      {
+       "q": "The popularity of which argument is connected with the feeling that Man is superior?",
+       "a": "theological argument",
+       "ev": [
+        "The popularity of the theological argument is clearly connected with this feeling"
+       ],
+       "ex": "«the theological argument»: три слова с артиклем превышают лимит, поэтому без the.",
+       "alt": [
+        "theological"
+       ],
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 10,
+   "title": "The Mathematical Objection",
+   "note": "End of objection (2) and objection (3): limits of machines from mathematical logic.",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "I do not think that this argument is sufficiently substantial to require refutation. Consolation would be more appropriate: perhaps this should be sought in the transmigration of souls."
+    },
+    {
+     "h": "(3) The Mathematical Objection"
+    },
+    {
+     "p": "There are a number of results of mathematical logic which can be used to show that there are limitations to the powers of discrete-state machines. The best known of these results is known as Godel's theorem (1931) and shows that in any sufficiently powerful logical system statements can be formulated which can neither be proved nor disproved within the system, unless possibly the system itself is inconsistent. There are other, in some respects similar, results due to Church (1936), Kleene (1935), Rosser, and Turing (1937). The latter result is the most convenient to consider, since it refers directly to machines, whereas the others can only be used in a comparatively indirect argument: for instance if Godel's theorem is to be used we need in addition to have some means of describing logical systems in terms of machines, and machines in terms of logical systems. The result in question refers to a type of machine which is essentially a digital computer with an infinite capacity. It states that there are certain things that such a machine cannot do. If it is rigged up to give answers to questions as in the imitation game, there will be some questions to which it will either give a wrong answer, or fail to give an answer at all however much time is allowed for a reply. There may, of course, be many such questions, and questions which cannot be answered by one machine may be satisfactorily answered by another. We are of course supposing for the present that the questions are of the kind to which an answer \"Yes\" or \"No\" is appropriate, rather than questions such as \"What do you think of Picasso?\" The questions that we know the machines must fail on are of this type, \"Consider the machine specified as follows. . . . Will this machine ever answer 'Yes' to any question?\" The dots are to be replaced by a description of some machine in a standard form, which could be something like that used in §5. When the machine described bears a certain comparatively simple relation to the machine which is under interrogation, it can be shown that the answer is either wrong or not forthcoming. This is the mathematical result: it is argued that it proves a disability of machines to which the human intellect is not subject."
+    },
+    {
+     "p": "The short answer to this argument is that although it is established that there are limitations to the powers of any particular machine, it has only been stated, without any sort of proof, that no such limitations apply to the human intellect. But I do not think this view can be dismissed quite so lightly. Whenever one of these machines is asked the appropriate critical question, and gives a definite answer, we know that this answer must be wrong, and this gives us a certain feeling of superiority. Is this feeling illusory? It is no doubt quite genuine, but I do not think too much importance should be attached to it. We too often give wrong answers to questions ourselves to be justified in being very pleased at such evidence of fallibility on the part of the machines. Further, our superiority can only be felt on such an occasion in relation to the one machine over which we have scored our petty triumph. There would be no question of triumphing simultaneously over all machines. In short, then, there might be men cleverer than any given machine, but then again there might be other machines cleverer again, and so on."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing thinks the \"Heads in the Sand\" objection needs a detailed refutation.",
+       "a": "FALSE",
+       "ev": [
+        "I do not think that this argument is sufficiently substantial to require refutation"
+       ],
+       "ex": "Аргумент «недостаточно серьёзен, чтобы его опровергать». Вместо опровержения Тьюринг иронично предлагает «утешение».",
+       "id": 1
+      },
+      {
+       "q": "Gödel's theorem was published before Turing's own result on machines.",
+       "a": "TRUE",
+       "ev": [
+        "Godel's theorem (1931)",
+        "Turing (1937)"
+       ],
+       "ex": "1931 раньше 1937. Даты в скобках — это ссылки на публикации.",
+       "id": 2
+      },
+      {
+       "q": "Turing's own result is the most convenient one to use because it deals directly with machines.",
+       "a": "TRUE",
+       "ev": [
+        "The latter result is the most convenient to consider, since it refers directly to machines"
+       ],
+       "ex": "the latter = последний из названных, то есть Turing (1937). Для теоремы Гёделя пришлось бы сначала описывать логические системы через машины.",
+       "id": 3
+      },
+      {
+       "q": "A question that one machine cannot answer cannot be answered by any other machine.",
+       "a": "FALSE",
+       "ev": [
+        "questions which cannot be answered by one machine may be satisfactorily answered by another"
+       ],
+       "ex": "Прямо противоречит тексту: другая машина может ответить.",
+       "id": 4
+      },
+      {
+       "q": "Church's result was more widely accepted than Gödel's at the time.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Church упомянут только в списке похожих результатов. Об их признании ничего не сказано.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "match",
+     "instructions": "Look at the following statements and the list of people below. Match each statement with the correct people, A, B or C.",
+     "options": [
+      {
+       "k": "A",
+       "t": "Turing"
+      },
+      {
+       "k": "B",
+       "t": "supporters of the mathematical objection"
+      },
+      {
+       "k": "C",
+       "t": "both Turing and the supporters"
+      }
+     ],
+     "questions": [
+      {
+       "q": "Machines have a weakness that the human intellect does not share.",
+       "a": "B",
+       "ev": [
+        "it is argued that it proves a disability of machines to which the human intellect is not subject"
+       ],
+       "ex": "«it is argued» — это позиция сторонников возражения. Тьюринг отвечает, что это лишь утверждается без доказательства.",
+       "id": 6
+      },
+      {
+       "q": "Any particular machine has limits to what it can do.",
+       "a": "C",
+       "ev": [
+        "it is established that there are limitations to the powers of any particular machine"
+       ],
+       "ex": "«it is established» — Тьюринг признаёт это доказанным, спор идёт только о людях.",
+       "id": 7
+      },
+      {
+       "q": "People themselves often give wrong answers.",
+       "a": "A",
+       "ev": [
+        "We too often give wrong answers to questions ourselves"
+       ],
+       "ex": "Аргумент самого Тьюринга против «чувства превосходства».",
+       "id": 8
+      },
+      {
+       "q": "A man may be cleverer than one machine, while another machine may be cleverer than that man.",
+       "a": "A",
+       "ev": [
+        "there might be men cleverer than any given machine, but then again there might be other machines cleverer again"
+       ],
+       "ex": "Вывод Тьюринга: превосходство над одной машиной ничего не говорит о машинах вообще.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–11",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "The machine in Turing's result is essentially a digital computer with ______.",
+       "a": "infinite capacity",
+       "ev": [
+        "a digital computer with an infinite capacity"
+       ],
+       "ex": "«an infinite capacity» — три слова, поэтому без артикля.",
+       "id": 10
+      },
+      {
+       "q": "Turing's own result is the easiest to use because, unlike the others, it refers directly to ______.",
+       "a": "machines",
+       "ev": [
+        "since it refers directly to machines"
+       ],
+       "ex": "«The latter result is the most convenient to consider, since it refers directly to machines». Ловушка: рядом есть «logical systems», но к ним относятся другие результаты, например теорема Гёделя.",
+       "id": 11
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What does Turing say about the feeling of superiority people have when a machine gives a wrong answer?",
+       "a": "B",
+       "ev": [
+        "It is no doubt quite genuine, but I do not think too much importance should be attached to it"
+       ],
+       "ex": "genuine = настоящий, но «too much importance should not be attached». Ловушка A: он прямо спрашивает «Is this feeling illusory?» и отвечает, что чувство настоящее.",
+       "opts": [
+        "It is an illusion.",
+        "It is real but should not be taken too seriously.",
+        "It proves that humans are superior to machines.",
+        "It applies to all machines at the same time."
+       ],
+       "id": 12
+      },
+      {
+       "q": "Why can this sense of triumph not be applied to machines in general?",
+       "a": "C",
+       "ev": [
+        "our superiority can only be felt on such an occasion in relation to the one machine over which we have scored our petty triumph"
+       ],
+       "ex": "«only... in relation to the one machine»; «no question of triumphing simultaneously over all machines».",
+       "opts": [
+        "because machines never give wrong answers",
+        "because humans are too slow to test many machines",
+        "because it only concerns the single machine that failed",
+        "because the questions are too difficult for humans"
+       ],
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 11,
+   "title": "The Argument from Consciousness",
+   "note": "End of objection (3) and objection (4): Professor Jefferson, solipsism, the viva voce.",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "Those who hold to the mathematical argument would, I think, mostly be willing to accept the imitation game as a basis for discussion. Those who believe in the two previous objections would probably not be interested in any criteria."
+    },
+    {
+     "h": "(4) The Argument from Consciousness"
+    },
+    {
+     "p": "This argument is very well expressed in Professor Jefferson's Lister Oration for 1949, from which I quote. \"Not until a machine can write a sonnet or compose a concerto because of thoughts and emotions felt, and not by the chance fall of symbols, could we agree that machine equals brain-that is, not only write it but know that it had written it. No mechanism could feel (and not merely artificially signal, an easy contrivance) pleasure at its successes, grief when its valves fuse, be warmed by flattery, be made miserable by its mistakes, be charmed by sex, be angry or depressed when it cannot get what it wants.\""
+    },
+    {
+     "p": "This argument appears to be a denial of the validity of our test. According to the most extreme form of this view the only way by which one could be sure that machine thinks is to be the machine and to feel oneself thinking. One could then describe these feelings to the world, but of course no one would be justified in taking any notice. Likewise according to this view the only way to know that a man thinks is to be that particular man. It is in fact the solipsist point of view. It may be the most logical view to hold but it makes communication of ideas difficult. A is liable to believe \"A thinks but B does not\" whilst B believes \"B thinks but A does not.\" instead of arguing continually over this point it is usual to have the polite convention that everyone thinks."
+    },
+    {
+     "p": "I am sure that Professor Jefferson does not wish to adopt the extreme and solipsist point of view. Probably he would be quite willing to accept the imitation game as a test. The game (with the player B omitted) is frequently used in practice under the name of viva voce to discover whether some one really understands something or has \"learnt it parrot fashion.\" Let us listen in to a part of such a viva voce:"
+    },
+    {
+     "p": "Interrogator: In the first line of your sonnet which reads \"Shall I compare thee to a summer's day,\" would not \"a spring day\" do as well or better?"
+    },
+    {
+     "p": "Witness: It wouldn't scan."
+    },
+    {
+     "p": "Interrogator: How about \"a winter's day,\" That would scan all right."
+    },
+    {
+     "p": "Witness: Yes, but nobody wants to be compared to a winter's day."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Most supporters of the mathematical objection would agree to use the imitation game as a basis for discussion.",
+       "a": "YES",
+       "ev": [
+        "Those who hold to the mathematical argument would, I think, mostly be willing to accept the imitation game as a basis for discussion"
+       ],
+       "ex": "mostly be willing to accept = большинство согласились бы. «I think» показывает, что это взгляд автора.",
+       "id": 1
+      },
+      {
+       "q": "People who hold the theological and \"Heads in the Sand\" objections would want to discuss criteria for thinking.",
+       "a": "NO",
+       "ev": [
+        "Those who believe in the two previous objections would probably not be interested in any criteria"
+       ],
+       "ex": "the two previous objections = возражения (1) и (2); «not be interested in any criteria».",
+       "id": 2
+      },
+      {
+       "q": "Professor Jefferson's Lister Oration was widely discussed by scientists.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Тьюринг только цитирует речь Джефферсона. О реакции на неё ничего нет.",
+       "id": 3
+      },
+      {
+       "q": "The writer is certain that solipsism is the most logical view.",
+       "a": "NO",
+       "ev": [
+        "It may be the most logical view to hold"
+       ],
+       "ex": "may be ≠ certain. Снова ловушка на степень уверенности, как на странице 2.",
+       "id": 4
+      },
+      {
+       "q": "Turing believes Professor Jefferson would probably accept the imitation game as a test.",
+       "a": "YES",
+       "ev": [
+        "Probably he would be quite willing to accept the imitation game as a test"
+       ],
+       "ex": "Почти дословный пересказ.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "match",
+     "instructions": "Complete each sentence with the correct ending, A–F.",
+     "options": [
+      {
+       "k": "A",
+       "t": "is to be the machine and feel oneself thinking."
+      },
+      {
+       "k": "B",
+       "t": "is usually avoided by a polite convention that everyone thinks."
+      },
+      {
+       "k": "C",
+       "t": "is used to find out whether someone really understands something."
+      },
+      {
+       "k": "D",
+       "t": "makes the communication of ideas difficult."
+      },
+      {
+       "k": "E",
+       "t": "can be produced by the chance fall of symbols."
+      },
+      {
+       "k": "F",
+       "t": "proves that machines cannot feel emotions."
+      }
+     ],
+     "questions": [
+      {
+       "q": "According to the most extreme form of the argument, the only way to be sure that a machine thinks",
+       "a": "A",
+       "ev": [
+        "the only way by which one could be sure that machine thinks is to be the machine and to feel oneself thinking"
+       ],
+       "ex": "Почти дословно.",
+       "id": 6
+      },
+      {
+       "q": "The solipsist point of view",
+       "a": "D",
+       "ev": [
+        "it makes communication of ideas difficult"
+       ],
+       "ex": "«It may be the most logical view to hold but it makes communication of ideas difficult».",
+       "id": 7
+      },
+      {
+       "q": "Endless argument about who thinks and who does not",
+       "a": "B",
+       "ev": [
+        "instead of arguing continually over this point it is usual to have the polite convention that everyone thinks"
+       ],
+       "ex": "arguing continually = endless argument. Вместо спора принято вежливое соглашение.",
+       "id": 8
+      },
+      {
+       "q": "The viva voce, a form of the game without player B,",
+       "a": "C",
+       "ev": [
+        "to discover whether some one really understands something"
+       ],
+       "ex": "viva voce = устный экзамен. F — ловушка: Джефферсон это утверждает, но ничего не доказано.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "short",
+     "limit": 2,
+     "instructions": "Answer the questions. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "According to Jefferson, what might a machine feel grief about happening to its valves?",
+       "a": "fuse",
+       "ev": [
+        "grief when its valves fuse"
+       ],
+       "ex": "valves fuse = лампы перегорают (компьютеры 1940-х работали на электронных лампах).",
+       "id": 10
+      },
+      {
+       "q": "What does Turing call the view that one can only know one's own thinking?",
+       "a": "solipsist",
+       "ev": [
+        "It is in fact the solipsist point of view"
+       ],
+       "ex": "solipsist point of view = солипсизм: достоверно существует только моё сознание.",
+       "alt": [
+        "solipsist point"
+       ],
+       "id": 11
+      },
+      {
+       "q": "Which expression describes having learnt something without understanding it?",
+       "a": "parrot fashion",
+       "ev": [
+        "\"learnt it parrot fashion.\""
+       ],
+       "ex": "parrot fashion = как попугай, механически. Современная параллель — статья «stochastic parrots» (Bender et al., 2021) о больших языковых моделях.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does the witness reject \"a winter's day\"?",
+       "a": "B",
+       "ev": [
+        "Yes, but nobody wants to be compared to a winter's day."
+       ],
+       "ex": "Ловушка A: «It wouldn't scan» (не ложится в размер) относилось к «a spring day».",
+       "opts": [
+        "It would not fit the rhythm of the line.",
+        "Nobody wants to be compared to a winter's day.",
+        "Winter days are too short.",
+        "A spring day is more poetic."
+       ],
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 12,
+   "title": "Arguments from Various Disabilities",
+   "note": "End of the viva voce, end of objection (4), and objection (5): \"you will never be able to make one do X\".",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "Interrogator: Would you say Mr. Pickwick reminded you of Christmas?"
+    },
+    {
+     "p": "Witness: In a way."
+    },
+    {
+     "p": "Interrogator: Yet Christmas is a winter's day, and I do not think Mr. Pickwick would mind the comparison."
+    },
+    {
+     "p": "Witness: I don't think you're serious. By a winter's day one means a typical winter's day, rather than a special one like Christmas."
+    },
+    {
+     "p": "And so on. What would Professor Jefferson say if the sonnet-writing machine was able to answer like this in the viva voce? I do not know whether he would regard the machine as \"merely artificially signalling\" these answers, but if the answers were as satisfactory and sustained as in the above passage I do not think he would describe it as \"an easy contrivance.\" This phrase is, I think, intended to cover such devices as the inclusion in the machine of a record of someone reading a sonnet, with appropriate switching to turn it on from time to time."
+    },
+    {
+     "p": "In short then, I think that most of those who support the argument from consciousness could be persuaded to abandon it rather than be forced into the solipsist position. They will then probably be willing to accept our test."
+    },
+    {
+     "p": "I do not wish to give the impression that I think there is no mystery about consciousness. There is, for instance, something of a paradox connected with any attempt to localise it. But I do not think these mysteries necessarily need to be solved before we can answer the question with which we are concerned in this paper."
+    },
+    {
+     "h": "(5) Arguments from Various Disabilities"
+    },
+    {
+     "p": "These arguments take the form, \"I grant you that you can make machines do all the things you have mentioned but you will never be able to make one to do X.\" Numerous features X are suggested in this connexion. I offer a selection:"
+    },
+    {
+     "p": "Be kind, resourceful, beautiful, friendly, have initiative, have a sense of humour, tell right from wrong, make mistakes, fall in love, enjoy strawberries and cream, make some one fall in love with it, learn from experience, use words properly, be the subject of its own thought, have as much diversity of behaviour as a man, do something really new."
+    },
+    {
+     "p": "No support is usually offered for these statements. I believe they are mostly founded on the principle of scientific induction. A man has seen thousands of machines in his lifetime. From what he sees of them he draws a number of general conclusions. They are ugly, each is designed for a very limited purpose, when required for a minutely different purpose they are useless, the variety of behaviour of any one of them is very small, etc., etc. Naturally he concludes that these are necessary properties of machines in general. Many of these limitations are associated with the very small storage capacity of most machines. (I am assuming that the idea of storage capacity is extended in some way to cover machines other than discrete-state machines. The exact definition does not matter as no mathematical accuracy is claimed in the present discussion.) A few years ago, when very little had been heard of digital computers, it was possible to elicit much incredulity concerning them, if one mentioned their properties without describing their construction. That was presumably due to a similar application of the principle of scientific induction. These applications of the principle are of course largely unconscious. When a burnt child fears the fire and shows that he fears it by avoiding it, I should say that he was applying scientific induction. (I could of course also describe his behaviour in many other ways.) The works and customs of mankind do not seem to be very suitable material to which to apply scientific induction. A very large part of space-time must be investigated, if reliable results are to be obtained. Otherwise we may (as most English children do) decide that everybody speaks English, and that it is silly to learn French."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The witness agrees that Christmas would be a suitable comparison.",
+       "a": "FALSE",
+       "ev": [
+        "By a winter's day one means a typical winter's day, rather than a special one like Christmas."
+       ],
+       "ex": "Свидетель возражает: имеется в виду типичный зимний день, а не особый, как Рождество.",
+       "id": 1
+      },
+      {
+       "q": "Turing is sure that Jefferson would call the machine's answers \"merely artificially signalling\".",
+       "a": "FALSE",
+       "ev": [
+        "I do not know whether he would regard the machine as \"merely artificially signalling\" these answers"
+       ],
+       "ex": "«I do not know» противоречит «is sure».",
+       "id": 2
+      },
+      {
+       "q": "People who list things machines will never do usually give no evidence for their claims.",
+       "a": "TRUE",
+       "ev": [
+        "No support is usually offered for these statements."
+       ],
+       "ex": "support = evidence; usually = usually.",
+       "id": 3
+      },
+      {
+       "q": "Turing thinks the mysteries of consciousness must be solved before the main question of the paper can be answered.",
+       "a": "FALSE",
+       "ev": [
+        "I do not think these mysteries necessarily need to be solved before we can answer the question"
+       ],
+       "ex": "Ловушка: Тьюринг признаёт, что тайна сознания есть («I do not wish to give the impression that I think there is no mystery»), но решать её для ответа не обязательно.",
+       "id": 4
+      },
+      {
+       "q": "Turing has tested whether machines can enjoy strawberries and cream.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Клубника со сливками есть только в списке «X». Об опытах ничего не сказано.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Turing thinks claims about machines' disabilities are mostly based on the principle of scientific ______.",
+       "a": "induction",
+       "ev": [
+        "founded on the principle of scientific induction"
+       ],
+       "ex": "induction = индукция: общий вывод из многих частных наблюдений.",
+       "id": 6
+      },
+      {
+       "q": "Having seen thousands of machines, a person concludes, for example, that they are ______ and built for very limited purposes.",
+       "a": "ugly",
+       "ev": [
+        "They are ugly, each is designed for a very limited purpose"
+       ],
+       "ex": "Первый вывод из списка.",
+       "id": 7
+      },
+      {
+       "q": "Many of these limitations are linked to the very small storage ______ of most machines.",
+       "a": "capacity",
+       "ev": [
+        "associated with the very small storage capacity of most machines"
+       ],
+       "ex": "storage capacity = объём памяти.",
+       "id": 8
+      },
+      {
+       "q": "Such applications of the principle are mostly ______.",
+       "a": "unconscious",
+       "ev": [
+        "These applications of the principle are of course largely unconscious."
+       ],
+       "ex": "largely = mostly.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–11",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What kind of device does Turing think Jefferson's phrase \"an easy contrivance\" refers to?",
+       "a": "A",
+       "ev": [
+        "the inclusion in the machine of a record of someone reading a sonnet"
+       ],
+       "ex": "contrivance = приспособление, уловка. Речь о записи чужого чтения, а не о настоящих ответах.",
+       "opts": [
+        "a machine that plays a recording of a person reading a poem",
+        "a machine that writes original sonnets",
+        "a person pretending to be a machine",
+        "a typewriter used by a poet"
+       ],
+       "id": 10
+      },
+      {
+       "q": "Why does Turing mention English children who decide that everybody speaks English?",
+       "a": "C",
+       "ev": [
+        "A very large part of space-time must be investigated, if reliable results are to be obtained."
+       ],
+       "ex": "Вывод из слишком узкой выборки ошибочен. В ML это проблема нерепрезентативных данных и плохой обобщающей способности модели.",
+       "opts": [
+        "to criticise the teaching of French in England",
+        "to show that children learn languages easily",
+        "to show that induction from too little evidence leads to false conclusions",
+        "to prove that scientific induction is useless"
+       ],
+       "id": 11
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–13",
+     "kind": "short",
+     "limit": 3,
+     "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Which child does Turing give as an example of someone applying scientific induction?",
+       "a": "a burnt child",
+       "ev": [
+        "When a burnt child fears the fire"
+       ],
+       "ex": "«a burnt child fears the fire» — английская поговорка, аналог «обжёгшись на молоке, дуют на воду».",
+       "alt": [
+        "burnt child"
+       ],
+       "id": 12
+      },
+      {
+       "q": "Rather than being forced into which position would most supporters of the argument from consciousness abandon it?",
+       "a": "the solipsist position",
+       "ev": [
+        "could be persuaded to abandon it rather than be forced into the solipsist position"
+       ],
+       "ex": "«rather than be forced into the solipsist position».",
+       "alt": [
+        "solipsist position"
+       ],
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 13,
+   "title": "Can Machines Make Mistakes?",
+   "note": "Objection (5) continued: strawberries and cream, errors of functioning and errors of conclusion.",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "There are, however, special remarks to be made about many of the disabilities that have been mentioned. The inability to enjoy strawberries and cream may have struck the reader as frivolous. Possibly a machine might be made to enjoy this delicious dish, but any attempt to make one do so would be idiotic. What is important about this disability is that it contributes to some of the other disabilities, e.g., to the difficulty of the same kind of friendliness occurring between man and machine as between white man and white man, or between black man and black man."
+    },
+    {
+     "p": "The claim that \"machines cannot make mistakes\" seems a curious one. One is tempted to retort, \"Are they any the worse for that?\" But let us adopt a more sympathetic attitude, and try to see what is really meant. I think this criticism can be explained in terms of the imitation game. It is claimed that the interrogator could distinguish the machine from the man simply by setting them a number of problems in arithmetic. The machine would be unmasked because of its deadly accuracy. The reply to this is simple. The machine (programmed for playing the game) would not attempt to give the right answers to the arithmetic problems. It would deliberately introduce mistakes in a manner calculated to confuse the interrogator. A mechanical fault would probably show itself through an unsuitable decision as to what sort of a mistake to make in the arithmetic. Even this interpretation of the criticism is not sufficiently sympathetic. But we cannot afford the space to go into it much further. It seems to me that this criticism depends on a confusion between two kinds of mistake. We may call them \"errors of functioning\" and \"errors of conclusion.\" Errors of functioning are due to some mechanical or electrical fault which causes the machine to behave otherwise than it was designed to do. In philosophical discussions one likes to ignore the possibility of such errors; one is therefore discussing \"abstract machines.\" These abstract machines are mathematical fictions rather than physical objects. By definition they are incapable of errors of functioning. In this sense we can truly say that \"machines can never make mistakes.\" Errors of conclusion can only arise when some meaning is attached to the output signals from the machine. The machine might, for instance, type out mathematical equations, or sentences in English. When a false proposition is typed we say that the machine has committed an error of conclusion. There is clearly no reason at all for saying that a machine cannot make this kind of mistake. It might do nothing but type out repeatedly \"0 = 1.\" To take a less perverse example, it might have some method for drawing conclusions by scientific induction. We must expect such a method to lead occasionally to erroneous results."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing thinks it would be sensible to try to build a machine that enjoys strawberries and cream.",
+       "a": "FALSE",
+       "ev": [
+        "any attempt to make one do so would be idiotic"
+       ],
+       "ex": "idiotic ≠ sensible.",
+       "id": 1
+      },
+      {
+       "q": "Turing accepts that a machine might possibly be made to enjoy strawberries and cream.",
+       "a": "TRUE",
+       "ev": [
+        "Possibly a machine might be made to enjoy this delicious dish"
+       ],
+       "ex": "Ловушка: из-за вопроса 1 хочется ответить FALSE. Но «возможно» и «глупо пытаться» — разные утверждения.",
+       "id": 2
+      },
+      {
+       "q": "According to the criticism, an interrogator would recognise the machine because it is too slow at arithmetic.",
+       "a": "FALSE",
+       "ev": [
+        "The machine would be unmasked because of its deadly accuracy."
+       ],
+       "ex": "Машину выдала бы чрезмерная точность (deadly accuracy), а не медлительность. Медлительность выдала бы человека, который изображает машину (стр. 2).",
+       "id": 3
+      },
+      {
+       "q": "Turing examines this criticism in full detail.",
+       "a": "FALSE",
+       "ev": [
+        "But we cannot afford the space to go into it much further."
+       ],
+       "ex": "cannot afford the space = не хватает места подробно разбирать.",
+       "id": 4
+      },
+      {
+       "q": "Most philosophers believe that machines cannot make mistakes.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Сказано лишь, что в философских рассуждениях принято игнорировать сбои. Что думает большинство философов, неизвестно.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–10",
+     "kind": "match",
+     "instructions": "Classify the following descriptions as referring to A, B or C.",
+     "options": [
+      {
+       "k": "A",
+       "t": "errors of functioning"
+      },
+      {
+       "k": "B",
+       "t": "errors of conclusion"
+      },
+      {
+       "k": "C",
+       "t": "both kinds of error"
+      }
+     ],
+     "questions": [
+      {
+       "q": "are caused by a mechanical or electrical fault",
+       "a": "A",
+       "ev": [
+        "Errors of functioning are due to some mechanical or electrical fault"
+       ],
+       "ex": "due to = caused by.",
+       "id": 6
+      },
+      {
+       "q": "are usually ignored in philosophical discussions",
+       "a": "A",
+       "ev": [
+        "In philosophical discussions one likes to ignore the possibility of such errors"
+       ],
+       "ex": "such errors — это errors of functioning из предыдущего предложения.",
+       "id": 7
+      },
+      {
+       "q": "can only occur when the output of the machine is given a meaning",
+       "a": "B",
+       "ev": [
+        "Errors of conclusion can only arise when some meaning is attached to the output signals from the machine"
+       ],
+       "ex": "attach meaning = придавать смысл.",
+       "id": 8
+      },
+      {
+       "q": "are impossible in abstract machines by definition",
+       "a": "A",
+       "ev": [
+        "By definition they are incapable of errors of functioning."
+       ],
+       "ex": "Абстрактная машина — математическая конструкция, она не может сломаться.",
+       "id": 9
+      },
+      {
+       "q": "may result from a method of drawing conclusions by scientific induction",
+       "a": "B",
+       "ev": [
+        "We must expect such a method to lead occasionally to erroneous results."
+       ],
+       "ex": "Индукция иногда даёт ложные выводы. Галлюцинации современных языковых моделей — это как раз errors of conclusion, а не сбои железа.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–12",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "A machine programmed for the game would deliberately make mistakes in order to ______ the interrogator.",
+       "a": "confuse",
+       "ev": [
+        "It would deliberately introduce mistakes in a manner calculated to confuse the interrogator."
+       ],
+       "ex": "calculated to = рассчитанный на то, чтобы.",
+       "id": 11
+      },
+      {
+       "q": "Abstract machines are mathematical ______ rather than physical objects.",
+       "a": "fictions",
+       "ev": [
+        "These abstract machines are mathematical fictions rather than physical objects."
+       ],
+       "ex": "fictions = вымысел, абстракция.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Which example does Turing give of a machine making errors of conclusion in a perverse way?",
+       "a": "D",
+       "ev": [
+        "It might do nothing but type out repeatedly \"0 = 1.\""
+       ],
+       "ex": "perverse = нелепый, извращённый. Ложное утверждение «0 = 1» — ошибка вывода, а не поломка.",
+       "opts": [
+        "refusing to answer any questions",
+        "making arithmetic mistakes to deceive the interrogator",
+        "breaking down because of an electrical fault",
+        "typing out \"0 = 1\" again and again"
+       ],
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 14,
+   "title": "Lady Lovelace's Objection",
+   "note": "From \"The claim that a machine cannot be the subject of its own thought...\" to \"...all that could be claimed.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "The claim that a machine cannot be the subject of its own thought can of course only be answered if it can be shown that the machine has some thought with some subject matter. Nevertheless, \"the subject matter of a machine's operations\" does seem to mean something, at least to the people who deal with it. If, for instance, the machine was trying to find a solution of the equation x² - 40x - 11 = 0 one would be tempted to describe this equation as part of the machine's subject matter at that moment. In this sort of sense a machine undoubtedly can be its own subject matter. It may be used to help in making up its own programmes, or to predict the effect of alterations in its own structure. By observing the results of its own behaviour it can modify its own programmes so as to achieve some purpose more effectively. These are possibilities of the near future, rather than Utopian dreams."
+    },
+    {
+     "p": "The criticism that a machine cannot have much diversity of behaviour is just a way of saying that it cannot have much storage capacity. Until fairly recently a storage capacity of even a thousand digits was very rare."
+    },
+    {
+     "p": "The criticisms that we are considering here are often disguised forms of the argument from consciousness, Usually if one maintains that a machine can do one of these things, and describes the kind of method that the machine could use, one will not make much of an impression. It is thought that the method (whatever it may be, for it must be mechanical) is really rather base. Compare the parentheses in Jefferson's statement quoted on page 22."
+    },
+    {
+     "h": "(6) Lady Lovelace's Objection"
+    },
+    {
+     "p": "Our most detailed information of Babbage's Analytical Engine comes from a memoir by Lady Lovelace (1842). In it she states, \"The Analytical Engine has no pretensions to originate anything. It can do whatever we know how to order it to perform\" (her italics). This statement is quoted by Hartree (1949) who adds: \"This does not imply that it may not be possible to construct electronic equipment which will 'think for itself,' or in which, in biological terms, one could set up a conditioned reflex, which would serve as a basis for 'learning.' Whether this is possible in principle or not is a stimulating and exciting question, suggested by some of these recent developments. But it did not seem that the machines constructed or projected at the time had this property.\""
+    },
+    {
+     "p": "I am in thorough agreement with Hartree over this. It will be noticed that he does not assert that the machines in question had not got the property, but rather that the evidence available to Lady Lovelace did not encourage her to believe that they had it. It is quite possible that the machines in question had in a sense got this property. For suppose that some discrete-state machine has the property. The Analytical Engine was a universal digital computer, so that, if its storage capacity and speed were adequate, it could by suitable programming be made to mimic the machine in question. Probably this argument did not occur to the Countess or to Babbage. In any case there was no obligation on them to claim all that could be claimed."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "In a certain sense, a machine can be its own subject matter.",
+       "a": "YES",
+       "ev": [
+        "In this sort of sense a machine undoubtedly can be its own subject matter."
+       ],
+       "ex": "«undoubtedly can be» = безусловно может. Оговорка «in this sort of sense» совпадает с «in a certain sense» в утверждении.",
+       "id": 1
+      },
+      {
+       "q": "Machines that change their own programmes belong to a distant and unrealistic future.",
+       "a": "NO",
+       "ev": [
+        "These are possibilities of the near future, rather than Utopian dreams."
+       ],
+       "ex": "near future ≠ distant future, Utopian dreams = unrealistic. Автор говорит обратное. Машина, которая улучшает себя по результатам своего поведения, — это по сути обучение с подкреплением.",
+       "id": 2
+      },
+      {
+       "q": "Until fairly recently, machines able to store a thousand digits were common.",
+       "a": "NO",
+       "ev": [
+        "Until fairly recently a storage capacity of even a thousand digits was very rare."
+       ],
+       "ex": "very rare ≠ common. Ловушка: в утверждении те же слова (until fairly recently, a thousand digits), но смысл противоположный.",
+       "id": 3
+      },
+      {
+       "q": "Babbage disagreed with Lady Lovelace's description of the Analytical Engine.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Probably this argument did not occur to the Countess or to Babbage."
+       ],
+       "ex": "Бэббидж упоминается только в предположении, что довод Тьюринга не приходил в голову ни ему, ни Лавлейс. О споре между ними ничего нет.",
+       "id": 4
+      },
+      {
+       "q": "Lady Lovelace and Babbage should have claimed that the Analytical Engine could learn.",
+       "a": "NO",
+       "ev": [
+        "In any case there was no obligation on them to claim all that could be claimed."
+       ],
+       "ex": "«no obligation» = они не были обязаны. Автор прямо снимает с них упрёк, значит его мнение противоположно утверждению.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "match",
+     "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–D. You may use any letter more than once.",
+     "options": [
+      {
+       "k": "A",
+       "t": "Lady Lovelace"
+      },
+      {
+       "k": "B",
+       "t": "Hartree"
+      },
+      {
+       "k": "C",
+       "t": "Turing (the writer)"
+      },
+      {
+       "k": "D",
+       "t": "Jefferson"
+      }
+     ],
+     "questions": [
+      {
+       "q": "stated that the Analytical Engine could not create anything original",
+       "a": "A",
+       "ev": [
+        "The Analytical Engine has no pretensions to originate anything."
+       ],
+       "ex": "originate anything = create anything original. Это слова из мемуара Лавлейс 1842 года.",
+       "id": 6
+      },
+      {
+       "q": "suggested that electronic equipment might one day be capable of learning",
+       "a": "B",
+       "ev": [
+        "which would serve as a basis for 'learning.'"
+       ],
+       "ex": "Это цитата Хартри: «conditioned reflex, which would serve as a basis for 'learning'». Ловушка: Тьюринг с ним соглашается, но сама мысль принадлежит Хартри.",
+       "id": 7
+      },
+      {
+       "q": "argued that the Analytical Engine could, in principle, imitate any discrete-state machine",
+       "a": "C",
+       "ev": [
+        "it could by suitable programming be made to mimic the machine in question"
+       ],
+       "ex": "Это довод самого Тьюринга: Analytical Engine — универсальный цифровой компьютер, а значит, при достаточной памяти и скорости может имитировать любую дискретную машину.",
+       "id": 8
+      },
+      {
+       "q": "observed that the machines of that period did not appear to have the ability to learn",
+       "a": "B",
+       "ev": [
+        "But it did not seem that the machines constructed or projected at the time had this property."
+       ],
+       "ex": "Конец цитаты Хартри. Джефферсон упоминается на странице только как отсылка к прошлому разделу, это лишний вариант.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "By observing the results of its own behaviour, a machine can alter its own ______ so as to reach a goal more effectively.",
+       "a": "programmes",
+       "alt": [
+        "programs"
+       ],
+       "ev": [
+        "it can modify its own programmes so as to achieve some purpose more effectively"
+       ],
+       "ex": "modify = alter, achieve some purpose = reach a goal. Нужна форма множественного числа.",
+       "id": 10
+      },
+      {
+       "q": "Saying that a machine cannot behave in many different ways is just another way of saying that it lacks ______.",
+       "a": "storage capacity",
+       "ev": [
+        "it cannot have much storage capacity"
+       ],
+       "ex": "diversity of behaviour = behave in many different ways. Разнообразие поведения ограничено памятью.",
+       "id": 11
+      },
+      {
+       "q": "Many of these criticisms are actually hidden versions of the argument from ______.",
+       "a": "consciousness",
+       "ev": [
+        "often disguised forms of the argument from consciousness"
+       ],
+       "ex": "disguised forms = hidden versions.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "According to the writer, what did Hartree actually claim?",
+       "a": "B",
+       "opts": [
+        "The machines of that time definitely lacked the ability to learn.",
+        "The evidence Lady Lovelace had did not lead her to believe the machines could learn.",
+        "Machines will never be able to think for themselves.",
+        "Babbage had secretly built a machine that could learn."
+       ],
+       "ev": [
+        "he does not assert that the machines in question had not got the property, but rather that the evidence available to Lady Lovelace did not encourage her to believe that they had it"
+       ],
+       "ex": "Тьюринг подчёркивает различие: Хартри не утверждает, что у машин не было этого свойства (поэтому A неверно). Он говорит лишь, что у Лавлейс не было оснований так считать.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 15,
+   "title": "Can Machines Surprise Us?",
+   "note": "From \"This whole question will be considered again...\" to the end of objection (7), \"...from the digital computer.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "This whole question will be considered again under the heading of learning machines."
+    },
+    {
+     "p": "A variant of Lady Lovelace's objection states that a machine can \"never do anything really new.\" This may be parried for a moment with the saw, \"There is nothing new under the sun.\" Who can be certain that \"original work\" that he has done was not simply the growth of the seed planted in him by teaching, or the effect of following well-known general principles. A better variant of the objection says that a machine can never \"take us by surprise.\" This statement is a more direct challenge and can be met directly. Machines take me by surprise with great frequency. This is largely because I do not do sufficient calculation to decide what to expect them to do, or rather because, although I do a calculation, I do it in a hurried, slipshod fashion, taking risks. Perhaps I say to myself, \"I suppose the Voltage here ought to be the same as there: anyway let's assume it is.\" Naturally I am often wrong, and the result is a surprise for me for by the time the experiment is done these assumptions have been forgotten. These admissions lay me open to lectures on the subject of my vicious ways, but do not throw any doubt on my credibility when I testify to the surprises I experience."
+    },
+    {
+     "p": "I do not expect this reply to silence my critic. He will probably say that the surprises are due to some creative mental act on my part, and reflect no credit on the machine. This leads us back to the argument from consciousness, and far from the idea of surprise. It is a line of argument we must consider closed, but it is perhaps worth remarking that the appreciation of something as surprising requires as much of a \"creative mental act\" whether the surprising event originates from a man, a book, a machine or anything else."
+    },
+    {
+     "p": "The view that machines cannot give rise to surprises is due, I believe, to a fallacy to which philosophers and mathematicians are particularly subject. This is the assumption that as soon as a fact is presented to a mind all consequences of that fact spring into the mind simultaneously with it. It is a very useful assumption under many circumstances, but one too easily forgets that it is false. A natural consequence of doing so is that one then assumes that there is no virtue in the mere working out of consequences from data and general principles."
+    },
+    {
+     "h": "(7) Argument from Continuity in the Nervous System"
+    },
+    {
+     "p": "The nervous system is certainly not a discrete-state machine. A small error in the information about the size of a nervous impulse impinging on a neuron, may make a large difference to the size of the outgoing impulse. It may be argued that, this being so, one cannot expect to be able to mimic the behaviour of the nervous system with a discrete-state system."
+    },
+    {
+     "p": "It is true that a discrete-state machine must be different from a continuous machine. But if we adhere to the conditions of the imitation game, the interrogator will not be able to take any advantage of this difference. The situation can be made clearer if we consider some other simpler continuous machine. A differential analyser will do very well. (A differential analyser is a certain kind of machine not of the discrete-state type used for some kinds of calculation.) Some of these provide their answers in a typed form, and so are suitable for taking part in the game. It would not be possible for a digital computer to predict exactly what answers the differential analyser would give to a problem, but it would be quite capable of giving the right sort of answer. For instance, if asked to give the value of π (actually about 3.1416) it would be reasonable to choose at random between the values 3.12, 3.13, 3.14, 3.15, 3.16 with the probabilities of 0.05, 0.15, 0.55, 0.19, 0.06 (say). Under these circumstances it would be very difficult for the interrogator to distinguish the differential analyser from the digital computer."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The writer often finds that machines behave in ways he did not expect.",
+       "a": "TRUE",
+       "ev": [
+        "Machines take me by surprise with great frequency."
+       ],
+       "ex": "with great frequency = often, take me by surprise = behave in unexpected ways.",
+       "id": 1
+      },
+      {
+       "q": "The writer's surprises are mostly caused by faults in the machines.",
+       "a": "FALSE",
+       "ev": [
+        "This is largely because I do not do sufficient calculation to decide what to expect them to do"
+       ],
+       "ex": "Причина в нём самом: он недостаточно считает, чего ожидать. Неисправности машин не упоминаются. «largely because» = mostly caused by.",
+       "id": 2
+      },
+      {
+       "q": "The writer admits that his calculations are sometimes careless.",
+       "a": "TRUE",
+       "ev": [
+        "I do it in a hurried, slipshod fashion, taking risks"
+       ],
+       "ex": "slipshod = небрежный, careless.",
+       "id": 3
+      },
+      {
+       "q": "The writer's colleagues have criticised his working methods.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "These admissions lay me open to lectures on the subject of my vicious ways"
+       ],
+       "ex": "«lay me open to lectures» = дают повод для нравоучений, то есть такое возможно. Что коллеги действительно его критиковали, не сказано. Ловушка: возможность выдают за факт.",
+       "id": 4
+      },
+      {
+       "q": "Finding something surprising requires a creative mental act, whatever the source of the surprise.",
+       "a": "TRUE",
+       "ev": [
+        "the appreciation of something as surprising requires as much of a \"creative mental act\" whether the surprising event originates from a man, a book, a machine or anything else"
+       ],
+       "ex": "whether... from a man, a book, a machine or anything else = whatever the source.",
+       "id": 5
+      },
+      {
+       "q": "Mathematicians are less likely than other people to make the mistake the writer describes.",
+       "a": "FALSE",
+       "ev": [
+        "a fallacy to which philosophers and mathematicians are particularly subject"
+       ],
+       "ex": "particularly subject = особенно подвержены, то есть более склонны, а не менее.",
+       "id": 6
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the sentences. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "One reply to the claim that machines never do anything new is the saying \"There is nothing new under the ______.\"",
+       "a": "sun",
+       "ev": [
+        "There is nothing new under the sun."
+       ],
+       "ex": "saw = поговорка. Ответ — последнее слово поговорки.",
+       "id": 7
+      },
+      {
+       "q": "The writer sees the claim that machines can never surprise us as a more ______ challenge.",
+       "a": "direct",
+       "ev": [
+        "This statement is a more direct challenge"
+       ],
+       "ex": "«a more direct challenge and can be met directly» — на прямой вызов можно ответить прямо.",
+       "id": 8
+      },
+      {
+       "q": "The mistaken assumption is that all the ______ of a fact enter the mind at the same moment as the fact itself.",
+       "a": "consequences",
+       "ev": [
+        "all consequences of that fact spring into the mind simultaneously with it"
+       ],
+       "ex": "simultaneously = at the same moment. Для ML это важно: из того, что мы знаем код модели, не следует, что мы знаем, как она себя поведёт.",
+       "id": 9
+      },
+      {
+       "q": "A digital computer could not predict a differential analyser's answers exactly, but it could give the right ______ of answer.",
+       "a": "sort",
+       "ev": [
+        "but it would be quite capable of giving the right sort of answer"
+       ],
+       "ex": "«the right sort of answer» = ответ правильного вида. Пропуск стоит перед «of answer», поэтому подходит только sort.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–12",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does the writer describe choosing between 3.12, 3.13, 3.14, 3.15 and 3.16 with certain probabilities?",
+       "a": "B",
+       "opts": [
+        "to show that computers calculate π more accurately than people",
+        "to show that a digital computer could give answers resembling those of a continuous machine",
+        "to prove that the nervous system is a discrete-state machine",
+        "to criticise the differential analyser for being inaccurate"
+       ],
+       "ev": [
+        "Under these circumstances it would be very difficult for the interrogator to distinguish the differential analyser from the digital computer."
+       ],
+       "ex": "Случайный выбор по распределению делает ответы цифровой машины похожими на ответы непрерывной. Это та же идея, что сэмплирование следующего токена в языковых моделях: выбор не всегда самого вероятного варианта, а по вероятностям.",
+       "id": 11
+      },
+      {
+       "q": "How does the writer respond to the argument from continuity in the nervous system?",
+       "a": "B",
+       "opts": [
+        "He denies that the nervous system is continuous.",
+        "He accepts the difference but says the interrogator could not make use of it in the game.",
+        "He claims that discrete-state machines are superior to continuous ones.",
+        "He says the argument applies only to animal brains."
+       ],
+       "ev": [
+        "But if we adhere to the conditions of the imitation game, the interrogator will not be able to take any advantage of this difference."
+       ],
+       "ex": "«It is true that a discrete-state machine must be different» — разницу он признаёт, поэтому A неверно. Но в условиях игры её не заметить.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "short",
+     "limit": 2,
+     "instructions": "Answer the question. Choose NO MORE THAN TWO WORDS from the passage.",
+     "questions": [
+      {
+       "q": "Which machine does the writer use as an example of a simpler continuous machine?",
+       "a": "differential analyser",
+       "alt": [
+        "differential analyzer"
+       ],
+       "ev": [
+        "A differential analyser will do very well."
+       ],
+       "ex": "Дифференциальный анализатор — аналоговая вычислительная машина для решения дифференциальных уравнений.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 16,
+   "title": "The Argument from Informality of Behaviour",
+   "note": "Objection (8), from \"It is not possible to produce a set of rules...\" to \"...replies to untried values.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "h": "(8) The Argument from Informality of Behaviour"
+    },
+    {
+     "p": "It is not possible to produce a set of rules purporting to describe what a man should do in every conceivable set of circumstances. One might for instance have a rule that one is to stop when one sees a red traffic light, and to go if one sees a green one, but what if by some fault both appear together? One may perhaps decide that it is safest to stop. But some further difficulty may well arise from this decision later. To attempt to provide rules of conduct to cover every eventuality, even those arising from traffic lights, appears to be impossible. With all this I agree."
+    },
+    {
+     "p": "From this it is argued that we cannot be machines. I shall try to reproduce the argument, but I fear I shall hardly do it justice. It seems to run something like this. \"if each man had a definite set of rules of conduct by which he regulated his life he would be no better than a machine. But there are no such rules, so men cannot be machines.\" The undistributed middle is glaring. I do not think the argument is ever put quite like this, but I believe this is the argument used nevertheless. There may however be a certain confusion between \"rules of conduct\" and \"laws of behaviour\" to cloud the issue. By \"rules of conduct\" I mean precepts such as \"Stop if you see red lights,\" on which one can act, and of which one can be conscious. By \"laws of behaviour\" I mean laws of nature as applied to a man's body such as \"if you pinch him he will squeak.\" If we substitute \"laws of behaviour which regulate his life\" for \"laws of conduct by which he regulates his life\" in the argument quoted the undistributed middle is no longer insuperable. For we believe that it is not only true that being regulated by laws of behaviour implies being some sort of machine (though not necessarily a discrete-state machine), but that conversely being such a machine implies being regulated by such laws. However, we cannot so easily convince ourselves of the absence of complete laws of behaviour as of complete rules of conduct. The only way we know of for finding such laws is scientific observation, and we certainly know of no circumstances under which we could say, \"We have searched enough. There are no such laws.\""
+    },
+    {
+     "p": "We can demonstrate more forcibly that any such statement would be unjustified. For suppose we could be sure of finding such laws if they existed. Then given a discrete-state machine it should certainly be possible to discover by observation sufficient about it to predict its future behaviour, and this within a reasonable time, say a thousand years. But this does not seem to be the case. I have set up on the Manchester computer a small programme using only 1,000 units of storage, whereby the machine supplied with one sixteen-figure number replies with another within two seconds. I would defy anyone to learn from these replies sufficient about the programme to be able to predict any replies to untried values."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "match",
+     "instructions": "The passage (objection 8) has three paragraphs, A–C. Which paragraph contains the following information? You may use any letter more than once.",
+     "options": [
+      {
+       "k": "A",
+       "t": "Paragraph 1: \"It is not possible to produce a set of rules...\""
+      },
+      {
+       "k": "B",
+       "t": "Paragraph 2: \"From this it is argued that we cannot be machines...\""
+      },
+      {
+       "k": "C",
+       "t": "Paragraph 3: \"We can demonstrate more forcibly...\""
+      }
+     ],
+     "questions": [
+      {
+       "q": "an example of a rule that fails when two signals conflict",
+       "a": "A",
+       "ev": [
+        "but what if by some fault both appear together?"
+       ],
+       "ex": "Пример со светофором, на котором горят и красный, и зелёный.",
+       "id": 1
+      },
+      {
+       "q": "a description of an experiment the writer has carried out on a real computer",
+       "a": "C",
+       "ev": [
+        "I have set up on the Manchester computer a small programme"
+       ],
+       "ex": "Программа на манчестерском компьютере — его собственный опыт.",
+       "id": 2
+      },
+      {
+       "q": "a distinction between two kinds of regularity in human behaviour",
+       "a": "B",
+       "ev": [
+        "a certain confusion between \"rules of conduct\" and \"laws of behaviour\""
+       ],
+       "ex": "rules of conduct (правила, которым человек следует сознательно) и laws of behaviour (законы природы, которым подчиняется тело).",
+       "id": 3
+      },
+      {
+       "q": "a claim that observation could never justify saying that certain laws do not exist",
+       "a": "B",
+       "ev": [
+        "we certainly know of no circumstances under which we could say, \"We have searched enough. There are no such laws.\""
+       ],
+       "ex": "Конец абзаца B. Ловушка: абзац C начинается похоже («any such statement would be unjustified»), но там уже доказательство, а сама мысль сформулирована в B.",
+       "id": 4
+      },
+      {
+       "q": "an imaginary time limit used to make an argument",
+       "a": "C",
+       "ev": [
+        "within a reasonable time, say a thousand years"
+       ],
+       "ex": "say a thousand years = например, тысяча лет.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "It is impossible to write rules of conduct that cover every possible situation.",
+       "a": "YES",
+       "ev": [
+        "appears to be impossible. With all this I agree."
+       ],
+       "ex": "«With all this I agree» — автор согласен с этой частью возражения. Спорит он только с выводом, что поэтому люди не машины.",
+       "id": 6
+      },
+      {
+       "q": "People who use this argument usually state it in exactly the form the writer gives.",
+       "a": "NO",
+       "ev": [
+        "I do not think the argument is ever put quite like this"
+       ],
+       "ex": "never put quite like this = никогда не формулируют именно так. Он реконструирует довод своими словами.",
+       "id": 7
+      },
+      {
+       "q": "Being regulated by laws of behaviour implies being some kind of machine.",
+       "a": "YES",
+       "ev": [
+        "being regulated by laws of behaviour implies being some sort of machine"
+       ],
+       "ex": "Почти дословно. Оговорка в скобках: необязательно дискретной машиной.",
+       "id": 8
+      },
+      {
+       "q": "Most people are unaware of the difference between rules of conduct and laws of behaviour.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "There may however be a certain confusion between \"rules of conduct\" and \"laws of behaviour\" to cloud the issue."
+       ],
+       "ex": "Сказано, что путаница может мешать в этом споре. Что большинство людей не видят разницы, не сказано. Ловушка: обобщение «most people».",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+     "questions": [
+      {
+       "q": "The writer's programme on the Manchester computer used only ______ units of storage.",
+       "a": "1,000",
+       "alt": [
+        "1000",
+        "thousand"
+       ],
+       "ev": [
+        "using only 1,000 units of storage"
+       ],
+       "ex": "Числа на экзамене можно писать цифрами.",
+       "id": 10
+      },
+      {
+       "q": "Given one sixteen-figure number, the machine replies with another within ______ seconds.",
+       "a": "two",
+       "alt": [
+        "2"
+       ],
+       "ev": [
+        "replies with another within two seconds"
+       ],
+       "ex": "two или 2 — оба варианта засчитываются.",
+       "id": 11
+      },
+      {
+       "q": "\"If you pinch him he will squeak\" is given as an example of a law of ______.",
+       "a": "behaviour",
+       "alt": [
+        "behavior"
+       ],
+       "ev": [
+        "By \"laws of behaviour\" I mean laws of nature as applied to a man's body"
+       ],
+       "ex": "Ловушка: «rules of conduct» — это правила вроде «стой на красный», а щипок и писк — закон поведения тела.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What does the writer challenge the reader to do in the final paragraph?",
+       "a": "B",
+       "opts": [
+        "write a programme that replies within two seconds",
+        "work out enough about his programme from its replies to predict its answers to new inputs",
+        "discover the complete laws of human behaviour within a thousand years",
+        "build a machine that uses fewer than 1,000 units of storage"
+       ],
+       "ev": [
+        "I would defy anyone to learn from these replies sufficient about the programme to be able to predict any replies to untried values."
+       ],
+       "ex": "defy anyone = бросаю вызов любому. Даже маленькую программу нельзя разгадать по её ответам. Сегодня с той же проблемой сталкиваются, когда пытаются понять нейросеть как «чёрный ящик» по парам вход-выход.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 17,
+   "title": "Extrasensory Perception",
+   "note": "Objection (9) and the start of section 7, \"Learning Machines\".",
+   "minutes": 20,
+   "text": [
+    {
+     "h": "(9) The Argument from Extrasensory Perception"
+    },
+    {
+     "p": "I assume that the reader is familiar with the idea of extrasensory perception, and the meaning of the four items of it, viz., telepathy, clairvoyance, precognition and psychokinesis. These disturbing phenomena seem to deny all our usual scientific ideas. How we should like to discredit them! Unfortunately the statistical evidence, at least for telepathy, is overwhelming. It is very difficult to rearrange one's ideas so as to fit these new facts in. Once one has accepted them it does not seem a very big step to believe in ghosts and bogies. The idea that our bodies move simply according to the known laws of physics, together with some others not yet discovered but somewhat similar, would be one of the first to go."
+    },
+    {
+     "p": "This argument is to my mind quite a strong one. One can say in reply that many scientific theories seem to remain workable in practice, in spite of clashing with ESP; that in fact one can get along very nicely if one forgets about it. This is rather cold comfort, and one fears that thinking is just the kind of phenomenon where ESP may be especially relevant."
+    },
+    {
+     "p": "A more specific argument based on ESP might run as follows: \"Let us play the imitation game, using as witnesses a man who is good as a telepathic receiver, and a digital computer. The interrogator can ask such questions as 'What suit does the card in my right hand belong to?' The man by telepathy or clairvoyance gives the right answer 130 times out of 400 cards. The machine can only guess at random, and perhaps gets 104 right, so the interrogator makes the right identification.\" There is an interesting possibility which opens here. Suppose the digital computer contains a random number generator. Then it will be natural to use this to decide what answer to give. But then the random number generator will be subject to the psychokinetic powers of the interrogator. Perhaps this psychokinesis might cause the machine to guess right more often than would be expected on a probability calculation, so that the interrogator might still be unable to make the right identification. On the other hand, he might be able to guess right without any questioning, by clairvoyance. With ESP anything may happen."
+    },
+    {
+     "p": "If telepathy is admitted it will be necessary to tighten our test up. The situation could be regarded as analogous to that which would occur if the interrogator were talking to himself and one of the competitors was listening with his ear to the wall. To put the competitors into a \"telepathy-proof room\" would satisfy all requirements."
+    },
+    {
+     "h": "7. Learning Machines"
+    },
+    {
+     "p": "The reader will have anticipated that I have no very convincing arguments of a positive nature to support my views. If I had I should not have taken such pains to point out the fallacies in contrary views. Such evidence as I have I shall now give."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The writer assumes that readers already know what extrasensory perception is.",
+       "a": "TRUE",
+       "ev": [
+        "I assume that the reader is familiar with the idea of extrasensory perception"
+       ],
+       "ex": "familiar with = already know.",
+       "id": 1
+      },
+      {
+       "q": "According to the writer, the statistical evidence for clairvoyance is overwhelming.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Unfortunately the statistical evidence, at least for telepathy, is overwhelming."
+       ],
+       "ex": "Ловушка с оговоркой: «at least for telepathy» — сказано только про телепатию. Про ясновидение ни да, ни нет.",
+       "id": 2
+      },
+      {
+       "q": "The writer considers the argument from ESP to be a weak one.",
+       "a": "FALSE",
+       "ev": [
+        "This argument is to my mind quite a strong one."
+       ],
+       "ex": "quite a strong one ≠ weak. Сегодня это место кажется странным, но в 1950 году опыты Райна по телепатии воспринимали всерьёз.",
+       "id": 3
+      },
+      {
+       "q": "In the card example, the man with telepathic ability gets more answers right than the machine.",
+       "a": "TRUE",
+       "ev": [
+        "gives the right answer 130 times out of 400 cards",
+        "perhaps gets 104 right"
+       ],
+       "ex": "130 > 104. Случайное угадывание масти даёт 1/4 от 400 = 100, поэтому 104 — это обычная удача.",
+       "id": 4
+      },
+      {
+       "q": "The writer has personally carried out tests of telepathy.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "О его собственных опытах нет ни слова. Пример с картами — мысленный эксперимент («might run as follows»).",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "A digital computer playing the game might use a random number ______ to decide its answers.",
+       "a": "generator",
+       "ev": [
+        "Suppose the digital computer contains a random number generator."
+       ],
+       "ex": "random number generator = генератор случайных чисел.",
+       "id": 6
+      },
+      {
+       "q": "However, this device might be affected by the interrogator's ______ powers.",
+       "a": "psychokinetic",
+       "ev": [
+        "subject to the psychokinetic powers of the interrogator"
+       ],
+       "ex": "Нужно прилагательное перед «powers», поэтому psychokinesis не подходит, только psychokinetic.",
+       "id": 7
+      },
+      {
+       "q": "To stop telepathy, the competitors could be placed in a ______ room.",
+       "a": "telepathy-proof",
+       "ev": [
+        "To put the competitors into a \"telepathy-proof room\" would satisfy all requirements."
+       ],
+       "ex": "Слово через дефис считается одним словом. -proof = защищённый от (waterproof, soundproof).",
+       "id": 8
+      },
+      {
+       "q": "The writer admits that he has no very convincing arguments of a ______ nature to support his views.",
+       "a": "positive",
+       "ev": [
+        "I have no very convincing arguments of a positive nature to support my views"
+       ],
+       "ex": "positive arguments = доводы «за» свою позицию, а не опровержение чужих.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "match",
+     "instructions": "Look at the following statements and the list of the four items of ESP below. Match each statement with the correct item, A–D.",
+     "options": [
+      {
+       "k": "A",
+       "t": "telepathy"
+      },
+      {
+       "k": "B",
+       "t": "clairvoyance"
+      },
+      {
+       "k": "C",
+       "t": "precognition"
+      },
+      {
+       "k": "D",
+       "t": "psychokinesis"
+      }
+     ],
+     "questions": [
+      {
+       "q": "could influence the machine's random number generator",
+       "a": "D",
+       "ev": [
+        "the random number generator will be subject to the psychokinetic powers of the interrogator"
+       ],
+       "ex": "Психокинез — воздействие на предметы силой мысли.",
+       "id": 10
+      },
+      {
+       "q": "might allow the interrogator to guess correctly without asking any questions",
+       "a": "B",
+       "ev": [
+        "he might be able to guess right without any questioning, by clairvoyance"
+       ],
+       "ex": "without any questioning = without asking any questions.",
+       "id": 11
+      },
+      {
+       "q": "is the only one for which the writer calls the statistical evidence overwhelming",
+       "a": "A",
+       "ev": [
+        "at least for telepathy, is overwhelming"
+       ],
+       "ex": "Precognition (предвидение) только названо в списке, это лишний вариант.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why has the writer spent so much effort pointing out mistakes in opposing views?",
+       "a": "B",
+       "opts": [
+        "because he enjoys philosophical debate",
+        "because he lacks strong positive arguments for his own position",
+        "because the opposing views are widely held",
+        "because ESP has disproved those views"
+       ],
+       "ev": [
+        "If I had I should not have taken such pains to point out the fallacies in contrary views."
+       ],
+       "ex": "«If I had [convincing arguments] I should not have taken such pains» — будь у него сильные доводы «за», он не стал бы так стараться опровергать противников.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 18,
+   "title": "Supercritical Minds and the Programming Problem",
+   "note": "Section 7, from \"Let us return for a moment to Lady Lovelace's objection...\" to \"...more expeditious method seems desirable.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "Let us return for a moment to Lady Lovelace's objection, which stated that the machine can only do what we tell it to do. One could say that a man can \"inject\" an idea into the machine, and that it will respond to a certain extent and then drop into quiescence, like a piano string struck by a hammer. Another simile would be an atomic pile of less than critical size: an injected idea is to correspond to a neutron entering the pile from without. Each such neutron will cause a certain disturbance which eventually dies away. If, however, the size of the pile is sufficiently increased, the disturbance caused by such an incoming neutron will very likely go on and on increasing until the whole pile is destroyed. Is there a corresponding phenomenon for minds, and is there one for machines? There does seem to be one for the human mind. The majority of them seem to be \"subcritical,\" i.e., to correspond in this analogy to piles of subcritical size. An idea presented to such a mind will on average give rise to less than one idea in reply. A smallish proportion are supercritical. An idea presented to such a mind that may give rise to a whole \"theory\" consisting of secondary, tertiary and more remote ideas. Animals minds seem to be very definitely subcritical. Adhering to this analogy we ask, \"Can a machine be made to be supercritical?\""
+    },
+    {
+     "p": "The \"skin-of-an-onion\" analogy is also helpful. In considering the functions of the mind or the brain we find certain operations which we can explain in purely mechanical terms. This we say does not correspond to the real mind: it is a sort of skin which we must strip off if we are to find the real mind. But then in what remains we find a further skin to be stripped off, and so on. Proceeding in this way do we ever come to the \"real\" mind, or do we eventually come to the skin which has nothing in it? In the latter case the whole mind is mechanical. (It would not be a discrete-state machine however. We have discussed this.)"
+    },
+    {
+     "p": "These last two paragraphs do not claim to be convincing arguments. They should rather be described as \"recitations tending to produce belief.\""
+    },
+    {
+     "p": "The only really satisfactory support that can be given for the view expressed at the beginning of §6, will be that provided by waiting for the end of the century and then doing the experiment described. But what can we say in the meantime? What steps should be taken now if the experiment is to be successful?"
+    },
+    {
+     "p": "As I have explained, the problem is mainly one of programming. Advances in engineering will have to be made too, but it seems unlikely that these will not be adequate for the requirements. Estimates of the storage capacity of the brain vary from 10¹⁰ to 10¹⁵ binary digits. I incline to the lower values and believe that only a very small fraction is used for the higher types of thinking. Most of it is probably used for the retention of visual impressions, I should be surprised if more than 10⁹ was required for satisfactory playing of the imitation game, at any rate against a blind man. (Note: The capacity of the Encyclopaedia Britannica, 11th edition, is 2 × 10⁹) A storage capacity of 10⁷, would be a very practicable possibility even by present techniques. It is probably not necessary to increase the speed of operations of the machines at all. Parts of modern machines which can be regarded as analogs of nerve cells work about a thousand times faster than the latter. This should provide a \"margin of safety\" which could cover losses of speed arising in many ways, Our problem then is to find out how to programme these machines to play the game. At my present rate of working I produce about a thousand digits of programme a day, so that about sixty workers, working steadily through the fifty years might accomplish the job, if nothing went into the wastepaper basket. Some more expeditious method seems desirable."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "kind": "match",
+     "instructions": "Look at the following descriptions and the list of images below. Match each description with the correct image, A–D. There is one extra image you do not need.",
+     "options": [
+      {
+       "k": "A",
+       "t": "a piano string"
+      },
+      {
+       "k": "B",
+       "t": "an atomic pile"
+      },
+      {
+       "k": "C",
+       "t": "the skin of an onion"
+      },
+      {
+       "k": "D",
+       "t": "a telephone exchange"
+      }
+     ],
+     "questions": [
+      {
+       "q": "shows how an idea could set off an ever-growing chain of further ideas once a certain size is reached",
+       "a": "B",
+       "ev": [
+        "will very likely go on and on increasing until the whole pile is destroyed"
+       ],
+       "ex": "Атомный котёл (реактор): ниже критического размера возмущение затухает, выше — нарастает цепная реакция.",
+       "id": 1
+      },
+      {
+       "q": "illustrates a machine that responds briefly to an idea and then falls silent, as if struck",
+       "a": "A",
+       "ev": [
+        "like a piano string struck by a hammer"
+       ],
+       "ex": "drop into quiescence = затихнуть. Ключевое слово — struck.",
+       "id": 2
+      },
+      {
+       "q": "raises the possibility that, when every mechanical layer is removed, nothing will be left",
+       "a": "C",
+       "ev": [
+        "do we eventually come to the skin which has nothing in it?"
+       ],
+       "ex": "Снимаем «механические» слои ума, как кожуру луковицы. Если внутри пусто, весь ум механичен. Телефонной станции в тексте нет, это лишний вариант.",
+       "id": 3
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–8",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Most human minds are supercritical.",
+       "a": "NO",
+       "ev": [
+        "The majority of them seem to be \"subcritical,\""
+       ],
+       "ex": "Большинство — subcritical. Supercritical только «a smallish proportion».",
+       "id": 4
+      },
+      {
+       "q": "Animal minds appear to be subcritical.",
+       "a": "YES",
+       "ev": [
+        "Animals minds seem to be very definitely subcritical."
+       ],
+       "ex": "very definitely subcritical.",
+       "id": 5
+      },
+      {
+       "q": "The writer presents the atomic pile and onion analogies as convincing proof.",
+       "a": "NO",
+       "ev": [
+        "These last two paragraphs do not claim to be convincing arguments."
+       ],
+       "ex": "Он сам называет их «recitations tending to produce belief» — словами, которые склоняют поверить, а не доказательством.",
+       "id": 6
+      },
+      {
+       "q": "Progress in engineering will probably be sufficient for the experiment.",
+       "a": "YES",
+       "ev": [
+        "it seems unlikely that these will not be adequate for the requirements"
+       ],
+       "ex": "Двойное отрицание: unlikely that... will not be adequate = скорее всего будут достаточны. Классическая ловушка IELTS.",
+       "id": 7
+      },
+      {
+       "q": "Machines will need to operate much faster before they can play the imitation game.",
+       "a": "NO",
+       "ev": [
+        "It is probably not necessary to increase the speed of operations of the machines at all."
+       ],
+       "ex": "not necessary... at all ≠ need to be much faster.",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–12",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the notes. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Main difficulty in preparing the experiment: ______",
+       "a": "programming",
+       "ev": [
+        "the problem is mainly one of programming"
+       ],
+       "ex": "mainly one of programming = в основном это задача программирования.",
+       "id": 9
+      },
+      {
+       "q": "Most of the brain's storage is probably used to keep ______",
+       "a": "visual impressions",
+       "ev": [
+        "used for the retention of visual impressions"
+       ],
+       "ex": "retention = сохранение, keep.",
+       "id": 10
+      },
+      {
+       "q": "Machine parts that resemble nerve cells work about a ______ times faster than them.",
+       "a": "thousand",
+       "alt": [
+        "1000",
+        "1,000"
+       ],
+       "ev": [
+        "work about a thousand times faster than the latter"
+       ],
+       "ex": "the latter = последние, то есть нервные клетки.",
+       "id": 11
+      },
+      {
+       "q": "The writer produces roughly a thousand digits of programme per ______.",
+       "a": "day",
+       "ev": [
+        "about a thousand digits of programme a day"
+       ],
+       "ex": "a day = per day.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What does the writer conclude after estimating that sixty workers would need fifty years to write the programme?",
+       "a": "C",
+       "opts": [
+        "The project should be abandoned.",
+        "More programmers should be employed.",
+        "A quicker way of producing the programme is needed.",
+        "The machines need a larger storage capacity."
+       ],
+       "ev": [
+        "Some more expeditious method seems desirable."
+       ],
+       "ex": "expeditious = быстрый, эффективный. Это ключевой поворот статьи: вместо того чтобы писать программу вручную, машину нужно учить. Это и есть основная идея машинного обучения.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 19,
+   "title": "The Child Machine",
+   "note": "From \"In the process of trying to imitate an adult human mind...\" to the example of Helen Keller.",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "In the process of trying to imitate an adult human mind we are bound to think a good deal about the process which has brought it to the state that it is in. We may notice three components."
+    },
+    {
+     "p": "(a) The initial state of the mind, say at birth,"
+    },
+    {
+     "p": "(b) The education to which it has been subjected,"
+    },
+    {
+     "p": "(c) Other experience, not to be described as education, to which it has been subjected."
+    },
+    {
+     "p": "Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's? If this were then subjected to an appropriate course of education one would obtain the adult brain. Presumably the child brain is something like a notebook as one buys it from the stationer's. Rather little mechanism, and lots of blank sheets. (Mechanism and writing are from our point of view almost synonymous.) Our hope is that there is so little mechanism in the child brain that something like it can be easily programmed. The amount of work in the education we can assume, as a first approximation, to be much the same as for the human child."
+    },
+    {
+     "p": "We have thus divided our problem into two parts. The child programme and the education process. These two remain very closely connected. We cannot expect to find a good child machine at the first attempt. One must experiment with teaching one such machine and see how well it learns. One can then try another and see if it is better or worse. There is an obvious connection between this process and evolution, by the identifications"
+    },
+    {
+     "p": "Structure of the child machine = hereditary material"
+    },
+    {
+     "p": "Changes of the child machine = mutation,"
+    },
+    {
+     "p": "Natural selection = judgment of the experimenter"
+    },
+    {
+     "p": "One may hope, however, that this process will be more expeditious than evolution. The survival of the fittest is a slow method for measuring advantages. The experimenter, by the exercise of intelligence, should be able to speed it up. Equally important is the fact that he is not restricted to random mutations. If he can trace a cause for some weakness he can probably think of the kind of mutation which will improve it."
+    },
+    {
+     "p": "It will not be possible to apply exactly the same teaching process to the machine as to a normal child. It will not, for instance, be provided with legs, so that it could not be asked to go out and fill the coal scuttle. Possibly it might not have eyes. But however well these deficiencies might be overcome by clever engineering, one could not send the creature to school without the other children making excessive fun of it. It must be given some tuition. We need not be too concerned about the legs, eyes, etc. The example of Miss Helen Keller shows that education can take place provided that communication in both directions between teacher and pupil can take place by some means or other."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–3",
+     "kind": "match",
+     "instructions": "Turing compares the process of developing a child machine with evolution. Match each item (1–3) with its equivalent in evolution, A–E.",
+     "options": [
+      {
+       "k": "A",
+       "t": "hereditary material"
+      },
+      {
+       "k": "B",
+       "t": "mutation"
+      },
+      {
+       "k": "C",
+       "t": "natural selection"
+      },
+      {
+       "k": "D",
+       "t": "the adult brain"
+      },
+      {
+       "k": "E",
+       "t": "education"
+      }
+     ],
+     "questions": [
+      {
+       "q": "the structure of the child machine",
+       "a": "A",
+       "ev": [
+        "Structure of the child machine = hereditary material"
+       ],
+       "ex": "Структура машины соответствует наследственному материалу. D и E — слова из текста, но в списке соответствий их нет.",
+       "id": 1
+      },
+      {
+       "q": "changes made to the child machine",
+       "a": "B",
+       "ev": [
+        "Changes of the child machine = mutation"
+       ],
+       "ex": "Изменения машины соответствуют мутациям. Сегодня это похоже на эволюционные алгоритмы и поиск архитектур нейросетей (neural architecture search).",
+       "id": 2
+      },
+      {
+       "q": "the judgment of the experimenter",
+       "a": "C",
+       "ev": [
+        "Natural selection = judgment of the experimenter"
+       ],
+       "ex": "Отбор делает экспериментатор: он решает, какая машина учится лучше. В современном ML ту же роль играет оценка на валидационной выборке.",
+       "id": 3
+      }
+     ]
+    },
+    {
+     "title": "Questions 4–8",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing believes that programming a simulation of the adult mind directly is the better approach.",
+       "a": "FALSE",
+       "ev": [
+        "Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's?"
+       ],
+       "ex": "Тьюринг предлагает обратное: моделировать ум ребёнка и затем обучать его. По сути это идея современного ML: не прописывать знания вручную, а получать их обучением на данных.",
+       "id": 4
+      },
+      {
+       "q": "Turing estimates that educating a child machine would take roughly as much work as educating a human child.",
+       "a": "TRUE",
+       "ev": [
+        "The amount of work in the education we can assume, as a first approximation, to be much the same as for the human child."
+       ],
+       "ex": "as a first approximation = в первом приближении, much the same = roughly as much. Это перефраз, а не точная цитата.",
+       "id": 5
+      },
+      {
+       "q": "Turing expects that a good child machine will probably be found at the first attempt.",
+       "a": "FALSE",
+       "ev": [
+        "We cannot expect to find a good child machine at the first attempt."
+       ],
+       "ex": "Прямое противоречие: cannot expect. Нужно экспериментировать и сравнивать машины между собой.",
+       "id": 6
+      },
+      {
+       "q": "Like evolution, the experimenter can only make random changes to the machine.",
+       "a": "FALSE",
+       "ev": [
+        "he is not restricted to random mutations"
+       ],
+       "ex": "Ловушка в слове «Like»: сравнение с эволюцией в тексте есть, но экспериментатор как раз не ограничен случайными мутациями. Он может найти причину слабости и исправить её целенаправленно.",
+       "id": 7
+      },
+      {
+       "q": "Turing had already built a child machine that was equipped with eyes.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Possibly it might not have eyes."
+       ],
+       "ex": "Сказано только, что у машины, возможно, не будет глаз. О том, что Тьюринг уже что-то построил, на этой странице нет ни слова.",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–11",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Turing suggests that a child's brain resembles a new ______ from a stationer's,",
+       "a": "notebook",
+       "ev": [
+        "something like a notebook as one buys it from the stationer's"
+       ],
+       "ex": "«like a notebook as one buys it from the stationer's» — тетрадь, только что купленная в канцелярском магазине.",
+       "id": 9
+      },
+      {
+       "q": "...which contains very little ______ but many empty pages.",
+       "a": "mechanism",
+       "ev": [
+        "Rather little mechanism, and lots of blank sheets."
+       ],
+       "ex": "blank sheets = empty pages. Мало встроенного механизма и много места для записи. Похоже на нейросеть до обучения: архитектура задана, а знания появляются из данных.",
+       "id": 10
+      },
+      {
+       "q": "He hopes that improving machines by experiment will be more ______ than natural evolution.",
+       "a": "expeditious",
+       "ev": [
+        "this process will be more expeditious than evolution"
+       ],
+       "ex": "expeditious = быстрый, оперативный. Полезное академическое слово. Синоним в тексте — speed it up.",
+       "id": 11
+      }
+     ]
+    },
+    {
+     "title": "Questions 12–13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does Turing mention Helen Keller?",
+       "a": "B",
+       "opts": [
+        "to show that a learning machine must have eyes and legs",
+        "to show that education is possible if teacher and pupil can communicate in both directions",
+        "to argue that children with disabilities learn faster than other children",
+        "to give an example of a famous teacher"
+       ],
+       "ev": [
+        "education can take place provided that communication in both directions between teacher and pupil can take place by some means or other"
+       ],
+       "ex": "Хелен Келлер была слепоглухой, но получила образование. Отсюда вывод: ноги и глаза не обязательны, нужен двусторонний канал связи. A — обратный смысл.",
+       "id": 12
+      },
+      {
+       "q": "What does Turing say would happen if the machine were sent to school?",
+       "a": "B",
+       "opts": [
+        "It could not attend because it has no legs.",
+        "The other children would make fun of it too much.",
+        "The teachers would refuse to teach it.",
+        "It would learn faster than the other pupils."
+       ],
+       "ev": [
+        "one could not send the creature to school without the other children making excessive fun of it"
+       ],
+       "ex": "make excessive fun of = чересчур смеяться над. Ловушка A: про ноги говорится раньше, в примере с ведром для угля, а не про школу.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 20,
+   "title": "Rewards, Punishments and Built-in Logic",
+   "note": "From \"We normally associate punishments and rewards...\" to \"Do not go too near the edge.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "We normally associate punishments and rewards with the teaching process. Some simple child machines can be constructed or programmed on this sort of principle. The machine has to be so constructed that events which shortly preceded the occurrence of a punishment signal are unlikely to be repeated, whereas a reward signal increased the probability of repetition of the events which led up to it. These definitions do not presuppose any feelings on the part of the machine. I have done some experiments with one such child machine, and succeeded in teaching it a few things, but the teaching method was too unorthodox for the experiment to be considered really successful."
+    },
+    {
+     "p": "The use of punishments and rewards can at best be a part of the teaching process. Roughly speaking, if the teacher has no other means of communicating to the pupil, the amount of information which can reach him does not exceed the total number of rewards and punishments applied. By the time a child has learnt to repeat \"Casabianca\" he would probably feel very sore indeed, if the text could only be discovered by a \"Twenty Questions\" technique, every \"NO\" taking the form of a blow. It is necessary therefore to have some other \"unemotional\" channels of communication. If these are available it is possible to teach a machine by punishments and rewards to obey orders given in some language, e.g., a symbolic language. These orders are to be transmitted through the \"unemotional\" channels. The use of this language will diminish greatly the number of punishments and rewards required."
+    },
+    {
+     "p": "Opinions may vary as to the complexity which is suitable in the child machine. One might try to make it as simple as possible consistently with the general principles. Alternatively one might have a complete system of logical inference \"built in.\" In the latter case the store would be largely occupied with definitions and propositions. The propositions would have various kinds of status, e.g., well-established facts, conjectures, mathematically proved theorems, statements given by an authority, expressions having the logical form of proposition but not belief-value. Certain propositions may be described as \"imperatives.\" The machine should be so constructed that as soon as an imperative is classed as \"well established\" the appropriate action automatically takes place. To illustrate this, suppose the teacher says to the machine, \"Do your homework now.\" This may cause \"Teacher says 'Do your homework now' \" to be included amongst the well-established facts. Another such fact might be, \"Everything that teacher says is true.\" Combining these may eventually lead to the imperative, \"Do your homework now,\" being included amongst the well-established facts, and this, by the construction of the machine, will mean that the homework actually gets started, but the effect is very satisfactory. The processes of inference used by the machine need not be such as would satisfy the most exacting logicians. There might for instance be no hierarchy of types. But this need not mean that type fallacies will occur, any more than we are bound to fall over unfenced cliffs. Suitable imperatives (expressed within the systems, not forming part of the rules of the system) such as \"Do not use a class unless it is a subclass of one which has been mentioned by teacher\" can have a similar effect to \"Do not go too near the edge.\""
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "A machine that learns from reward and punishment signals would need to have feelings.",
+       "a": "NO",
+       "ev": [
+        "These definitions do not presuppose any feelings on the part of the machine"
+       ],
+       "ex": "do not presuppose = не предполагают. Сигнал награды — просто число, которое меняет вероятность действий. Так устроено обучение с подкреплением (reinforcement learning).",
+       "id": 1
+      },
+      {
+       "q": "Turing regards his own experiment with a child machine as a real success.",
+       "a": "NO",
+       "ev": [
+        "the teaching method was too unorthodox for the experiment to be considered really successful"
+       ],
+       "ex": "Он кое-чему научил машину (succeeded in teaching it a few things), но метод был слишком необычным, чтобы считать опыт по-настоящему успешным. Ловушка: слово succeeded в тексте есть.",
+       "id": 2
+      },
+      {
+       "q": "Rewards and punishments on their own are enough to educate a machine.",
+       "a": "NO",
+       "ev": [
+        "The use of punishments and rewards can at best be a part of the teaching process."
+       ],
+       "ex": "at best a part = в лучшем случае лишь часть. Нужны и другие, «бесстрастные» каналы связи.",
+       "id": 3
+      },
+      {
+       "q": "Teaching a machine to obey orders in a symbolic language would greatly reduce the number of rewards and punishments needed.",
+       "a": "YES",
+       "ev": [
+        "The use of this language will diminish greatly the number of punishments and rewards required."
+       ],
+       "ex": "diminish greatly = greatly reduce. Сегодня похоже работают языковые инструкции: модель учат следовать текстовым указаниям, а не только наградам.",
+       "id": 4
+      },
+      {
+       "q": "Most researchers prefer to build a complete system of logical inference into the child machine.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Opinions may vary as to the complexity which is suitable in the child machine."
+       ],
+       "ex": "Сказано лишь, что мнения расходятся, и описаны два варианта. О большинстве исследователей ничего нет. Ловушка: слово most.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the notes. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Events shortly before a ______ become less likely to be repeated.",
+       "a": "punishment signal",
+       "alt": [
+        "punishment"
+       ],
+       "ev": [
+        "events which shortly preceded the occurrence of a punishment signal are unlikely to be repeated"
+       ],
+       "ex": "«a punishment signal». Засчитывается и одно слово punishment.",
+       "id": 6
+      },
+      {
+       "q": "Without other channels, the information reaching the pupil cannot exceed the total number of rewards and ______.",
+       "a": "punishments",
+       "ev": [
+        "does not exceed the total number of rewards and punishments applied"
+       ],
+       "ex": "Ключевая мысль: награда несёт очень мало информации. Поэтому чистое обучение с подкреплением такое медленное.",
+       "id": 7
+      },
+      {
+       "q": "Discovering a poem through a \"______\" technique would be very painful if each wrong guess meant a blow.",
+       "a": "Twenty Questions",
+       "ev": [
+        "a \"Twenty Questions\" technique"
+       ],
+       "ex": "«Twenty Questions» — игра, где угадывают загаданное вопросами с ответом да/нет. Каждый ответ даёт всего 1 бит информации.",
+       "id": 8
+      },
+      {
+       "q": "Other channels of communication, which Turing calls ______, are also necessary.",
+       "a": "unemotional",
+       "ev": [
+        "It is necessary therefore to have some other \"unemotional\" channels of communication."
+       ],
+       "ex": "unemotional = без наград и наказаний, просто передача информации, как обучение на размеченных примерах (supervised learning).",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–13",
+     "kind": "match",
+     "instructions": "Complete each sentence with the correct ending, A–G.",
+     "options": [
+      {
+       "k": "A",
+       "t": "definitions and propositions."
+      },
+      {
+       "k": "B",
+       "t": "the appropriate action takes place automatically."
+      },
+      {
+       "k": "C",
+       "t": "need not satisfy the most demanding logicians."
+      },
+      {
+       "k": "D",
+       "t": "can work like a warning not to go too near a cliff edge."
+      },
+      {
+       "k": "E",
+       "t": "must include a strict hierarchy of types."
+      },
+      {
+       "k": "F",
+       "t": "statements given only by the teacher."
+      },
+      {
+       "k": "G",
+       "t": "cause the machine to stop working."
+      }
+     ],
+     "questions": [
+      {
+       "q": "If logical inference is built in, the machine's store would be largely occupied with",
+       "a": "A",
+       "ev": [
+        "the store would be largely occupied with definitions and propositions"
+       ],
+       "ex": "Почти дословно. F — ловушка: «statements given by an authority» — лишь один из видов утверждений.",
+       "id": 10
+      },
+      {
+       "q": "As soon as an imperative is classed as \"well established\",",
+       "a": "B",
+       "ev": [
+        "as soon as an imperative is classed as \"well established\" the appropriate action automatically takes place"
+       ],
+       "ex": "Это пример с «Do your homework now»: как только приказ признан установленным фактом, действие запускается само.",
+       "id": 11
+      },
+      {
+       "q": "The processes of inference used by the machine",
+       "a": "C",
+       "ev": [
+        "The processes of inference used by the machine need not be such as would satisfy the most exacting logicians."
+       ],
+       "ex": "exacting = demanding, требовательный. E противоречит тексту: «There might for instance be no hierarchy of types».",
+       "id": 12
+      },
+      {
+       "q": "Imperatives such as \"Do not use a class unless it is a subclass of one which has been mentioned by teacher\"",
+       "a": "D",
+       "ev": [
+        "can have a similar effect to \"Do not go too near the edge.\""
+       ],
+       "ex": "Такие правила защищают от логических ошибок так же, как совет не подходить к краю обрыва защищает от падения, хотя забора нет (unfenced cliffs).",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 21,
+   "title": "Changing Rules and the Ignorant Teacher",
+   "note": "From \"The imperatives that can be obeyed by a machine that has no limbs...\" to \"...they could not be unlearnt.\"",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "The imperatives that can be obeyed by a machine that has no limbs are bound to be of a rather intellectual character, as in the example (doing homework) given above. Important amongst such imperatives will be ones which regulate the order in which the rules of the logical system concerned are to be applied. For at each stage when one is using a logical system, there is a very large number of alternative steps, any of which one is permitted to apply, so far as obedience to the rules of the logical system is concerned. These choices make the difference between a brilliant and a footling reasoner, not the difference between a sound and a fallacious one. Propositions leading to imperatives of this kind might be \"When Socrates is mentioned, use the syllogism in Barbara\" or \"If one method has been proved to be quicker than another, do not use the slower method.\" Some of these may be \"given by authority,\" but others may be produced by the machine itself, e.g. by scientific induction."
+    },
+    {
+     "p": "The idea of a learning machine may appear paradoxical to some readers. How can the rules of operation of the machine change? They should describe completely how the machine will react whatever its history might be, whatever changes it might undergo. The rules are thus quite time-invariant. This is quite true. The explanation of the paradox is that the rules which get changed in the learning process are of a rather less pretentious kind, claiming only an ephemeral validity. The reader may draw a parallel with the Constitution of the United States."
+    },
+    {
+     "p": "An important feature of a learning machine is that its teacher will often be very largely ignorant of quite what is going on inside, although he may still be able to some extent to predict his pupil's behavior. This should apply most strongly to the later education of a machine arising from a child machine of well-tried design (or programme). This is in clear contrast with normal procedure when using a machine to do computations one's object is then to have a clear mental picture of the state of the machine at each moment in the computation. This object can only be achieved with a struggle. The view that \"the machine can only do what we know how to order it to do,\" appears strange in face of this. Most of the programmes which we can put into the machine will result in its doing something that we cannot make sense of at all, or which we regard as completely random behaviour. Intelligent behaviour presumably consists in a departure from the completely disciplined behaviour involved in computation, but a rather slight one, which does not give rise to random behaviour, or to pointless repetitive loops. Another important result of preparing our machine for its part in the imitation game by a process of teaching and learning is that \"human fallibility\" is likely to be omitted in a rather natural way, i.e., without special \"coaching.\" (The reader should reconcile this with the point of view on pages 23 and 24.) Processes that are learnt do not produce a hundred per cent certainty of result; if they did they could not be unlearnt."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–2",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "According to Turing, the choice between alternative logical steps decides whether a reasoner is",
+       "a": "B",
+       "opts": [
+        "sound or fallacious.",
+        "brilliant or poor.",
+        "fast or slow.",
+        "human or mechanical."
+       ],
+       "ev": [
+        "These choices make the difference between a brilliant and a footling reasoner, not the difference between a sound and a fallacious one."
+       ],
+       "ex": "footling = никчёмный, слабый. Ловушка A: оба слова есть в тексте, но с отрицанием «not the difference between a sound and a fallacious one».",
+       "id": 1
+      },
+      {
+       "q": "How does Turing explain the apparent paradox of a learning machine?",
+       "a": "B",
+       "opts": [
+        "The teacher can rewrite the machine's basic rules of operation.",
+        "The rules that change are less fundamental ones with only temporary validity.",
+        "A learning machine has no fixed rules at all.",
+        "He admits that the paradox cannot be explained."
+       ],
+       "ev": [
+        "the rules which get changed in the learning process are of a rather less pretentious kind, claiming only an ephemeral validity"
+       ],
+       "ex": "ephemeral = временный, less pretentious = скромнее. Аналогия с ML: код и архитектура модели неизменны, а меняются при обучении только веса.",
+       "id": 2
+      }
+     ]
+    },
+    {
+     "title": "Questions 3–8",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "All the imperatives that guide a learning machine must come from an authority.",
+       "a": "FALSE",
+       "ev": [
+        "Some of these may be \"given by authority,\" but others may be produced by the machine itself"
+       ],
+       "ex": "Ловушка в слове All: часть правил даётся извне, часть машина выводит сама.",
+       "id": 3
+      },
+      {
+       "q": "A machine may produce some of its own rules by means of scientific induction.",
+       "a": "TRUE",
+       "ev": [
+        "others may be produced by the machine itself, e.g. by scientific induction"
+       ],
+       "ex": "Индукция — вывод общих правил из примеров. Ровно этим занимается машинное обучение.",
+       "id": 4
+      },
+      {
+       "q": "The teacher of a learning machine will usually know exactly what is happening inside it.",
+       "a": "FALSE",
+       "ev": [
+        "its teacher will often be very largely ignorant of quite what is going on inside"
+       ],
+       "ex": "very largely ignorant = почти ничего не знает. Это проблема «чёрного ящика», которой сегодня занимается интерпретируемость (interpretability) нейросетей.",
+       "id": 5
+      },
+      {
+       "q": "Turing first compared learning machines to the US Constitution in an earlier publication.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "The reader may draw a parallel with the Constitution of the United States."
+       ],
+       "ex": "Конституция упомянута, но о прежних публикациях ничего не сказано. Если в утверждении есть детали, которых нет в тексте, ответ NOT GIVEN.",
+       "id": 6
+      },
+      {
+       "q": "Keeping a clear picture of a machine's state during an ordinary computation is easy.",
+       "a": "FALSE",
+       "ev": [
+        "This object can only be achieved with a struggle."
+       ],
+       "ex": "with a struggle = с трудом. Противоречит easy.",
+       "id": 7
+      },
+      {
+       "q": "Turing argues that a learnt process giving one hundred per cent certainty could not be unlearnt.",
+       "a": "TRUE",
+       "ev": [
+        "Processes that are learnt do not produce a hundred per cent certainty of result; if they did they could not be unlearnt."
+       ],
+       "ex": "Условие из второй половины предложения: if they did they could not be unlearnt. В ML похожая идея: модели выдают вероятности, а не полную уверенность, поэтому их можно дообучать.",
+       "id": 8
+      }
+     ]
+    },
+    {
+     "title": "Questions 9–10",
+     "kind": "short",
+     "limit": 3,
+     "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Apart from random behaviour, what else should intelligent behaviour not lead to?",
+       "a": "pointless repetitive loops",
+       "alt": [
+        "repetitive loops"
+       ],
+       "ev": [
+        "which does not give rise to random behaviour, or to pointless repetitive loops"
+       ],
+       "ex": "give rise to = приводить к. Интеллект, по Тьюрингу, — небольшое отклонение от строгой дисциплины вычислений: ещё не хаос, но уже не зацикливание.",
+       "id": 9
+      },
+      {
+       "q": "With which document does Turing suggest the reader compare a machine's changing rules?",
+       "a": "Constitution",
+       "alt": [
+        "the Constitution"
+       ],
+       "ev": [
+        "the Constitution of the United States"
+       ],
+       "ex": "«Constitution of the United States» — 5 слов, больше лимита, поэтому ответ Constitution. Аналогия: основной закон неизменен, но к нему принимают поправки.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–13",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Even if the teacher does not understand the machine's inner workings, he may still be able to ______ its behaviour to some extent.",
+       "a": "predict",
+       "ev": [
+        "he may still be able to some extent to predict his pupil's behavior"
+       ],
+       "ex": "Слово стоит в тексте после вставки «to some extent», поэтому его легко пропустить при поиске.",
+       "id": 11
+      },
+      {
+       "q": "Intelligent behaviour probably involves a slight ______ from the completely disciplined behaviour of computation.",
+       "a": "departure",
+       "ev": [
+        "Intelligent behaviour presumably consists in a departure from the completely disciplined behaviour involved in computation"
+       ],
+       "ex": "departure from = отклонение от. В тексте «a rather slight one» стоит после слова, а в задании slight перенесено вперёд.",
+       "id": 12
+      },
+      {
+       "q": "The view that a machine can only do what we know how to order it to do seems ______ in the light of this.",
+       "a": "strange",
+       "ev": [
+        "appears strange in face of this"
+       ],
+       "ex": "in face of this = in the light of this. Это ответ на возражение леди Лавлейс: обученная машина делает то, что учитель не программировал явно.",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 22,
+   "title": "Random Search and Where to Start",
+   "note": "From \"It is probably wise to include a random element...\" to the end of the paper.",
+   "minutes": 20,
+   "text": [
+    {
+     "p": "It is probably wise to include a random element in a learning machine. A random element is rather useful when we are searching for a solution of some problem. Suppose for instance we wanted to find a number between 50 and 200 which was equal to the square of the sum of its digits, we might start at 51 then try 52 and go on until we got a number that worked. Alternatively we might choose numbers at random until we got a good one. This method has the advantage that it is unnecessary to keep track of the values that have been tried, but the disadvantage that one may try the same one twice, but this is not very important if there are several solutions. The systematic method has the disadvantage that there may be an enormous block without any solutions in the region which has to be investigated first. Now the learning process may be regarded as a search for a form of behaviour which will satisfy the teacher (or some other criterion). Since there is probably a very large number of satisfactory solutions the random method seems to be better than the systematic. It should be noticed that it is used in the analogous process of evolution. But there the systematic method is not possible. How could one keep track of the different genetical combinations that had been tried, so as to avoid trying them again?"
+    },
+    {
+     "p": "We may hope that machines will eventually compete with men in all purely intellectual fields. But which are the best ones to start with? Even this is a difficult decision. Many people think that a very abstract activity, like the playing of chess, would be best. It can also be maintained that it is best to provide the machine with the best sense organs that money can buy, and then teach it to understand and speak English. This process could follow the normal teaching of a child. Things would be pointed out and named, etc. Again I do not know what the right answer is, but I think both approaches should be tried."
+    },
+    {
+     "p": "We can only see a short distance ahead, but we can see plenty there that needs to be done."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "kind": "match",
+     "instructions": "Look at the following statements (1–5) and the list of methods below. Match each statement with the correct method, A, B or C. You may use any letter more than once.",
+     "options": [
+      {
+       "k": "A",
+       "t": "the random method"
+      },
+      {
+       "k": "B",
+       "t": "the systematic method"
+      },
+      {
+       "k": "C",
+       "t": "both methods"
+      }
+     ],
+     "questions": [
+      {
+       "q": "It does not require a record of the values already tried.",
+       "a": "A",
+       "ev": [
+        "This method has the advantage that it is unnecessary to keep track of the values that have been tried"
+       ],
+       "ex": "«This method» относится к случайному выбору из предыдущего предложения. keep track of = вести учёт.",
+       "id": 1
+      },
+      {
+       "q": "It may test the same value more than once.",
+       "a": "A",
+       "ev": [
+        "the disadvantage that one may try the same one twice"
+       ],
+       "ex": "Недостаток случайного метода, который неважен, если решений несколько.",
+       "id": 2
+      },
+      {
+       "q": "It may waste effort on a large area that contains no solutions.",
+       "a": "B",
+       "ev": [
+        "The systematic method has the disadvantage that there may be an enormous block without any solutions in the region which has to be investigated first"
+       ],
+       "ex": "enormous block without any solutions = large area with no solutions. Этот аргумент через 60 лет подтвердили на практике: случайный поиск гиперпараметров часто лучше перебора по сетке (Bergstra, Bengio, 2012).",
+       "id": 3
+      },
+      {
+       "q": "It is used in the process of evolution.",
+       "a": "A",
+       "ev": [
+        "It should be noticed that it is used in the analogous process of evolution. But there the systematic method is not possible."
+       ],
+       "ex": "«it» = random method, а систематический метод в эволюции невозможен. Ловушка C: «both» здесь неверно.",
+       "id": 4
+      },
+      {
+       "q": "It would test 51, then 52, and so on until a number worked.",
+       "a": "B",
+       "ev": [
+        "we might start at 51 then try 52 and go on until we got a number that worked"
+       ],
+       "ex": "Последовательный перебор — систематический метод. Кстати, ответ задачи — 81, потому что (8+1)² = 81.",
+       "id": 5
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–9",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "It is probably sensible to give a learning machine a random element.",
+       "a": "YES",
+       "ev": [
+        "It is probably wise to include a random element in a learning machine."
+       ],
+       "ex": "probably wise = probably sensible. Случайность есть и в современном обучении: случайная инициализация, стохастический градиентный спуск, исследование среды (exploration) в RL.",
+       "id": 6
+      },
+      {
+       "q": "The random method is the better choice when a problem has only one solution.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Since there is probably a very large number of satisfactory solutions the random method seems to be better than the systematic."
+       ],
+       "ex": "Тьюринг хвалит случайный метод, когда решений много. Про задачу с одним решением он ничего не говорит. Ловушка: сделать вывод «от обратного».",
+       "id": 7
+      },
+      {
+       "q": "Turing is sure that chess is the best field for machines to begin with.",
+       "a": "NO",
+       "ev": [
+        "Again I do not know what the right answer is"
+       ],
+       "ex": "Шахматы предлагают «many people», а сам Тьюринг признаётся, что не знает ответа.",
+       "id": 8
+      },
+      {
+       "q": "Turing believes that both the chess approach and the language-learning approach should be attempted.",
+       "a": "YES",
+       "ev": [
+        "but I think both approaches should be tried"
+       ],
+       "ex": "Обе линии в итоге сработали: шахматы — Deep Blue (1997) и AlphaZero, обучение языку — большие языковые модели.",
+       "id": 9
+      }
+     ]
+    },
+    {
+     "title": "Questions 10–12",
+     "kind": "gap",
+     "limit": 2,
+     "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Learning can be regarded as a search for behaviour that will satisfy the ______ or some other criterion.",
+       "a": "teacher",
+       "ev": [
+        "a search for a form of behaviour which will satisfy the teacher (or some other criterion)"
+       ],
+       "ex": "«Some other criterion» — по сути функция потерь (loss function). Обучение здесь описано как поиск.",
+       "id": 10
+      },
+      {
+       "q": "One approach is to give the machine the best ______ that money can buy.",
+       "a": "sense organs",
+       "ev": [
+        "the best sense organs that money can buy"
+       ],
+       "ex": "sense organs = органы чувств, то есть камеры и микрофоны. Сегодня это мультимодальные модели.",
+       "id": 11
+      },
+      {
+       "q": "The machine could then be taught to understand and speak ______.",
+       "a": "English",
+       "ev": [
+        "teach it to understand and speak English"
+       ],
+       "ex": "Ответ одним словом, с заглавной буквы. Регистр при проверке не важен.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "What does the final sentence of the paper suggest about Turing's attitude?",
+       "a": "C",
+       "opts": [
+        "He is pessimistic about the future of thinking machines.",
+        "He believes the main problems have already been solved.",
+        "He admits the limits of his foresight but sees much useful work to do.",
+        "He criticises other researchers for their lack of ambition."
+       ],
+       "ev": [
+        "We can only see a short distance ahead, but we can see plenty there that needs to be done."
+       ],
+       "ex": "«only a short distance ahead» — скромность в прогнозах, «plenty that needs to be done» — оптимизм. В вопросах о позиции автора ищи ответ, который учитывает обе половины.",
        "id": 13
       }
      ]

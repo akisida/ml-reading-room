@@ -1,0 +1,72 @@
+{
+ "n": 16,
+ "title": "The Argument from Informality of Behaviour",
+ "note": "Objection (8), from \"It is not possible to produce a set of rules...\" to \"...replies to untried values.\"",
+ "minutes": 20,
+ "groups": [
+  {"title": "Questions 1–5", "kind": "match",
+   "instructions": "The passage (objection 8) has three paragraphs, A–C. Which paragraph contains the following information? You may use any letter more than once.",
+   "options": [
+    {"k": "A", "t": "Paragraph 1: \"It is not possible to produce a set of rules...\""},
+    {"k": "B", "t": "Paragraph 2: \"From this it is argued that we cannot be machines...\""},
+    {"k": "C", "t": "Paragraph 3: \"We can demonstrate more forcibly...\""}
+   ],
+   "questions": [
+    {"q": "an example of a rule that fails when two signals conflict", "a": "A",
+     "ev": ["but what if by some fault both appear together?"],
+     "ex": "Пример со светофором, на котором горят и красный, и зелёный."},
+    {"q": "a description of an experiment the writer has carried out on a real computer", "a": "C",
+     "ev": ["I have set up on the Manchester computer a small programme"],
+     "ex": "Программа на манчестерском компьютере — его собственный опыт."},
+    {"q": "a distinction between two kinds of regularity in human behaviour", "a": "B",
+     "ev": ["a certain confusion between \"rules of conduct\" and \"laws of behaviour\""],
+     "ex": "rules of conduct (правила, которым человек следует сознательно) и laws of behaviour (законы природы, которым подчиняется тело)."},
+    {"q": "a claim that observation could never justify saying that certain laws do not exist", "a": "B",
+     "ev": ["we certainly know of no circumstances under which we could say, \"We have searched enough. There are no such laws.\""],
+     "ex": "Конец абзаца B. Ловушка: абзац C начинается похоже («any such statement would be unjustified»), но там уже доказательство, а сама мысль сформулирована в B."},
+    {"q": "an imaginary time limit used to make an argument", "a": "C",
+     "ev": ["within a reasonable time, say a thousand years"],
+     "ex": "say a thousand years = например, тысяча лет."}
+   ]},
+  {"title": "Questions 6–9", "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "It is impossible to write rules of conduct that cover every possible situation.", "a": "YES",
+     "ev": ["appears to be impossible. With all this I agree."],
+     "ex": "«With all this I agree» — автор согласен с этой частью возражения. Спорит он только с выводом, что поэтому люди не машины."},
+    {"q": "People who use this argument usually state it in exactly the form the writer gives.", "a": "NO",
+     "ev": ["I do not think the argument is ever put quite like this"],
+     "ex": "never put quite like this = никогда не формулируют именно так. Он реконструирует довод своими словами."},
+    {"q": "Being regulated by laws of behaviour implies being some kind of machine.", "a": "YES",
+     "ev": ["being regulated by laws of behaviour implies being some sort of machine"],
+     "ex": "Почти дословно. Оговорка в скобках: необязательно дискретной машиной."},
+    {"q": "Most people are unaware of the difference between rules of conduct and laws of behaviour.", "a": "NOT GIVEN",
+     "ev": ["There may however be a certain confusion between \"rules of conduct\" and \"laws of behaviour\" to cloud the issue."],
+     "ex": "Сказано, что путаница может мешать в этом споре. Что большинство людей не видят разницы, не сказано. Ловушка: обобщение «most people»."}
+   ]},
+  {"title": "Questions 10–12", "kind": "gap", "limit": 1,
+   "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {"q": "The writer's programme on the Manchester computer used only ______ units of storage.", "a": "1,000", "alt": ["1000", "thousand"],
+     "ev": ["using only 1,000 units of storage"],
+     "ex": "Числа на экзамене можно писать цифрами."},
+    {"q": "Given one sixteen-figure number, the machine replies with another within ______ seconds.", "a": "two", "alt": ["2"],
+     "ev": ["replies with another within two seconds"],
+     "ex": "two или 2 — оба варианта засчитываются."},
+    {"q": "\"If you pinch him he will squeak\" is given as an example of a law of ______.", "a": "behaviour", "alt": ["behavior"],
+     "ev": ["By \"laws of behaviour\" I mean laws of nature as applied to a man's body"],
+     "ex": "Ловушка: «rules of conduct» — это правила вроде «стой на красный», а щипок и писк — закон поведения тела."}
+   ]},
+  {"title": "Question 13", "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "What does the writer challenge the reader to do in the final paragraph?", "a": "B",
+     "opts": ["write a programme that replies within two seconds",
+              "work out enough about his programme from its replies to predict its answers to new inputs",
+              "discover the complete laws of human behaviour within a thousand years",
+              "build a machine that uses fewer than 1,000 units of storage"],
+     "ev": ["I would defy anyone to learn from these replies sufficient about the programme to be able to predict any replies to untried values."],
+     "ex": "defy anyone = бросаю вызов любому. Даже маленькую программу нельзя разгадать по её ответам. Сегодня с той же проблемой сталкиваются, когда пытаются понять нейросеть как «чёрный ящик» по парам вход-выход."}
+   ]}
+ ]
+}

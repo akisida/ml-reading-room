@@ -1,0 +1,88 @@
+{
+ "n": 7,
+ "title": "Prediction and Storage Capacity",
+ "note": "Section 5, from \"It will seem that given the initial state...\" to \"...for each new machine which it is desired to mimic.\"",
+ "minutes": 20,
+ "fixes": [
+  ["predict all future states, This is reminiscent", "predict all future states. This is reminiscent"],
+  ["Manchester is about 2 165,000, i.e., about 10 50,000.", "Manchester is about 2^165,000, i.e., about 10^50,000."],
+  ["the number of states is 10 100x50x30 i.e., 10 150,000 .", "the number of states is 10^(100×50×30), i.e., 10^150,000."]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–3",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "How does the prediction Turing discusses differ from the one described by Laplace?",
+     "a": "A",
+     "opts": ["It is closer to being achievable in practice.", "It requires knowledge of the velocity of every particle.", "It is impossible even in theory.", "It is less accurate over long periods."],
+     "ev": ["rather nearer to practicability than that considered by Laplace"],
+     "ex": "nearer to practicability = closer to being achievable in practice. Вариант B описывает идею Лапласа, а не Тьюринга."},
+    {"q": "Why does Turing mention an electron and an avalanche?",
+     "a": "B",
+     "opts": ["to show that physics can never make predictions", "to illustrate how tiny differences at the start can have huge effects later", "to explain how electrons are stored in a computer", "to warn that machines may be dangerous"],
+     "ev": ["quite small errors in the initial conditions can have an overwhelming effect at a later time"],
+     "ex": "Это то, что позже назовут «эффектом бабочки». Вариант A слишком сильный: про «never» в тексте нет."},
+    {"q": "What is an essential property of discrete-state machines?",
+     "a": "D",
+     "opts": ["Small errors in their state grow larger over time.", "They cannot be described by tables.", "They always have only three states.", "Approximate knowledge of their state allows approximate prediction many steps ahead."],
+     "ev": ["reasonably accurate knowledge of the state at one moment yields reasonably accurate knowledge any number of steps later"],
+     "ex": "У дискретных машин маленькие ошибки не разрастаются. Вариант A описывает Вселенную, а не дискретные машины."}
+   ]
+  },
+  {
+   "title": "Questions 4–8",
+   "kind": "short",
+   "limit": 1,
+   "instructions": "Answer the questions. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {"q": "How many states did the clicking wheel have?", "a": "three", "alt": ["3"],
+     "ev": ["which had three states"],
+     "ex": "q1, q2, q3 — три состояния."},
+    {"q": "What kind of symbols does Turing allow in his simplified example of a store?", "a": "digits",
+     "ev": ["only digits from 0 to 9 are used as symbols"],
+     "ex": "Только цифры от 0 до 9, почерк не учитывается."},
+    {"q": "How many sheets of paper does the computer have in this example?", "a": "100", "alt": ["hundred"],
+     "ev": ["allowed 100 sheets of paper"],
+     "ex": "100 листов × 50 строк × 30 цифр. Отсюда 10^150 000 состояний."},
+    {"q": "Approximately what is the storage capacity of the Manchester machine?", "a": "165,000", "alt": ["165000"],
+     "ev": ["has a storage capacity of about 165,000"],
+     "ex": "Ловушка: 2^165 000 — это число состояний, а ёмкость — его логарифм по основанию 2, то есть 165 000 бит (около 20 КБ)."},
+    {"q": "How many magnetic tracks does the Manchester machine contain?", "a": "64", "alt": ["sixty-four"],
+     "ev": ["contains 64 magnetic tracks"],
+     "ex": "«64 magnetic tracks each with a capacity of 2560»."}
+   ]
+  },
+  {
+   "title": "Questions 9–11",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {"q": "Storage capacity is the logarithm to the base ten of the number of states.", "a": "FALSE",
+     "ev": ["The logarithm to the base two of the number of states"],
+     "ex": "base two, а не ten. Логарифм по основанию 2 — это просто количество бит. Та же логика стоит за энтропией и cross-entropy loss в битах."},
+    {"q": "When two machines are combined, their storage capacities are added together.", "a": "TRUE",
+     "ev": ["If two machines are put together their capacities must be added"],
+     "ex": "Числа состояний умножаются, а их логарифмы складываются. Поэтому ёмкости и складываются."},
+    {"q": "The Manchester machine was the largest computer in the world at that time.", "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Манчестерскую машину сравнивают только с колесом и с «тремя Манчестерскими машинами». С другими компьютерами мира её не сравнивают."}
+   ]
+  },
+  {
+   "title": "Questions 12–13",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "A digital computer can imitate a discrete-state machine as long as it has enough storage and works ______.", "a": "sufficiently fast", "alt": ["sufficiently quickly", "fast"],
+     "ev": ["as well as working sufficiently fast"],
+     "ex": "«adequate storage capacity as well as working sufficiently fast». Подходит и «sufficiently quickly» из предыдущего предложения."},
+    {"q": "For every new machine that it imitates, the computer has to be ______.", "a": "programmed afresh",
+     "ev": ["it must be programmed afresh for each new machine"],
+     "ex": "afresh = заново. Один компьютер, разные программы — это идея универсальной машины, которая будет на следующей странице."}
+   ]
+  }
+ ]
+}

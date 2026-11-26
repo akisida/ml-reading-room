@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION when index.html changes so phones pick up the new shell.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "mlr-" + VERSION;
 const SHELL = ["./", "index.html", "manifest.webmanifest", "content/index.json", "icons/icon-192.png"];
 

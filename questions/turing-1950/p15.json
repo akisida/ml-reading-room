@@ -1,0 +1,78 @@
+{
+ "n": 15,
+ "title": "Can Machines Surprise Us?",
+ "note": "From \"This whole question will be considered again...\" to the end of objection (7), \"...from the digital computer.\"",
+ "minutes": 20,
+ "fixes": [
+  ["ought to he the same", "ought to be the same"],
+  ["say that h surprises", "say that the surprises"],
+  ["we consider sonic", "we consider some"],
+  ["the value of (actually", "the value of π (actually"],
+  ["with a discretestate system", "with a discrete-state system"]
+ ],
+ "groups": [
+  {"title": "Questions 1–6", "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {"q": "The writer often finds that machines behave in ways he did not expect.", "a": "TRUE",
+     "ev": ["Machines take me by surprise with great frequency."],
+     "ex": "with great frequency = often, take me by surprise = behave in unexpected ways."},
+    {"q": "The writer's surprises are mostly caused by faults in the machines.", "a": "FALSE",
+     "ev": ["This is largely because I do not do sufficient calculation to decide what to expect them to do"],
+     "ex": "Причина в нём самом: он недостаточно считает, чего ожидать. Неисправности машин не упоминаются. «largely because» = mostly caused by."},
+    {"q": "The writer admits that his calculations are sometimes careless.", "a": "TRUE",
+     "ev": ["I do it in a hurried, slipshod fashion, taking risks"],
+     "ex": "slipshod = небрежный, careless."},
+    {"q": "The writer's colleagues have criticised his working methods.", "a": "NOT GIVEN",
+     "ev": ["These admissions lay me open to lectures on the subject of my vicious ways"],
+     "ex": "«lay me open to lectures» = дают повод для нравоучений, то есть такое возможно. Что коллеги действительно его критиковали, не сказано. Ловушка: возможность выдают за факт."},
+    {"q": "Finding something surprising requires a creative mental act, whatever the source of the surprise.", "a": "TRUE",
+     "ev": ["the appreciation of something as surprising requires as much of a \"creative mental act\" whether the surprising event originates from a man, a book, a machine or anything else"],
+     "ex": "whether... from a man, a book, a machine or anything else = whatever the source."},
+    {"q": "Mathematicians are less likely than other people to make the mistake the writer describes.", "a": "FALSE",
+     "ev": ["a fallacy to which philosophers and mathematicians are particularly subject"],
+     "ex": "particularly subject = особенно подвержены, то есть более склонны, а не менее."}
+   ]},
+  {"title": "Questions 7–10", "kind": "gap", "limit": 1,
+   "instructions": "Complete the sentences. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {"q": "One reply to the claim that machines never do anything new is the saying \"There is nothing new under the ______.\"", "a": "sun",
+     "ev": ["There is nothing new under the sun."],
+     "ex": "saw = поговорка. Ответ — последнее слово поговорки."},
+    {"q": "The writer sees the claim that machines can never surprise us as a more ______ challenge.", "a": "direct",
+     "ev": ["This statement is a more direct challenge"],
+     "ex": "«a more direct challenge and can be met directly» — на прямой вызов можно ответить прямо."},
+    {"q": "The mistaken assumption is that all the ______ of a fact enter the mind at the same moment as the fact itself.", "a": "consequences",
+     "ev": ["all consequences of that fact spring into the mind simultaneously with it"],
+     "ex": "simultaneously = at the same moment. Для ML это важно: из того, что мы знаем код модели, не следует, что мы знаем, как она себя поведёт."},
+    {"q": "A digital computer could not predict a differential analyser's answers exactly, but it could give the right ______ of answer.", "a": "sort",
+     "ev": ["but it would be quite capable of giving the right sort of answer"],
+     "ex": "«the right sort of answer» = ответ правильного вида. Пропуск стоит перед «of answer», поэтому подходит только sort."}
+   ]},
+  {"title": "Questions 11–12", "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "Why does the writer describe choosing between 3.12, 3.13, 3.14, 3.15 and 3.16 with certain probabilities?", "a": "B",
+     "opts": ["to show that computers calculate π more accurately than people",
+              "to show that a digital computer could give answers resembling those of a continuous machine",
+              "to prove that the nervous system is a discrete-state machine",
+              "to criticise the differential analyser for being inaccurate"],
+     "ev": ["Under these circumstances it would be very difficult for the interrogator to distinguish the differential analyser from the digital computer."],
+     "ex": "Случайный выбор по распределению делает ответы цифровой машины похожими на ответы непрерывной. Это та же идея, что сэмплирование следующего токена в языковых моделях: выбор не всегда самого вероятного варианта, а по вероятностям."},
+    {"q": "How does the writer respond to the argument from continuity in the nervous system?", "a": "B",
+     "opts": ["He denies that the nervous system is continuous.",
+              "He accepts the difference but says the interrogator could not make use of it in the game.",
+              "He claims that discrete-state machines are superior to continuous ones.",
+              "He says the argument applies only to animal brains."],
+     "ev": ["But if we adhere to the conditions of the imitation game, the interrogator will not be able to take any advantage of this difference."],
+     "ex": "«It is true that a discrete-state machine must be different» — разницу он признаёт, поэтому A неверно. Но в условиях игры её не заметить."}
+   ]},
+  {"title": "Question 13", "kind": "short", "limit": 2,
+   "instructions": "Answer the question. Choose NO MORE THAN TWO WORDS from the passage.",
+   "questions": [
+    {"q": "Which machine does the writer use as an example of a simpler continuous machine?", "a": "differential analyser", "alt": ["differential analyzer"],
+     "ev": ["A differential analyser will do very well."],
+     "ex": "Дифференциальный анализатор — аналоговая вычислительная машина для решения дифференциальных уравнений."}
+   ]}
+ ]
+}

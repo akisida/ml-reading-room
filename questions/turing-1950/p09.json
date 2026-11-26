@@ -1,0 +1,168 @@
+{
+ "n": 9,
+ "title": "The Theological and \"Heads in the Sand\" Objections",
+ "minutes": 20,
+ "note": "Section 6 begins: objections (1) and (2).",
+ "fixes": [
+  [
+   "this sort[. An argument",
+   "this sort. An argument"
+  ],
+  [
+   "providing .mansions",
+   "providing mansions"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Turing accepts the claim that only human beings have souls.",
+     "a": "NO",
+     "ev": [
+      "I am unable to accept any part of this"
+     ],
+     "ex": "«unable to accept any part of this» — он не принимает ни одной части аргумента. Ловушка: дальше он «отвечает в теологических терминах», но это не значит, что он согласен."
+    },
+    {
+     "q": "Turing believes the difference between living and non-living things is greater than the difference between humans and animals.",
+     "a": "YES",
+     "ev": [
+      "there is a greater difference, to my mind, between the typical animate and the inanimate than there is between man and the other animals"
+     ],
+     "ex": "animate / inanimate = живое / неживое. to my mind = по моему мнению, поэтому это взгляд автора."
+    },
+    {
+     "q": "Building thinking machines would be no more disrespectful to God than having children.",
+     "a": "YES",
+     "ev": [
+      "we should not be irreverently usurping His power of creating souls, any more than we are in the procreation of children"
+     ],
+     "ex": "irreverently = непочтительно; procreation of children = рождение детей. Конструкция not... any more than = «не больше, чем»."
+    },
+    {
+     "q": "Turing finds theological arguments generally convincing.",
+     "a": "NO",
+     "ev": [
+      "I am not very impressed with theological arguments whatever they may be used to support"
+     ],
+     "ex": "not very impressed = не впечатлён. Ловушка: Тьюринг сам использует теологические доводы, но только чтобы ответить оппонентам на их языке."
+    },
+    {
+     "q": "Turing is himself a member of a religious community.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Он упоминает «member of some other religious community», но о своей вере ничего не говорит. Знакомые слова из текста не делают утверждение верным."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {
+     "q": "In Galileo's time, some Bible texts were considered an adequate ______ of the Copernican theory.",
+     "a": "refutation",
+     "ev": [
+      "were an adequate refutation of the Copernican theory"
+     ],
+     "ex": "refutation = опровержение. После an adequate нужно существительное."
+    },
+    {
+     "q": "With present knowledge, such an argument seems ______.",
+     "a": "futile",
+     "ev": [
+      "With our present knowledge such an argument appears futile"
+     ],
+     "ex": "futile = бесполезный, тщетный; appears = seems."
+    },
+    {
+     "q": "The \"Heads in the Sand\" objection is seldom stated so ______.",
+     "a": "openly",
+     "ev": [
+      "This argument is seldom expressed quite so openly as in the form above"
+     ],
+     "ex": "seldom = rarely; expressed = stated. Нужно наречие."
+    },
+    {
+     "q": "This feeling is probably strongest among ______ people, who value the power of thinking highly.",
+     "a": "intellectual",
+     "ev": [
+      "It is likely to be quite strong in intellectual people"
+     ],
+     "ex": "«intellectual people, since they value the power of thinking more highly than others»."
+    }
+   ]
+  },
+  {
+   "title": "Questions 10–11",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Why does Turing mention the Moslem view that women have no souls?",
+     "a": "B",
+     "ev": [
+      "The arbitrary character of the orthodox view becomes clearer if we consider how it might appear to a member of some other religious community"
+     ],
+     "ex": "Пример показывает, что решение о том, у кого есть душа, произвольно (arbitrary). Это не критика ислама: Тьюринг сразу «leave this point aside».",
+     "opts": [
+      "to criticise a particular religion",
+      "to show that deciding who has a soul can be arbitrary",
+      "to argue that men and women think differently",
+      "to support the theological objection"
+     ]
+    },
+    {
+     "q": "According to Turing, why do people prefer Man to be shown to be necessarily superior?",
+     "a": "A",
+     "ev": [
+      "for then there is no danger of him losing his commanding position"
+     ],
+     "ex": "«then there is no danger of him losing his commanding position». Сегодня похожий мотив виден в спорах о том, что ИИ «никогда не сможет» делать то, что умеет человек.",
+     "opts": [
+      "It means Man cannot lose his dominant position.",
+      "The theological argument has proved it.",
+      "Machines have been shown to be dangerous.",
+      "Intellectuals have demonstrated it scientifically."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Questions 12–13",
+   "kind": "short",
+   "limit": 2,
+   "instructions": "Answer the questions. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "Which animal does Turing use as an example of a creature that God might give a soul to?",
+     "a": "elephant",
+     "ev": [
+      "freedom to confer a soul on an elephant"
+     ],
+     "ex": "«confer a soul on an elephant». confer = даровать.",
+     "alt": [
+      "an elephant"
+     ]
+    },
+    {
+     "q": "The popularity of which argument is connected with the feeling that Man is superior?",
+     "a": "theological argument",
+     "ev": [
+      "The popularity of the theological argument is clearly connected with this feeling"
+     ],
+     "ex": "«the theological argument»: три слова с артиклем превышают лимит, поэтому без the.",
+     "alt": [
+      "theological"
+     ]
+    }
+   ]
+  }
+ ]
+}

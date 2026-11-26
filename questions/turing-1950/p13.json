@@ -1,0 +1,169 @@
+{
+ "n": 13,
+ "title": "Can Machines Make Mistakes?",
+ "minutes": 20,
+ "note": "Objection (5) continued: strawberries and cream, errors of functioning and errors of conclusion.",
+ "fixes": [
+  [
+   "two kinds of mistake, We may",
+   "two kinds of mistake. We may"
+  ],
+  [
+   "repeatedly \"O = I.\"",
+   "repeatedly \"0 = 1.\""
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Turing thinks it would be sensible to try to build a machine that enjoys strawberries and cream.",
+     "a": "FALSE",
+     "ev": [
+      "any attempt to make one do so would be idiotic"
+     ],
+     "ex": "idiotic ≠ sensible."
+    },
+    {
+     "q": "Turing accepts that a machine might possibly be made to enjoy strawberries and cream.",
+     "a": "TRUE",
+     "ev": [
+      "Possibly a machine might be made to enjoy this delicious dish"
+     ],
+     "ex": "Ловушка: из-за вопроса 1 хочется ответить FALSE. Но «возможно» и «глупо пытаться» — разные утверждения."
+    },
+    {
+     "q": "According to the criticism, an interrogator would recognise the machine because it is too slow at arithmetic.",
+     "a": "FALSE",
+     "ev": [
+      "The machine would be unmasked because of its deadly accuracy."
+     ],
+     "ex": "Машину выдала бы чрезмерная точность (deadly accuracy), а не медлительность. Медлительность выдала бы человека, который изображает машину (стр. 2)."
+    },
+    {
+     "q": "Turing examines this criticism in full detail.",
+     "a": "FALSE",
+     "ev": [
+      "But we cannot afford the space to go into it much further."
+     ],
+     "ex": "cannot afford the space = не хватает места подробно разбирать."
+    },
+    {
+     "q": "Most philosophers believe that machines cannot make mistakes.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Сказано лишь, что в философских рассуждениях принято игнорировать сбои. Что думает большинство философов, неизвестно."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–10",
+   "kind": "match",
+   "instructions": "Classify the following descriptions as referring to A, B or C.",
+   "options": [
+    {
+     "k": "A",
+     "t": "errors of functioning"
+    },
+    {
+     "k": "B",
+     "t": "errors of conclusion"
+    },
+    {
+     "k": "C",
+     "t": "both kinds of error"
+    }
+   ],
+   "questions": [
+    {
+     "q": "are caused by a mechanical or electrical fault",
+     "a": "A",
+     "ev": [
+      "Errors of functioning are due to some mechanical or electrical fault"
+     ],
+     "ex": "due to = caused by."
+    },
+    {
+     "q": "are usually ignored in philosophical discussions",
+     "a": "A",
+     "ev": [
+      "In philosophical discussions one likes to ignore the possibility of such errors"
+     ],
+     "ex": "such errors — это errors of functioning из предыдущего предложения."
+    },
+    {
+     "q": "can only occur when the output of the machine is given a meaning",
+     "a": "B",
+     "ev": [
+      "Errors of conclusion can only arise when some meaning is attached to the output signals from the machine"
+     ],
+     "ex": "attach meaning = придавать смысл."
+    },
+    {
+     "q": "are impossible in abstract machines by definition",
+     "a": "A",
+     "ev": [
+      "By definition they are incapable of errors of functioning."
+     ],
+     "ex": "Абстрактная машина — математическая конструкция, она не может сломаться."
+    },
+    {
+     "q": "may result from a method of drawing conclusions by scientific induction",
+     "a": "B",
+     "ev": [
+      "We must expect such a method to lead occasionally to erroneous results."
+     ],
+     "ex": "Индукция иногда даёт ложные выводы. Галлюцинации современных языковых моделей — это как раз errors of conclusion, а не сбои железа."
+    }
+   ]
+  },
+  {
+   "title": "Questions 11–12",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "A machine programmed for the game would deliberately make mistakes in order to ______ the interrogator.",
+     "a": "confuse",
+     "ev": [
+      "It would deliberately introduce mistakes in a manner calculated to confuse the interrogator."
+     ],
+     "ex": "calculated to = рассчитанный на то, чтобы."
+    },
+    {
+     "q": "Abstract machines are mathematical ______ rather than physical objects.",
+     "a": "fictions",
+     "ev": [
+      "These abstract machines are mathematical fictions rather than physical objects."
+     ],
+     "ex": "fictions = вымысел, абстракция."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Which example does Turing give of a machine making errors of conclusion in a perverse way?",
+     "a": "D",
+     "ev": [
+      "It might do nothing but type out repeatedly \"0 = 1.\""
+     ],
+     "ex": "perverse = нелепый, извращённый. Ложное утверждение «0 = 1» — ошибка вывода, а не поломка.",
+     "opts": [
+      "refusing to answer any questions",
+      "making arithmetic mistakes to deceive the interrogator",
+      "breaking down because of an electrical fault",
+      "typing out \"0 = 1\" again and again"
+     ]
+    }
+   ]
+  }
+ ]
+}

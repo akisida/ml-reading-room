@@ -1,0 +1,80 @@
+{
+ "n": 8,
+ "title": "Universal Machines and Turing's Predictions",
+ "note": "End of section 5 and start of section 6, from \"This special property of digital computers...\" to \"...useful lines of research.\"",
+ "minutes": 20,
+ "fixes": [
+  ["It 'ill be seen that", "It will be seen that"],
+  ["it will be possible, to programme computers", "it will be possible to programme computers"],
+  ["a storage capacity of about 109, to make them", "a storage capacity of about 10^9, to make them"]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–3",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "What is the main practical consequence of the universality of digital computers?",
+     "a": "B",
+     "opts": ["Each new computing task requires a newly designed machine.", "Apart from speed, one suitably programmed computer can carry out any computing process.", "All digital computers work at the same speed.", "Digital computers are now able to think."],
+     "ev": ["it is unnecessary to design various new machines to do various computing processes. They can all be done with one digital computer, suitably programmed for each case"],
+     "ex": "Ловушка: «considerations of speed apart» — по скорости машины различаются, поэтому C неверен. Отсюда и вывод, что все компьютеры «in a sense equivalent»."},
+    {"q": "Why is the question about discrete-state machines only \"superficially\" more general?",
+     "a": "C",
+     "opts": ["because discrete-state machines do not really exist", "because the imitation game cannot be played by such machines", "because universality makes it equivalent to a question about one digital computer", "because the interrogator cannot tell machines apart"],
+     "ev": ["But in view of the universality property we see that either of these questions is equivalent to this"],
+     "ex": "superficially = только на первый взгляд. Из-за универсальности оба вопроса сводятся к одному компьютеру C."},
+    {"q": "Which change to computer C is NOT mentioned in the final form of the question?",
+     "a": "D",
+     "opts": ["giving it adequate storage", "increasing its speed of action", "providing it with an appropriate programme", "redesigning its physical structure"],
+     "ev": ["by modifying this computer to have an adequate storage, suitably increasing its speed of action, and providing it with an appropriate programme"],
+     "ex": "Названы память, скорость и программа. «Железо» менять не нужно. Очень похоже на современный рецепт: больше памяти и вычислений плюс правильное обучение."}
+   ]
+  },
+  {
+   "title": "Questions 4–8",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the notes on Turing's prediction. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {"q": "When: in about ______ years' time", "a": "fifty", "alt": ["50"],
+     "ev": ["in about fifty years' time"],
+     "ex": "Статья 1950 года, значит, речь о 2000 годе."},
+    {"q": "Who is fooled: an ______ interrogator", "a": "average",
+     "ev": ["an average interrogator"],
+     "ex": "Речь о среднем, а не об опытном интервьюере."},
+    {"q": "The interrogator's chance of a correct identification: no more than ______ per cent", "a": "70", "alt": ["seventy"],
+     "ev": ["will not have more than 70 per cent chance"],
+     "ex": "Ловушка: машина не обязана обманывать всегда. Достаточно, чтобы угадывали не чаще чем в 70% случаев."},
+    {"q": "Length of questioning: ______ minutes", "a": "five", "alt": ["5"],
+     "ev": ["after five minutes of questioning"],
+     "ex": "В 2025 году в исследовании с трёхсторонним тестом GPT-4.5 принимали за человека примерно в 73% разговоров. Прогноз Тьюринга сбылся позже, но сбылся."},
+    {"q": "Turing's view of the original question: too ______ to deserve discussion", "a": "meaningless",
+     "ev": ["too meaningless to deserve discussion"],
+     "ex": "Сильное заявление: исходный вопрос он считает бессмысленным, поэтому и заменил его игрой."}
+   ]
+  },
+  {
+   "title": "Questions 9–13",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "The original form of the question can be completely ignored.", "a": "NO",
+     "ev": ["We cannot altogether abandon the original form of the problem"],
+     "ex": "cannot altogether abandon = нельзя полностью отбросить, ведь люди спорят, правомерна ли замена."},
+    {"q": "By the end of the century, people will speak of machines thinking without expecting disagreement.", "a": "YES",
+     "ev": ["one will be able to speak of machines thinking without expecting to be contradicted"],
+     "ex": "without expecting to be contradicted = without expecting disagreement."},
+    {"q": "Scientists normally move only from one established fact to another.", "a": "NO",
+     "ev": ["is quite mistaken"],
+     "ex": "Это «popular view», и автор называет его «quite mistaken». Ловушка: утверждение пересказывает чужое мнение, а не позицию автора."},
+    {"q": "Conjectures are valuable because they suggest directions for research.", "a": "YES",
+     "ev": ["Conjectures are of great importance since they suggest useful lines of research"],
+     "ex": "lines of research = directions for research. Важно только ясно отделять гипотезы от доказанных фактов."},
+    {"q": "Most scientists of the time shared Turing's predictions.", "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Тьюринг излагает свои убеждения. Что думали другие учёные, не сказано."}
+   ]
+  }
+ ]
+}

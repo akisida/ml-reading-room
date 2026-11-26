@@ -1,0 +1,73 @@
+{
+ "n": 17,
+ "title": "Extrasensory Perception",
+ "note": "Objection (9) and the start of section 7, \"Learning Machines\".",
+ "minutes": 20,
+ "groups": [
+  {"title": "Questions 1–5", "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {"q": "The writer assumes that readers already know what extrasensory perception is.", "a": "TRUE",
+     "ev": ["I assume that the reader is familiar with the idea of extrasensory perception"],
+     "ex": "familiar with = already know."},
+    {"q": "According to the writer, the statistical evidence for clairvoyance is overwhelming.", "a": "NOT GIVEN",
+     "ev": ["Unfortunately the statistical evidence, at least for telepathy, is overwhelming."],
+     "ex": "Ловушка с оговоркой: «at least for telepathy» — сказано только про телепатию. Про ясновидение ни да, ни нет."},
+    {"q": "The writer considers the argument from ESP to be a weak one.", "a": "FALSE",
+     "ev": ["This argument is to my mind quite a strong one."],
+     "ex": "quite a strong one ≠ weak. Сегодня это место кажется странным, но в 1950 году опыты Райна по телепатии воспринимали всерьёз."},
+    {"q": "In the card example, the man with telepathic ability gets more answers right than the machine.", "a": "TRUE",
+     "ev": ["gives the right answer 130 times out of 400 cards", "perhaps gets 104 right"],
+     "ex": "130 > 104. Случайное угадывание масти даёт 1/4 от 400 = 100, поэтому 104 — это обычная удача."},
+    {"q": "The writer has personally carried out tests of telepathy.", "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "О его собственных опытах нет ни слова. Пример с картами — мысленный эксперимент («might run as follows»)."}
+   ]},
+  {"title": "Questions 6–9", "kind": "gap", "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {"q": "A digital computer playing the game might use a random number ______ to decide its answers.", "a": "generator",
+     "ev": ["Suppose the digital computer contains a random number generator."],
+     "ex": "random number generator = генератор случайных чисел."},
+    {"q": "However, this device might be affected by the interrogator's ______ powers.", "a": "psychokinetic",
+     "ev": ["subject to the psychokinetic powers of the interrogator"],
+     "ex": "Нужно прилагательное перед «powers», поэтому psychokinesis не подходит, только psychokinetic."},
+    {"q": "To stop telepathy, the competitors could be placed in a ______ room.", "a": "telepathy-proof",
+     "ev": ["To put the competitors into a \"telepathy-proof room\" would satisfy all requirements."],
+     "ex": "Слово через дефис считается одним словом. -proof = защищённый от (waterproof, soundproof)."},
+    {"q": "The writer admits that he has no very convincing arguments of a ______ nature to support his views.", "a": "positive",
+     "ev": ["I have no very convincing arguments of a positive nature to support my views"],
+     "ex": "positive arguments = доводы «за» свою позицию, а не опровержение чужих."}
+   ]},
+  {"title": "Questions 10–12", "kind": "match",
+   "instructions": "Look at the following statements and the list of the four items of ESP below. Match each statement with the correct item, A–D.",
+   "options": [
+    {"k": "A", "t": "telepathy"},
+    {"k": "B", "t": "clairvoyance"},
+    {"k": "C", "t": "precognition"},
+    {"k": "D", "t": "psychokinesis"}
+   ],
+   "questions": [
+    {"q": "could influence the machine's random number generator", "a": "D",
+     "ev": ["the random number generator will be subject to the psychokinetic powers of the interrogator"],
+     "ex": "Психокинез — воздействие на предметы силой мысли."},
+    {"q": "might allow the interrogator to guess correctly without asking any questions", "a": "B",
+     "ev": ["he might be able to guess right without any questioning, by clairvoyance"],
+     "ex": "without any questioning = without asking any questions."},
+    {"q": "is the only one for which the writer calls the statistical evidence overwhelming", "a": "A",
+     "ev": ["at least for telepathy, is overwhelming"],
+     "ex": "Precognition (предвидение) только названо в списке, это лишний вариант."}
+   ]},
+  {"title": "Question 13", "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "Why has the writer spent so much effort pointing out mistakes in opposing views?", "a": "B",
+     "opts": ["because he enjoys philosophical debate",
+              "because he lacks strong positive arguments for his own position",
+              "because the opposing views are widely held",
+              "because ESP has disproved those views"],
+     "ev": ["If I had I should not have taken such pains to point out the fallacies in contrary views."],
+     "ex": "«If I had [convincing arguments] I should not have taken such pains» — будь у него сильные доводы «за», он не стал бы так стараться опровергать противников."}
+   ]}
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "n": 6,
+ "title": "Babbage and Discrete-State Machines",
+ "note": "End of section 4 and start of section 5, from \"The idea of a digital computer is an old one\" to \"...a finite number of possible states.\"",
+ "minutes": 20,
+ "fixes": [
+  [
+   "something like I 00 times slower",
+   "something like 100 times slower"
+  ],
+  [
+   "of the modern machines, The storage",
+   "of the modern machines. The storage"
+  ],
+  [
+   "we should took rather for",
+   "we should look rather for"
+  ],
+  [
+   "Strictly speaking there, are no such",
+   "Strictly speaking there are no such"
+  ],
+  [
+   "clicks round through 120 once",
+   "clicks round through 120° once"
+  ],
+  [
+   "stopped by a ]ever which",
+   "stopped by a lever which"
+  ],
+  [
+   "input signal i0. or i1 (position of ]ever)",
+   "input signal i0 or i1 (position of lever)"
+  ],
+  [
+   "(TABLE DELETED)",
+   "Last state     q1   q2   q3⏎Input i0   →   q2   q3   q1⏎Input i1   →   q1   q2   q3"
+  ],
+  [
+   "described by the table\r\n\r\n\fState q1 q2 q3\r\noutput o0 o0 o1\r\nThis example is typical of discrete-state machines. They can be described by such tables provided they have only a finite number of possible states.\r\n",
+   "described by the table\r\nState    q1   q2   q3⏎Output   o0   o0   o1\r\nThis example is typical of discrete-state machines. They can be described by such tables provided they have only a finite number of possible states.\r\n\f"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Babbage completed the Analytical Engine after leaving Cambridge.",
+     "a": "FALSE",
+     "ev": [
+      "but it was never completed"
+     ],
+     "ex": "never completed — машина так и не была достроена. Годы 1828–1839 относятся к его профессорству, а не к постройке машины."
+    },
+    {
+     "q": "The Analytical Engine would have calculated faster than a human computer.",
+     "a": "TRUE",
+     "ev": [
+      "would be definitely faster than a human computer"
+     ],
+     "ex": "definitely faster than a human computer. Ловушка: сразу после этого сказано, что она медленнее Манчестерской машины, но это другое сравнение."
+    },
+    {
+     "q": "The Manchester machine was one of the fastest computers of its time.",
+     "a": "FALSE",
+     "ev": [
+      "itself one of the slower of the modern machines"
+     ],
+     "ex": "one of the slower ≠ one of the fastest."
+    },
+    {
+     "q": "Babbage received government money to build the Analytical Engine.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "О финансировании в тексте ничего нет. Знание истории тут не помогает: отвечай только по тексту."
+    },
+    {
+     "q": "Some computers store information mainly by means of sound.",
+     "a": "TRUE",
+     "ev": [
+      "In certain computers the storage system is mainly acoustic"
+     ],
+     "ex": "acoustic = by means of sound. Это ртутные линии задержки, где биты хранились как звуковые импульсы."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "match",
+   "instructions": "Complete each sentence with the correct ending, A–F.",
+   "options": [
+    {
+     "k": "A",
+     "t": "where fast signalling is required."
+    },
+    {
+     "k": "B",
+     "t": "in mathematical analogies of function."
+    },
+    {
+     "k": "C",
+     "t": "the use of electricity is of no theoretical importance."
+    },
+    {
+     "k": "D",
+     "t": "are less important than electrical signals."
+    },
+    {
+     "k": "E",
+     "t": "are at least as important as electrical ones."
+    },
+    {
+     "k": "F",
+     "t": "in the physical materials that machines are made of."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Because Babbage's machine was not electrical, we can see that",
+     "a": "C",
+     "ev": [
+      "this use of electricity cannot be of theoretical importance"
+     ],
+     "ex": "Раз механическая машина Бэббиджа в принципе равносильна электрической, электричество не принципиально."
+    },
+    {
+     "q": "Electricity usually appears",
+     "a": "A",
+     "ev": [
+      "electricity usually comes in where fast signalling is concerned"
+     ],
+     "ex": "comes in where fast signalling is concerned = appears where fast signalling is required."
+    },
+    {
+     "q": "In the nervous system, chemical phenomena",
+     "a": "E",
+     "ev": [
+      "In the nervous system chemical phenomena are at least as important as electrical"
+     ],
+     "ex": "at least as important as — «не менее важны, чем». Вариант D говорит обратное."
+    },
+    {
+     "q": "If we want real similarities between brains and machines, we should look",
+     "a": "B",
+     "ev": [
+      "we should look rather for mathematical analogies of function"
+     ],
+     "ex": "Сходство надо искать в математике функций, а не в материале (вариант F — ловушка). Так и нейросети связаны с мозгом скорее математикой, чем «железом»."
+    }
+   ]
+  },
+  {
+   "title": "Questions 10–12",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the sentences. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {
+     "q": "Discrete-state machines move from one definite state to another by sudden jumps or ______.",
+     "a": "clicks",
+     "ev": [
+      "move by sudden jumps or clicks"
+     ],
+     "ex": "«sudden jumps or clicks» — дискретные скачки между состояниями."
+    },
+    {
+     "q": "Strictly speaking, no such machines exist, since everything really moves ______.",
+     "a": "continuously",
+     "ev": [
+      "Everything really moves continuously"
+     ],
+     "ex": "Нужно наречие: moves continuously."
+    },
+    {
+     "q": "Treating every light switch as definitely on or off is a convenient ______.",
+     "a": "fiction",
+     "ev": [
+      "it is a convenient fiction that each switch must be definitely on or definitely off"
+     ],
+     "ex": "convenient fiction — то же выражение, что на странице 5 про книгу правил. Это удобное упрощение."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "In the example of the wheel, what is the role of the lamp?",
+     "a": "C",
+     "opts": [
+      "It is the input signal that stops the wheel.",
+      "It determines the internal state of the machine.",
+      "It is the only externally visible sign of the internal state.",
+      "It shows the position of the lever."
+     ],
+     "ev": [
+      "The output signals, the only externally visible indication of the internal state (the light)"
+     ],
+     "ex": "Лампа — выход (output), по которому снаружи судят о скрытом внутреннем состоянии. Та же схема есть в RNN: скрытое состояние меняется от входа, а наружу видно только выход."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "n": 2,
+ "title": "Critique of the New Problem",
+ "note": "Section 2, up to \"...troubled by this objection.\"",
+ "minutes": 20,
+ "groups": [
+  {
+   "title": "Questions 1–6",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "The new problem separates a person's physical abilities from their intellectual ones.",
+     "a": "YES",
+     "ev": [
+      "drawing a fairly sharp line between the physical and the intellectual capacities of a man"
+     ],
+     "ex": "draw a sharp line between = чётко разделять."
+    },
+    {
+     "q": "It is certain that a material identical to human skin will be produced.",
+     "a": "NO",
+     "ev": [
+      "It is possible that at some time this might be done"
+     ],
+     "ex": "possible / might ≠ certain. Сравнивай степень уверенности."
+    },
+    {
+     "q": "There would be little value in giving a thinking machine a human-like body.",
+     "a": "YES",
+     "ev": [
+      "there was little point in trying to make a \"thinking machine\" more human"
+     ],
+     "ex": "little point = little value."
+    },
+    {
+     "q": "Chess is a better test of a machine than poetry.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Шахматы и сонет даны просто как примеры вопросов. Их никто не сравнивает."
+    },
+    {
+     "q": "A machine should lose marks for being unable to compete in beauty contests.",
+     "a": "NO",
+     "ev": [
+      "We do not wish to penalise the machine for its inability to shine in beauty competitions"
+     ],
+     "ex": "do not wish to penalise = не наказывать."
+    },
+    {
+     "q": "Most interrogators would find the question and answer method difficult to use.",
+     "a": "NOT GIVEN",
+     "ev": [
+      "The question and answer method seems to be suitable"
+     ],
+     "ex": "Сказано, что метод подходит почти для любой области. Насколько им легко пользоваться, не сказано. Если не можешь подчеркнуть конкретные слова в тексте, ответ NOT GIVEN."
+    }
+   ]
+  },
+  {
+   "title": "Questions 7–10",
+   "kind": "gap",
+   "limit": 1,
+   "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+   "questions": [
+    {
+     "q": "The conditions of the game stop the interrogator from seeing or touching the competitors, or hearing their ______.",
+     "a": "voices",
+     "ev": [
+      "or hearing their voices"
+     ],
+     "ex": "«hearing their voices»."
+    },
+    {
+     "q": "The question and answer method can cover nearly all ______ of human activity.",
+     "a": "fields",
+     "ev": [
+      "almost any one of the fields of human endeavour"
+     ],
+     "ex": "endeavour = activity. Нужно существительное во множественном числе. Подставь найденное слово в пропуск и проверь грамматику."
+    },
+    {
+     "q": "Competitors may boast, but the interrogator cannot insist on practical ______.",
+     "a": "demonstrations",
+     "ev": [
+      "the interrogator cannot demand practical demonstrations"
+     ],
+     "ex": "brag = boast, demand = insist on."
+    },
+    {
+     "q": "A man pretending to be a machine would be exposed by his slow speed and his ______ when calculating.",
+     "a": "inaccuracy",
+     "ev": [
+      "by slowness and inaccuracy in arithmetic"
+     ],
+     "ex": "be given away = be exposed."
+    }
+   ]
+  },
+  {
+   "title": "Questions 11–12",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Why does the writer mention artificial skin?",
+     "a": "B",
+     "opts": [
+      "to predict a future achievement of chemistry",
+      "to show that physical likeness is not what matters in the game",
+      "to argue that machines should look more human",
+      "to explain why machines cannot think"
+     ],
+     "ev": [
+      "little point in trying to make a \"thinking machine\" more human"
+     ],
+     "ex": "Пример с кожей показывает, что внешнее сходство с человеком не важно."
+    },
+    {
+     "q": "How does the writer respond to the idea that machines may think differently from people?",
+     "a": "C",
+     "opts": [
+      "He rejects it as a weak argument.",
+      "He says it makes the game useless.",
+      "He accepts its force, but says it would not matter if a machine played the game well.",
+      "He says it has already been disproved by experiment."
+     ],
+     "ev": [
+      "This objection is a very strong one, but at least we can say"
+     ],
+     "ex": "very strong one = accepts its force; but... we need not be troubled."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "short",
+   "limit": 1,
+   "instructions": "Choose ONE WORD ONLY from the passage.",
+   "questions": [
+    {
+     "q": "What type of poem is requested in the specimen questions?",
+     "a": "sonnet",
+     "ev": [
+      "Please write me a sonnet"
+     ],
+     "ex": "«write me a sonnet»."
+    }
+   ]
+  }
+ ]
+}

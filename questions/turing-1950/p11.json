@@ -1,0 +1,188 @@
+{
+ "n": 11,
+ "title": "The Argument from Consciousness",
+ "minutes": 20,
+ "note": "End of objection (3) and objection (4): Professor Jefferson, solipsism, the viva voce.",
+ "fixes": [
+  [
+   "mostly he willing",
+   "mostly be willing"
+  ],
+  [
+   "basis for discussion, Those",
+   "basis for discussion. Those"
+  ],
+  [
+   "very, well expressed",
+   "very well expressed"
+  ]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–5",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Most supporters of the mathematical objection would agree to use the imitation game as a basis for discussion.",
+     "a": "YES",
+     "ev": [
+      "Those who hold to the mathematical argument would, I think, mostly be willing to accept the imitation game as a basis for discussion"
+     ],
+     "ex": "mostly be willing to accept = большинство согласились бы. «I think» показывает, что это взгляд автора."
+    },
+    {
+     "q": "People who hold the theological and \"Heads in the Sand\" objections would want to discuss criteria for thinking.",
+     "a": "NO",
+     "ev": [
+      "Those who believe in the two previous objections would probably not be interested in any criteria"
+     ],
+     "ex": "the two previous objections = возражения (1) и (2); «not be interested in any criteria»."
+    },
+    {
+     "q": "Professor Jefferson's Lister Oration was widely discussed by scientists.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Тьюринг только цитирует речь Джефферсона. О реакции на неё ничего нет."
+    },
+    {
+     "q": "The writer is certain that solipsism is the most logical view.",
+     "a": "NO",
+     "ev": [
+      "It may be the most logical view to hold"
+     ],
+     "ex": "may be ≠ certain. Снова ловушка на степень уверенности, как на странице 2."
+    },
+    {
+     "q": "Turing believes Professor Jefferson would probably accept the imitation game as a test.",
+     "a": "YES",
+     "ev": [
+      "Probably he would be quite willing to accept the imitation game as a test"
+     ],
+     "ex": "Почти дословный пересказ."
+    }
+   ]
+  },
+  {
+   "title": "Questions 6–9",
+   "kind": "match",
+   "instructions": "Complete each sentence with the correct ending, A–F.",
+   "options": [
+    {
+     "k": "A",
+     "t": "is to be the machine and feel oneself thinking."
+    },
+    {
+     "k": "B",
+     "t": "is usually avoided by a polite convention that everyone thinks."
+    },
+    {
+     "k": "C",
+     "t": "is used to find out whether someone really understands something."
+    },
+    {
+     "k": "D",
+     "t": "makes the communication of ideas difficult."
+    },
+    {
+     "k": "E",
+     "t": "can be produced by the chance fall of symbols."
+    },
+    {
+     "k": "F",
+     "t": "proves that machines cannot feel emotions."
+    }
+   ],
+   "questions": [
+    {
+     "q": "According to the most extreme form of the argument, the only way to be sure that a machine thinks",
+     "a": "A",
+     "ev": [
+      "the only way by which one could be sure that machine thinks is to be the machine and to feel oneself thinking"
+     ],
+     "ex": "Почти дословно."
+    },
+    {
+     "q": "The solipsist point of view",
+     "a": "D",
+     "ev": [
+      "it makes communication of ideas difficult"
+     ],
+     "ex": "«It may be the most logical view to hold but it makes communication of ideas difficult»."
+    },
+    {
+     "q": "Endless argument about who thinks and who does not",
+     "a": "B",
+     "ev": [
+      "instead of arguing continually over this point it is usual to have the polite convention that everyone thinks"
+     ],
+     "ex": "arguing continually = endless argument. Вместо спора принято вежливое соглашение."
+    },
+    {
+     "q": "The viva voce, a form of the game without player B,",
+     "a": "C",
+     "ev": [
+      "to discover whether some one really understands something"
+     ],
+     "ex": "viva voce = устный экзамен. F — ловушка: Джефферсон это утверждает, но ничего не доказано."
+    }
+   ]
+  },
+  {
+   "title": "Questions 10–12",
+   "kind": "short",
+   "limit": 2,
+   "instructions": "Answer the questions. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "According to Jefferson, what might a machine feel grief about happening to its valves?",
+     "a": "fuse",
+     "ev": [
+      "grief when its valves fuse"
+     ],
+     "ex": "valves fuse = лампы перегорают (компьютеры 1940-х работали на электронных лампах)."
+    },
+    {
+     "q": "What does Turing call the view that one can only know one's own thinking?",
+     "a": "solipsist",
+     "ev": [
+      "It is in fact the solipsist point of view"
+     ],
+     "ex": "solipsist point of view = солипсизм: достоверно существует только моё сознание.",
+     "alt": [
+      "solipsist point"
+     ]
+    },
+    {
+     "q": "Which expression describes having learnt something without understanding it?",
+     "a": "parrot fashion",
+     "ev": [
+      "\"learnt it parrot fashion.\""
+     ],
+     "ex": "parrot fashion = как попугай, механически. Современная параллель — статья «stochastic parrots» (Bender et al., 2021) о больших языковых моделях."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Why does the witness reject \"a winter's day\"?",
+     "a": "B",
+     "ev": [
+      "Yes, but nobody wants to be compared to a winter's day."
+     ],
+     "ex": "Ловушка A: «It wouldn't scan» (не ложится в размер) относилось к «a spring day».",
+     "opts": [
+      "It would not fit the rhythm of the line.",
+      "Nobody wants to be compared to a winter's day.",
+      "Winter days are too short.",
+      "A spring day is more poetic."
+     ]
+    }
+   ]
+  }
+ ]
+}

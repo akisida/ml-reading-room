@@ -1,0 +1,80 @@
+{
+ "n": 14,
+ "title": "Lady Lovelace's Objection",
+ "note": "From \"The claim that a machine cannot be the subject of its own thought...\" to \"...all that could be claimed.\"",
+ "minutes": 20,
+ "fixes": [
+  ["equation x2 - 40x - 11 = 0", "equation x² - 40x - 11 = 0"],
+  ["that tile method", "that the method"],
+  ["Lovelace ( 1842)", "Lovelace (1842)"],
+  ["Hartree ( 1949)", "Hartree (1949)"],
+  ["recent developments But", "recent developments. But"]
+ ],
+ "groups": [
+  {"title": "Questions 1–5", "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "In a certain sense, a machine can be its own subject matter.", "a": "YES",
+     "ev": ["In this sort of sense a machine undoubtedly can be its own subject matter."],
+     "ex": "«undoubtedly can be» = безусловно может. Оговорка «in this sort of sense» совпадает с «in a certain sense» в утверждении."},
+    {"q": "Machines that change their own programmes belong to a distant and unrealistic future.", "a": "NO",
+     "ev": ["These are possibilities of the near future, rather than Utopian dreams."],
+     "ex": "near future ≠ distant future, Utopian dreams = unrealistic. Автор говорит обратное. Машина, которая улучшает себя по результатам своего поведения, — это по сути обучение с подкреплением."},
+    {"q": "Until fairly recently, machines able to store a thousand digits were common.", "a": "NO",
+     "ev": ["Until fairly recently a storage capacity of even a thousand digits was very rare."],
+     "ex": "very rare ≠ common. Ловушка: в утверждении те же слова (until fairly recently, a thousand digits), но смысл противоположный."},
+    {"q": "Babbage disagreed with Lady Lovelace's description of the Analytical Engine.", "a": "NOT GIVEN",
+     "ev": ["Probably this argument did not occur to the Countess or to Babbage."],
+     "ex": "Бэббидж упоминается только в предположении, что довод Тьюринга не приходил в голову ни ему, ни Лавлейс. О споре между ними ничего нет."},
+    {"q": "Lady Lovelace and Babbage should have claimed that the Analytical Engine could learn.", "a": "NO",
+     "ev": ["In any case there was no obligation on them to claim all that could be claimed."],
+     "ex": "«no obligation» = они не были обязаны. Автор прямо снимает с них упрёк, значит его мнение противоположно утверждению."}
+   ]},
+  {"title": "Questions 6–9", "kind": "match",
+   "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–D. You may use any letter more than once.",
+   "options": [
+    {"k": "A", "t": "Lady Lovelace"},
+    {"k": "B", "t": "Hartree"},
+    {"k": "C", "t": "Turing (the writer)"},
+    {"k": "D", "t": "Jefferson"}
+   ],
+   "questions": [
+    {"q": "stated that the Analytical Engine could not create anything original", "a": "A",
+     "ev": ["The Analytical Engine has no pretensions to originate anything."],
+     "ex": "originate anything = create anything original. Это слова из мемуара Лавлейс 1842 года."},
+    {"q": "suggested that electronic equipment might one day be capable of learning", "a": "B",
+     "ev": ["which would serve as a basis for 'learning.'"],
+     "ex": "Это цитата Хартри: «conditioned reflex, which would serve as a basis for 'learning'». Ловушка: Тьюринг с ним соглашается, но сама мысль принадлежит Хартри."},
+    {"q": "argued that the Analytical Engine could, in principle, imitate any discrete-state machine", "a": "C",
+     "ev": ["it could by suitable programming be made to mimic the machine in question"],
+     "ex": "Это довод самого Тьюринга: Analytical Engine — универсальный цифровой компьютер, а значит, при достаточной памяти и скорости может имитировать любую дискретную машину."},
+    {"q": "observed that the machines of that period did not appear to have the ability to learn", "a": "B",
+     "ev": ["But it did not seem that the machines constructed or projected at the time had this property."],
+     "ex": "Конец цитаты Хартри. Джефферсон упоминается на странице только как отсылка к прошлому разделу, это лишний вариант."}
+   ]},
+  {"title": "Questions 10–12", "kind": "gap", "limit": 2,
+   "instructions": "Complete the sentences. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "By observing the results of its own behaviour, a machine can alter its own ______ so as to reach a goal more effectively.", "a": "programmes", "alt": ["programs"],
+     "ev": ["it can modify its own programmes so as to achieve some purpose more effectively"],
+     "ex": "modify = alter, achieve some purpose = reach a goal. Нужна форма множественного числа."},
+    {"q": "Saying that a machine cannot behave in many different ways is just another way of saying that it lacks ______.", "a": "storage capacity",
+     "ev": ["it cannot have much storage capacity"],
+     "ex": "diversity of behaviour = behave in many different ways. Разнообразие поведения ограничено памятью."},
+    {"q": "Many of these criticisms are actually hidden versions of the argument from ______.", "a": "consciousness",
+     "ev": ["often disguised forms of the argument from consciousness"],
+     "ex": "disguised forms = hidden versions."}
+   ]},
+  {"title": "Question 13", "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "According to the writer, what did Hartree actually claim?", "a": "B",
+     "opts": ["The machines of that time definitely lacked the ability to learn.",
+              "The evidence Lady Lovelace had did not lead her to believe the machines could learn.",
+              "Machines will never be able to think for themselves.",
+              "Babbage had secretly built a machine that could learn."],
+     "ev": ["he does not assert that the machines in question had not got the property, but rather that the evidence available to Lady Lovelace did not encourage her to believe that they had it"],
+     "ex": "Тьюринг подчёркивает различие: Хартри не утверждает, что у машин не было этого свойства (поэтому A неверно). Он говорит лишь, что у Лавлейс не было оснований так считать."}
+   ]}
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "n": 3,
+ "title": "The Machines Concerned in the Game",
+ "note": "From \"It might be urged...\" to the end of section 3.",
+ "minutes": 20,
+ "groups": [
+  {
+   "title": "Questions 1–6",
+   "kind": "tfng",
+   "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+   "questions": [
+    {
+     "q": "Turing intends to examine the theory of the game in this paper.",
+     "a": "FALSE",
+     "ev": [
+      "there is no intention to investigate here the theory of the game"
+     ],
+     "ex": "no intention to investigate here = не собирается здесь изучать."
+    },
+    {
+     "q": "Turing wants to include machines whose builders cannot fully explain how they work.",
+     "a": "TRUE",
+     "ev": [
+      "whose manner of operation cannot be satisfactorily described by its constructors"
+     ],
+     "ex": "«We also wish to allow the possibility... cannot be satisfactorily described by its constructors». Интересно, что это почти точное описание современных нейросетей."
+    },
+    {
+     "q": "Limiting the game to digital computers is as severe a restriction as it first appears.",
+     "a": "FALSE",
+     "ev": [
+      "This restriction appears at first sight to be a very drastic one. I shall attempt to show that it is not so in reality"
+     ],
+     "ex": "drastic = severe. Ограничение только кажется жёстким: «it is not so in reality»."
+    },
+    {
+     "q": "Turing expects that digital computers will perform badly in the game.",
+     "a": "FALSE",
+     "ev": [
+      "(contrary to my belief)"
+     ],
+     "ex": "«only be unsatisfactory if (contrary to my belief), it turns out that digital computers are unable...». Он уверен, что они справятся."
+    },
+    {
+     "q": "Several digital computers were already operating when Turing was writing.",
+     "a": "TRUE",
+     "ev": [
+      "There are already a number of digital computers in working order"
+     ],
+     "ex": "in working order = operating; a number of = several."
+    },
+    {
+     "q": "Most of the computers available at that time had been built by teams of engineers.",
+     "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Команды инженеров упоминаются в другом контексте, при определении «машины». Кто строил существующие компьютеры, не сказано."
+    }
+   ]
+  },
+  {
+   "title": "Questions 7–10",
+   "kind": "gap",
+   "limit": 3,
+   "instructions": "Complete the sentences. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "q": "Requiring the engineers to be ______ would not solve the problem of definition.",
+     "a": "of one sex",
+     "alt": [
+      "one sex"
+     ],
+     "ev": [
+      "should be all of one sex"
+     ],
+     "ex": "«should be all of one sex». Вариант «all of one sex» — это 4 слова, больше лимита, поэтому ответ «of one sex»."
+    },
+    {
+     "q": "Producing a whole person from a single skin cell would be a remarkable ______ of biological technique.",
+     "a": "feat",
+     "ev": [
+      "a feat of biological technique"
+     ],
+     "ex": "feat = выдающееся достижение."
+    },
+    {
+     "q": "Current interest in thinking machines has been ______ by one particular type of machine.",
+     "a": "aroused",
+     "ev": [
+      "has been aroused by a particular kind of machine"
+     ],
+     "ex": "arouse interest = вызвать интерес."
+    },
+    {
+     "q": "Turing's real question is whether there are ______ computers that would succeed in the game.",
+     "a": "imaginable",
+     "ev": [
+      "whether there are imaginable computers which would do well"
+     ],
+     "ex": "imaginable = мыслимые, возможные в принципе."
+    }
+   ]
+  },
+  {
+   "title": "Questions 11–12",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "q": "Why does Turing mention rearing a person from a skin cell?",
+     "a": "B",
+     "opts": [
+      "to describe a recent scientific discovery",
+      "to show that permitting every technique leads to an unwanted result",
+      "to argue that biology is more advanced than engineering",
+      "to suggest that the engineers should all be of one sex"
+     ],
+     "ev": [
+      "This prompts us to abandon the requirement that every kind of technique should be permitted"
+     ],
+     "ex": "Если разрешить любую технику, «машиной» окажется и выращенный человек. Поэтому Тьюринг отказывается от этого требования."
+    },
+    {
+     "q": "Why does Turing not simply test existing computers straight away?",
+     "a": "C",
+     "opts": [
+      "Not enough interrogators are available.",
+      "The conditions of the game are too difficult to satisfy.",
+      "His question concerns what computers could possibly do, not what current ones can do.",
+      "He believes the results would be unfavourable."
+     ],
+     "ev": [
+      "but whether there are imaginable computers which would do well"
+     ],
+     "ex": "«not... whether the computers at present available would do well, but whether there are imaginable computers». B противоречит тексту: «It would be easy to satisfy the conditions»."
+    }
+   ]
+  },
+  {
+   "title": "Question 13",
+   "kind": "short",
+   "limit": 1,
+   "instructions": "Choose ONE WORD ONLY from the passage.",
+   "questions": [
+    {
+     "q": "Apart from \"digital\", what other word does Turing use to describe this kind of computer?",
+     "a": "electronic",
+     "ev": [
+      "usually called an \"electronic computer\""
+     ],
+     "ex": "«usually called an \"electronic computer\" or \"digital computer\"»."
+    }
+   ]
+  }
+ ]
+}

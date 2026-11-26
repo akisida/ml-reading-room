@@ -1,0 +1,88 @@
+{
+ "n": 5,
+ "title": "Instructions, Programming and Randomness",
+ "note": "Section 4, from \"Now obey the instruction...\" to \"...infinite capacity computers.\"",
+ "minutes": 20,
+ "fixes": [
+  ["to be replaced over and over again", "to be repeated over and over again"],
+  ["put the-resulting number", "put the resulting number"],
+  ["phrase myself), It is not", "phrase myself). It is not"],
+  ["the digits of the decimal for .", "the digits of the decimal for π."],
+  ["called infinitive capacity computers", "called infinite capacity computers"]
+ ],
+ "groups": [
+  {
+   "title": "Questions 1–4",
+   "kind": "gap",
+   "limit": 2,
+   "instructions": "Complete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "Some instructions allow a sequence of operations to be ______ over and over again until a certain condition is met.", "a": "repeated",
+     "ev": ["to be repeated over and over again until some condition is fulfilled"],
+     "ex": "Это циклы и условные переходы. Без них программа не может повторять одни и те же инструкции."},
+    {"q": "Turing explains this idea with the help of a ______ involving a mother and her son.", "a": "domestic analogy",
+     "ev": ["To take a domestic analogy."],
+     "ex": "domestic = бытовой, домашний. Ответ из двух слов укладывается в лимит."},
+    {"q": "Instead of reminding Tommy every day, the mother could put up a ______ in the hall.", "a": "notice",
+     "ev": ["stick up a notice once and for all in the hall"],
+     "ex": "stick up = put up. Записка — это программа: её пишут один раз, а выполняют каждый день."},
+    {"q": "Tommy should destroy it when he returns with the ______.", "a": "shoes",
+     "ev": ["to destroy the notice when he comes back if he has the shoes with him"],
+     "ex": "Это условие выхода из цикла: если ботинки у него, записку уничтожают."}
+   ]
+  },
+  {
+   "title": "Questions 5–8",
+   "kind": "ynng",
+   "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+   "questions": [
+    {"q": "The book of rules is an accurate description of how real human computers work.", "a": "NO",
+     "ev": ["is of course a convenient fiction", "Actual human computers really remember what they have got to do"],
+     "ex": "convenient fiction = удобный вымысел. Реальные вычислители помнят, что делать, а не читают книгу."},
+    {"q": "To program a machine to copy a human task, one must first find out how a person does it.", "a": "YES",
+     "ev": ["one has to ask him how it is done, and then translate the answer into the form of an instruction table"],
+     "ex": "Сначала спросить человека, затем перевести ответ в таблицу инструкций. Интересно, что машинное обучение позже предложило другой путь: не спрашивать правила, а учиться на примерах."},
+    {"q": "It is appropriate to describe a machine with a random element as having free will.", "a": "NO",
+     "ev": ["(though I would not use this phrase myself)"],
+     "ex": "Некоторые так говорят, но сам автор этого выражения не использовал бы. Ловушка: в вопросах YES/NO/NOT GIVEN важно мнение автора, а не то, что «иногда говорят»."},
+    {"q": "Machines with a random element are more useful than ordinary digital computers.", "a": "NOT GIVEN",
+     "ev": [],
+     "ex": "Машины со случайностью названы «interesting variant», но их полезность ни с чем не сравнивается."}
+   ]
+  },
+  {
+   "title": "Questions 9–10",
+   "kind": "mcq",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {"q": "Why is it usually impossible to tell by observation whether a machine has a random element?",
+     "a": "B",
+     "opts": ["because the machine hides its instructions from the observer", "because a similar effect can be produced by a fixed method, such as using the digits of π", "because machines with a random element are very rare", "because the random process is electronic and cannot be seen"],
+     "ev": ["for a similar effect can be produced by such devices as making the choices depend on the digits of the decimal for π"],
+     "ex": "Цифры числа π выглядят случайными, хотя они полностью определены. Так работают и современные генераторы псевдослучайных чисел: random seed в PyTorch даёт «случайность», которую можно воспроизвести."},
+    {"q": "What does the writer ask the reader to do?",
+     "a": "C",
+     "opts": ["test a digital computer for himself", "learn the principles of programming", "accept that such computers exist and can closely imitate a human computer", "compare digital computers with human memory"],
+     "ev": ["The reader must accept it as a fact that digital computers can be constructed, and indeed have been constructed"],
+     "ex": "«must accept it as a fact» = принять как факт, без доказательств в статье. Упомянуто и что они «mimic the actions of a human computer very closely»."}
+   ]
+  },
+  {
+   "title": "Questions 11–13",
+   "kind": "short",
+   "limit": 3,
+   "instructions": "Answer the questions. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {"q": "What is the usual name for constructing instruction tables?", "a": "programming",
+     "ev": ["Constructing instruction tables is usually described as \"programming.\""],
+     "ex": "В 1950 году слово «programming» было новым, поэтому Тьюринг берёт его в кавычки."},
+    {"q": "What object is thrown in one example of a random instruction?", "a": "die", "alt": ["the die", "a die"],
+     "ev": ["Throw the die"],
+     "ex": "die = игральная кость (мн. ч. dice)."},
+    {"q": "What does Turing call computers with an unlimited store?", "a": "infinite capacity computers", "alt": ["infinite capacity"],
+     "ev": ["will be called infinite capacity computers"],
+     "ex": "В скане опечатка «infinitive», правильно infinite. Такие машины интересны теоретически, а реальные всегда конечны."}
+   ]
+  }
+ ]
+}

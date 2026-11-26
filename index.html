@@ -120,6 +120,11 @@ h1, h2, h3 { text-wrap: balance; margin: 0 }
 .passage { font-family: var(--f-read); font-size: 18px; line-height: 1.7; max-width: 64ch; margin: 0 auto }
 .passage h2 { font-family: var(--f-read); font-size: 21px; font-weight: 600; margin: 4px 0 14px }
 .passage p { margin: 0 0 1em }
+.passage pre { font-family: var(--f-mono); font-size: 13px; line-height: 1.6; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; margin: 0 0 1em }
+.match-opts { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px; margin: 0 0 10px; display: grid; gap: 4px; font-size: 14px }
+.match-opts div { display: flex; gap: 10px }
+.match-opts b { font-family: var(--f-mono); font-weight: 500; flex: none; min-width: 1.6em }
+select.pick { width: 100%; font: inherit; font-size: 15px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px }
 .passage .src { font-family: var(--f-ui); font-size: 13px; color: var(--muted); margin-bottom: 18px; line-height: 1.4 }
 .hint { font-family: var(--f-ui); font-size: 13px; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 12px; margin-bottom: 18px }
 .w { cursor: pointer; border-radius: 3px }
@@ -458,7 +463,7 @@ function renderHome() {
     return `<button class="paper" data-go="paper-${esc(id)}">
       <span class="eyebrow">${esc(p.year)} · ${esc(p.authors)}</span>
       <span class="t">${esc(p.title)}</span>
-      <span class="m">${done} из ${p.pages.length} ${plural(p.pages.length, "страницы", "страниц", "страниц")} пройдено · в статье ~28 страниц, новые добавляются по мере чтения</span>
+      <span class="m">${done} из ${p.pages.length} ${plural(p.pages.length, "страницы", "страниц", "страниц")} пройдено · в статье ${p.totalPages || p.pages.length} ${plural(p.totalPages || p.pages.length, "страница", "страницы", "страниц")}</span>
       <span class="progress"><i style="width:${Math.round(done / p.pages.length * 100)}%"></i></span></button>`;
   }).join("");
   const attempts = Object.values(S.results).flatMap(r => r.attempts || []);
@@ -482,7 +487,7 @@ function renderPaper() {
     <h2 style="margin-top:6px;font-family:var(--f-read);font-size:26px">${esc(p.title)}</h2>
     <p class="lead">${esc(p.about)}</p>
     <h3 class="section-h">Страницы</h3><div class="pages">${rows}</div>
-    <p class="note-box" style="margin-top:16px">Следующие страницы я добавляю, когда ты проходишь предыдущие. Напиши мне в Claude Code, что пора.</p></main>` + nav("home");
+    ${p.pages.length < (p.totalPages || 0) ? `<p class="note-box" style="margin-top:16px">Готово ${p.pages.length} из ${p.totalPages} страниц. Остальные я добавлю позже.</p>` : ""}</main>` + nav("home");
 }
 
 /* ---------- page / reader ---------- */
@@ -528,6 +533,7 @@ function renderPassage() {
   let pi = -1;
   const body = pg.text.map(x => {
     if (x.h) return `<h2>${esc(x.h)}</h2>`;
+    if (x.pre) return `<pre>${esc(x.pre)}</pre>`;
     pi++;
     const text = x.p, toks = tokenize(text), ranges = [];
     ev.forEach(e => findAllRaw(text, e).forEach(r => ranges.push({ ...r, c: "ev" })));
@@ -579,16 +585,18 @@ function renderQuestions() {
   }
   for (const g of pg.groups) {
     html += `<div class="group"><h3>${esc(g.title)}</h3><p class="ins">${esc(g.instructions)}</p>`;
+    if (g.kind === "match") html += `<div class="match-opts">${g.options.map(o => `<div><b>${esc(o.k)}</b><span>${esc(o.t)}</span></div>`).join("")}</div>`;
     for (const q of g.questions) {
       const a = A[q.id] || "", res = C ? C.res[q.id] : null, cls = res ? (res.ok ? "ok" : "no") : "";
       let ctrl = "";
       const opts = optionsFor(g);
       if (opts) ctrl = `<div class="opts">${opts.map(o => `<button class="opt ${C && o === q.a && !res.ok ? "right" : ""}" data-act="pick" data-q="${q.id}" data-v="${o}" aria-pressed="${a === o}" ${C ? "disabled" : ""}>${o}</button>`).join("")}</div>`;
       else if (g.kind === "mcq") ctrl = `<div class="opts mcq">${q.opts.map((o, i) => { const L = "ABCD"[i]; return `<button class="opt ${C && L === q.a && !res.ok ? "right" : ""}" data-act="pick" data-q="${q.id}" data-v="${L}" aria-pressed="${a === L}" ${C ? "disabled" : ""}><b>${L}</b><span>${esc(o)}</span></button>` }).join("")}</div>`;
+      else if (g.kind === "match") ctrl = `<select class="pick" id="ans-${esc(V.pid)}-${pg.n}-${q.id}" data-q="${q.id}" ${C ? "disabled" : ""}><option value="">выбери…</option>${g.options.map(o => `<option value="${esc(o.k)}" ${a === o.k ? "selected" : ""}>${esc(o.k)}</option>`).join("")}</select>`;
       else ctrl = `<input class="gap" id="ans-${esc(V.pid)}-${pg.n}-${q.id}" data-q="${q.id}" value="${esc(a)}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${g.limit === 1 ? "одно слово" : "до " + g.limit + " слов"}" ${C ? "disabled" : ""}>`;
       let fb = "";
       if (res) {
-        const right = g.kind === "mcq" ? q.a + ". " + q.opts["ABCD".indexOf(q.a)] : q.a;
+        const right = g.kind === "mcq" ? q.a + ". " + q.opts["ABCD".indexOf(q.a)] : g.kind === "match" ? q.a + ". " + (g.options.find(o => o.k === q.a)?.t || "") : q.a;
         fb = `<div class="fb"><span class="verdict">${res.ok ? "Верно" : "Неверно · правильно: " + esc(right)}</span>
           ${res.why ? `<span class="why">${esc(res.why)}</span>` : ""}
           <span class="why">${esc(q.ex)}</span>
@@ -742,7 +750,7 @@ document.addEventListener("submit", e => {
   renderSync(); sync(true);
 });
 document.addEventListener("input", e => {
-  if (e.target.matches("input.gap") && V.name === "page" && !V.checked) {
+  if (e.target.matches("input.gap, select.pick") && V.name === "page" && !V.checked) {
     V.answers[+e.target.dataset.q] = e.target.value; ls.set("draft." + rkey(V.pid, V.n), V.answers); updateDockCount();
   }
 });
