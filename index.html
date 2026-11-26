@@ -309,6 +309,7 @@ function setSync(text, err) {
 }
 async function sync(manual, retry = true) {
   const g = GH(); if (!g?.token) { if (manual) toast("Сначала заполни настройки синхронизации"); return }
+  if (/[^A-Za-z0-9_]/.test(g.token)) { setSync("Ошибка: в сохранённом токене есть лишние символы. Вставь токен заново и нажми «Сохранить и синхронизировать».", true); return }
   if (syncing) return; syncing = true; setSync("Синхронизирую…");
   const url = `https://api.github.com/repos/${encodeURIComponent(g.owner)}/${encodeURIComponent(g.repo)}/contents/${g.path.split("/").map(encodeURIComponent).join("/")}`;
   const h = { Authorization: "Bearer " + g.token, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
@@ -728,8 +729,16 @@ document.addEventListener("click", async e => {
 document.addEventListener("submit", e => {
   if (e.target.id !== "sync-form") return;
   e.preventDefault();
-  const val = id => document.getElementById(id).value.trim();
-  ls.set("gh", { owner: val("gh-owner"), repo: val("gh-repo"), branch: val("gh-branch") || "main", path: val("gh-path").replace(/^\/+/, "") || "progress.json", token: val("gh-token") });
+  // strip spaces, line breaks and invisible characters that come with copy-paste on phones
+  const val = id => document.getElementById(id).value.replace(/[\s\u00a0\u200b-\u200f\u2028\u2029\u2060\ufeff]/g, "");
+  const token = val("gh-token");
+  const badTok = [...new Set(token.replace(/[A-Za-z0-9_]/g, ""))];
+  if (!token || badTok.length) {
+    setSync(!token ? "Ошибка: токен пустой" : `Ошибка: в токене есть лишние символы (${badTok.slice(0, 5).join(" ")}). Токен состоит только из латинских букв, цифр и «_» и начинается с github_pat_. Скопируй его заново.`, true);
+    return;
+  }
+  if (!/^github_pat_|^ghp_/.test(token)) toast("Токен обычно начинается с github_pat_. Проверь, что скопирован целиком.");
+  ls.set("gh", { owner: val("gh-owner"), repo: val("gh-repo"), branch: val("gh-branch") || "main", path: val("gh-path").replace(/^\/+/, "") || "progress.json", token });
   renderSync(); sync(true);
 });
 document.addEventListener("input", e => {
