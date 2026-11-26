@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ML Reading Room</title>
+<meta name="description" content="Фундаментальные статьи по ML постранично: текст, вопросы в формате IELTS Reading и список слов.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161d27" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ML Reading">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap">
+<style>
+/* Layout: a phone-first reader. Passage and questions are two tabs on a phone and two columns on a wide screen, like the computer-delivered IELTS. */
+:root {
+  --bg: #eef1f5;
+  --surface: #ffffff;
+  --ink: #17202c;
+  --muted: #5a6575;
+  --line: #d6dce5;
+  --accent: #2547c4;
+  --accent-ink: #ffffff;
+  --accent-soft: #e3e9fb;
+  --good: #1d7448;
+  --good-soft: #e1f2e8;
+  --bad: #b02a21;
+  --bad-soft: #fbe6e4;
+  --mark: #ffec99;
+  --saved: #2547c4;
+  --f-read: "Literata", Georgia, "Times New Roman", serif;
+  --f-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --r: 10px;
+  --bar-h: 52px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0e131a; --surface: #161d27; --ink: #e4e9f0; --muted: #96a1b2; --line: #273141;
+  --accent: #8ea5ff; --accent-ink: #0e131a; --accent-soft: #1d2846; --good: #62c992; --good-soft: #15301f;
+  --bad: #ff8b80; --bad-soft: #3a1a18; --mark: #5c4c0f; --saved: #8ea5ff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0e131a; --surface: #161d27; --ink: #e4e9f0; --muted: #96a1b2; --line: #273141;
+  --accent: #8ea5ff; --accent-ink: #0e131a; --accent-soft: #1d2846; --good: #62c992; --good-soft: #15301f;
+  --bad: #ff8b80; --bad-soft: #3a1a18; --mark: #5c4c0f; --saved: #8ea5ff; color-scheme: dark }
+
+* { box-sizing: border-box }
+html { color-scheme: light; -webkit-text-size-adjust: 100% }
+[hidden] { display: none !important }
+img { max-width: 100% }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-ui); font-size: 15px; line-height: 1.5; -webkit-tap-highlight-color: transparent }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface) }
+button { font: inherit; color: inherit; cursor: pointer }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+h1, h2, h3 { text-wrap: balance; margin: 0 }
+
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line);
+  padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); }
+.bar-in { height: var(--bar-h); display: flex; align-items: center; gap: 8px; max-width: 1280px; margin: 0 auto }
+.bar h1 { font-size: 16px; font-weight: 600; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.bar .brand { font-family: var(--f-mono); font-weight: 500; letter-spacing: .02em; padding-left: 8px }
+.icon-btn { border: 0; background: transparent; width: 40px; height: 40px; border-radius: 8px; display: grid; place-items: center; flex: none }
+.icon-btn:hover { background: var(--accent-soft) }
+.timer { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 14px; border: 1px solid var(--line); background: var(--bg);
+  border-radius: 999px; padding: 5px 12px; display: flex; align-items: center; gap: 6px; flex: none }
+.timer[data-run="1"] { border-color: var(--accent); color: var(--accent) }
+.timer[data-over="1"] { border-color: var(--bad); color: var(--bad) }
+
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 110px }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.lead { color: var(--muted); margin: 6px 0 0 }
+.section-h { margin: 28px 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+
+.paper { display: block; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 6px }
+.paper:hover { border-color: var(--accent) }
+.paper .t { font-family: var(--f-read); font-size: 19px; font-weight: 600; line-height: 1.3 }
+.paper .m { color: var(--muted); font-size: 13px }
+.progress { height: 6px; border-radius: 3px; background: var(--bg); overflow: hidden; margin-top: 6px }
+.progress i { display: block; height: 100% ; background: var(--accent) }
+.road { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line) }
+.road li { display: flex; gap: 12px; padding: 10px 2px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px }
+.road .y { font-family: var(--f-mono); font-variant-numeric: tabular-nums; width: 3.2em; flex: none }
+.road .n { min-width: 0 }
+.road .n b { color: var(--ink); font-weight: 500 }
+
+.pages { display: grid; gap: 8px }
+.page-row { width: 100%; text-align: left; display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px }
+.page-row:hover { border-color: var(--accent) }
+.page-row .num { font-family: var(--f-mono); font-size: 13px; color: var(--muted); width: 2.4em; flex: none }
+.page-row .tt { flex: 1; min-width: 0 }
+.page-row .tt b { display: block; font-weight: 500 }
+.page-row .tt span { font-size: 13px; color: var(--muted) }
+.pill { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 13px; border-radius: 999px; padding: 3px 10px; background: var(--bg); color: var(--muted); flex: none; white-space: nowrap }
+.pill.good { background: var(--good-soft); color: var(--good) }
+.pill.mid { background: var(--accent-soft); color: var(--accent) }
+.pill.low { background: var(--bad-soft); color: var(--bad) }
+
+/* reader */
+.tabs { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--bar-h)); z-index: 4; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 8px max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px)) }
+.seg { display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 3px; max-width: 420px; margin: 0 auto }
+.seg button { border: 0; background: transparent; border-radius: 7px; padding: 7px; font-weight: 500; color: var(--muted) }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink) }
+.split { max-width: 1280px; margin: 0 auto }
+.pane { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 18px 140px; min-width: 0 }
+.reader[data-tab="text"] .pane-q, .reader[data-tab="q"] .pane-t { display: none }
+@media (min-width: 900px) {
+  .tabs { display: none }
+  .split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) }
+  .reader .pane-q, .reader .pane-t { display: block !important }
+  .pane { height: calc(100vh - var(--bar-h) - env(safe-area-inset-top, 0px)); overflow-y: auto; padding-bottom: 120px }
+  .pane-t { border-right: 1px solid var(--line) }
+}
+
+.passage { font-family: var(--f-read); font-size: 18px; line-height: 1.7; max-width: 64ch; margin: 0 auto }
+.passage h2 { font-family: var(--f-read); font-size: 21px; font-weight: 600; margin: 4px 0 14px }
+.passage p { margin: 0 0 1em }
+.passage .src { font-family: var(--f-ui); font-size: 13px; color: var(--muted); margin-bottom: 18px; line-height: 1.4 }
+.hint { font-family: var(--f-ui); font-size: 13px; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 12px; margin-bottom: 18px }
+.w { cursor: pointer; border-radius: 3px }
+.w:hover { background: var(--accent-soft) }
+.sv { text-decoration: underline dotted var(--saved); text-decoration-thickness: 2px; text-underline-offset: 4px }
+.ev { background: var(--mark); border-radius: 2px; box-shadow: 0 0 0 2px var(--mark) }
+.sel { background: var(--accent); color: var(--accent-ink); border-radius: 3px }
+
+.qwrap { max-width: 62ch; margin: 0 auto }
+.group { margin-bottom: 26px }
+.group h3 { font-size: 15px; font-weight: 600 }
+.group .ins { color: var(--muted); font-size: 14px; margin: 4px 0 12px }
+.q { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; margin-bottom: 8px }
+.q.ok { border-color: var(--good) }
+.q.no { border-color: var(--bad) }
+.qn { font-family: var(--f-mono); font-weight: 500; font-size: 14px; width: 26px; height: 26px; border-radius: 6px; background: var(--bg); display: grid; place-items: center; flex: none }
+.q.ok .qn { background: var(--good-soft); color: var(--good) }
+.q.no .qn { background: var(--bad-soft); color: var(--bad) }
+.qb { flex: 1; min-width: 0 }
+.qt { margin: 1px 0 10px; font-family: var(--f-read); font-size: 16px; line-height: 1.5 }
+.opts { display: flex; flex-wrap: wrap; gap: 6px }
+.opt { border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 7px 12px; font-size: 14px; font-weight: 500; letter-spacing: .02em }
+.opt[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink) }
+.opts.mcq { flex-direction: column }
+.opts.mcq .opt { text-align: left; display: flex; gap: 10px; font-weight: 400; letter-spacing: 0; padding: 9px 12px }
+.opts.mcq .opt b { font-family: var(--f-mono); font-weight: 500 }
+.opt:disabled { cursor: default }
+.opt.right { border-color: var(--good); box-shadow: inset 0 0 0 1px var(--good) }
+input.gap, textarea, input.txt { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; font-size: 16px }
+input.gap { font-family: var(--f-mono); font-size: 15px }
+input.gap:focus, textarea:focus, input.txt:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent }
+.fb { margin-top: 10px; font-size: 14px; display: grid; gap: 6px }
+.fb .verdict { font-weight: 600 }
+.q.ok .fb .verdict { color: var(--good) }
+.q.no .fb .verdict { color: var(--bad) }
+.fb .why { color: var(--ink) }
+.fb q { font-family: var(--f-read); font-style: italic; quotes: "\201C" "\201D" }
+.link { border: 0; background: none; color: var(--accent); padding: 0; font-weight: 500; text-align: left }
+
+.score { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 22px; display: grid; gap: 8px }
+.score .big { font-family: var(--f-mono); font-size: 34px; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1 }
+.score .big small { font-size: 16px; color: var(--muted) }
+.score p { margin: 0; color: var(--muted); font-size: 14px }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 10px 16px; font-weight: 500 }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink) }
+.btn:disabled { opacity: .5; cursor: default }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--surface); border-top: 1px solid var(--line);
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+.dock-in { max-width: 760px; margin: 0 auto; display: flex; gap: 10px; align-items: center }
+.dock-in .info { flex: 1; min-width: 0; font-size: 13px; color: var(--muted) }
+@media (min-width: 900px) { .dock { left: 53.5%; } }
+
+.form { display: grid; gap: 12px; margin-top: 16px }
+.form label { display: grid; gap: 4px; font-size: 13px; color: var(--muted) }
+.steps { padding-left: 1.2em; margin: 8px 0 0; display: grid; gap: 6px; font-size: 14px }
+.steps code, .note-box code { font-family: var(--f-mono); font-size: 12.5px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; word-break: break-all }
+.sync-state { font-family: var(--f-mono); font-size: 13px; color: var(--muted) }
+.sync-state.err { color: var(--bad) }
+.nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--surface); border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(3, 1fr);
+  padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px) }
+.nav button { border: 0; background: none; padding: 10px 0 12px; display: grid; justify-items: center; gap: 2px; font-size: 12px; color: var(--muted) }
+.nav button[aria-current="page"] { color: var(--accent); font-weight: 600 }
+
+/* sheet */
+.sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--line); border-radius: 16px 16px 0 0;
+  box-shadow: 0 -8px 30px rgb(0 0 0 / .18); padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)) }
+.sheet-in { max-width: 620px; margin: 0 auto; display: grid; gap: 10px }
+.sheet .phrase { font-family: var(--f-read); font-size: 22px; font-weight: 600; line-height: 1.25; word-break: break-word }
+.sheet .ctx { font-family: var(--f-read); font-size: 14px; color: var(--muted); max-height: 4.8em; overflow: auto }
+.sheet .ctx b { color: var(--ink) }
+.sheet label { font-size: 13px; color: var(--muted) }
+@media (min-width: 900px) { .sheet { left: auto; right: 24px; bottom: 24px; width: 440px; border-radius: 14px; border: 1px solid var(--line) } }
+
+/* words */
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 14px 0 }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; font-size: 13px }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg) }
+.word { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 6px; margin-bottom: 8px }
+.word .top { display: flex; gap: 10px; align-items: baseline }
+.word .wd { font-family: var(--f-read); font-size: 19px; font-weight: 600; flex: 1; min-width: 0; word-break: break-word }
+.word .mean { font-size: 15px }
+.word .note { font-size: 14px; color: var(--muted) }
+.word .ctx { font-family: var(--f-read); font-size: 14px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px }
+.word .ctx b { color: var(--ink); font-weight: 600 }
+.word .meta { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); font-family: var(--f-mono) }
+.word .meta .sp { flex: 1 }
+.tag { font-size: 11px; font-family: var(--f-mono); padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent) }
+.tag.done { background: var(--good-soft); color: var(--good) }
+.del { border: 0; background: none; color: var(--muted); font-size: 12px; font-family: var(--f-mono); padding: 4px 6px; border-radius: 6px }
+.del[data-armed="1"] { background: var(--bad-soft); color: var(--bad) }
+.empty { text-align: center; color: var(--muted); padding: 40px 16px; border: 1px dashed var(--line); border-radius: var(--r) }
+.note-box { font-size: 13px; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px }
+.copy-area { width: 100%; min-height: 160px; font-family: var(--f-mono); font-size: 12px; margin-top: 10px }
+
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(84px + env(safe-area-inset-bottom, 0px)); z-index: 30; background: var(--ink); color: var(--bg);
+  padding: 9px 16px; border-radius: 999px; font-size: 14px; max-width: calc(100vw - 32px); box-shadow: 0 6px 20px rgb(0 0 0 / .2) }
+.banner { font-size: 13px; color: var(--muted); text-align: center; padding: 6px 16px; background: var(--accent-soft) }
+@media (prefers-reduced-motion: no-preference) { .toast { animation: up .2s ease-out } @keyframes up { from { transform: translate(-50%, 8px); opacity: 0 } } }
+</style>
+</head>
+<body>
+
+<div id="banner" class="banner" hidden></div>
+<div id="app"><div class="wrap"><p class="eyebrow">ML Reading Room</p><h2 style="margin-top:8px">Загружаю статьи…</h2></div></div>
+<div id="sheet-root"></div>
+<div id="toast-root"></div>
+
+<script>
+(() => {
+const $app = document.getElementById("app");
+const $sheet = document.getElementById("sheet-root");
+const $toast = document.getElementById("toast-root");
+const $banner = document.getElementById("banner");
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ls = {
+  get(k, d) { try { const v = localStorage.getItem("mlr." + k); return v == null ? d : JSON.parse(v) } catch { return d } },
+  set(k, v) { try { localStorage.setItem("mlr." + k, JSON.stringify(v)) } catch {} },
+  del(k) { try { localStorage.removeItem("mlr." + k) } catch {} },
+};
+const ICON = {
+  back: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+  book: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>',
+  words: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15v6M14 18h6"/></svg>',
+  play: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>',
+  sync: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/></svg>',
+  pause: '<svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',
+};
+
+/* ---------- data ---------- */
+const S = { index: null, papers: {}, words: ls.get("words", []), results: ls.get("results", {}), tomb: ls.get("tomb", []) };
+
+function plural(n, a, b, c) { const m = n % 10, h = n % 100; return m === 1 && h !== 11 ? a : (m >= 2 && m <= 4 && (h < 12 || h > 14) ? b : c) }
+
+async function loadContent() {
+  const idx = await (await fetch("content/index.json")).json();
+  S.index = idx;
+  for (const id of idx.papers) S.papers[id] = await (await fetch("content/" + id + ".json")).json();
+}
+
+/* Local storage is the source of truth on the device; GitHub sync merges it with progress.json in a private repo. */
+function store() { ls.set("words", S.words); ls.set("results", S.results); ls.set("tomb", S.tomb) }
+function persist() { store(); scheduleSync() }
+
+async function addWord(w) {
+  const now = new Date().toISOString();
+  const doc = { id: "w" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), ...w, status: "new", meaning: "", createdAt: now, updatedAt: now };
+  S.words = [doc, ...S.words]; persist(); onData("words"); return true;
+}
+async function deleteWord(id) {
+  S.words = S.words.filter(w => w.id !== id); S.tomb = [...new Set([...S.tomb, id])]; persist(); onData("words");
+}
+async function saveResult(key, doc) {
+  S.results = { ...S.results, [key]: doc }; persist(); return true;
+}
+
+/* ---------- GitHub sync ---------- */
+const GH = () => ls.get("gh", null); // {owner, repo, branch, path, token}
+let syncT = null, syncing = false;
+const SYNC = { state: ls.get("syncState", ""), err: false };
+function scheduleSync() { if (!GH()?.token) return; clearTimeout(syncT); syncT = setTimeout(() => sync(false), 1500) }
+function b64e(str) { const b = new TextEncoder().encode(str); let s = ""; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s) }
+function b64d(str) { const bin = atob(str.replace(/\s/g, "")); const b = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i); return new TextDecoder().decode(b) }
+function httpMsg(st) {
+  return st === 401 ? "токен неверный или истёк" : st === 403 ? "у токена нет прав на запись (нужно Contents: Read and write)" :
+    st === 404 ? "репозиторий не найден: проверь владельца, имя и доступ токена к нему" : "GitHub ответил " + st;
+}
+function mergeData(a, b) {
+  const tomb = [...new Set([...(a.tomb || []), ...(b.tomb || [])])];
+  const ts = w => w.updatedAt || w.createdAt || "";
+  const m = new Map();
+  for (const w of [...(b.words || []), ...(a.words || [])]) { const o = m.get(w.id); if (!o || ts(w) > ts(o)) m.set(w.id, w) }
+  const words = [...m.values()].filter(w => !tomb.includes(w.id)).sort((x, y) => (y.createdAt || "").localeCompare(x.createdAt || ""));
+  const results = {};
+  for (const k of new Set([...Object.keys(a.results || {}), ...Object.keys(b.results || {})])) {
+    const A = a.results?.[k], B = b.results?.[k], at = new Map();
+    [...(B?.attempts || []), ...(A?.attempts || [])].forEach(t => at.set(t.at, t));
+    results[k] = { ...(B || {}), ...(A || {}), attempts: [...at.values()].sort((x, y) => x.at.localeCompare(y.at)) };
+  }
+  return { version: 1, words, results, tomb };
+}
+function setSync(text, err) {
+  SYNC.state = text; SYNC.err = !!err; if (!err) ls.set("syncState", text);
+  const el = document.getElementById("sync-state"); if (el) { el.textContent = text; el.classList.toggle("err", !!err) }
+}
+async function sync(manual, retry = true) {
+  const g = GH(); if (!g?.token) { if (manual) toast("Сначала заполни настройки синхронизации"); return }
+  if (syncing) return; syncing = true; setSync("Синхронизирую…");
+  const url = `https://api.github.com/repos/${encodeURIComponent(g.owner)}/${encodeURIComponent(g.repo)}/contents/${g.path.split("/").map(encodeURIComponent).join("/")}`;
+  const h = { Authorization: "Bearer " + g.token, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
+  let again = false;
+  try {
+    let remote = {}, sha;
+    const r = await fetch(url + "?ref=" + encodeURIComponent(g.branch) + "&t=" + Date.now(), { headers: h, cache: "no-store" });
+    if (r.status === 200) { const j = await r.json(); sha = j.sha; remote = JSON.parse(b64d(j.content)) }
+    else if (r.status !== 404) throw new Error(httpMsg(r.status));
+    const merged = mergeData({ words: S.words, results: S.results, tomb: S.tomb }, remote);
+    S.words = merged.words; S.results = merged.results; S.tomb = merged.tomb; store();
+    const body = JSON.stringify(merged, null, 1) + "\n";
+    if (!sha || body !== JSON.stringify(remote, null, 1) + "\n") {
+      const put = await fetch(url, { method: "PUT", headers: { ...h, "Content-Type": "application/json" },
+        body: JSON.stringify({ message: "sync " + new Date().toISOString().slice(0, 16).replace("T", " "), content: b64e(body), branch: g.branch, ...(sha ? { sha } : {}) }) });
+      if ((put.status === 409 || put.status === 422) && retry) again = true;
+      else if (!put.ok) throw new Error(put.status === 404 ? httpMsg(403) : httpMsg(put.status));
+    }
+    if (!again) { setSync("Синхронизировано " + new Date().toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })); if (manual) toast("Синхронизировано"); onData("sync") }
+  } catch (e) {
+    setSync("Ошибка: " + (e.message === "Failed to fetch" ? "нет сети" : e.message), true); if (manual) toast("Не получилось синхронизировать");
+  } finally { syncing = false }
+  if (again) return sync(manual, false);
+}
+
+/* ---------- helpers ---------- */
+const rkey = (pid, n) => pid + "-p" + n;
+function lastAttempt(pid, n) { const r = S.results[rkey(pid, n)]; return r?.attempts?.length ? r.attempts[r.attempts.length - 1] : null }
+function pillFor(att) {
+  if (!att) return '<span class="pill">не начато</span>';
+  const p = att.score / att.total, c = p >= .85 ? "good" : p >= .6 ? "mid" : "low";
+  return `<span class="pill ${c}">${att.score}/${att.total}</span>`;
+}
+function toast(msg) {
+  $toast.innerHTML = `<div class="toast" role="status">${esc(msg)}</div>`;
+  clearTimeout(toast.t); toast.t = setTimeout(() => { $toast.innerHTML = "" }, 2600);
+}
+function showBanner(t) { $banner.textContent = t; $banner.hidden = false }
+function hideBanner() { $banner.hidden = true }
+const norm = s => String(s || "").toLowerCase().replace(/[“”"'’.,;:!?()]/g, "").replace(/\s+/g, " ").trim();
+
+function tokenize(text) {
+  const out = []; const re = /\s+|[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*|[^\sA-Za-z0-9]/g; let m;
+  while ((m = re.exec(text))) out.push({ t: m[0], s: m.index, e: m.index + m[0].length, w: /[A-Za-z]/.test(m[0]) });
+  return out;
+}
+function sentenceAround(text, s, e) {
+  const re = /[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g; let m, a = 0, b = text.length, gotA = false;
+  while ((m = re.exec(text))) {
+    const ms = m.index, me = m.index + m[0].length;
+    if (!gotA && s >= ms && s < me) { a = ms; gotA = true }
+    if (e > ms && e <= me) { b = me; break }
+    if (m[0].length === 0) break;
+  }
+  return { a, b };
+}
+function findAll(hay, needle) {
+  const out = []; if (!needle) return out; const H = hay.toLowerCase(), N = needle.toLowerCase(); let i = 0;
+  while ((i = H.indexOf(N, i)) !== -1) {
+    const before = H[i - 1], after = H[i + N.length];
+    if (!(before && /[a-z]/.test(before)) && !(after && /[a-z]/.test(after))) out.push({ s: i, e: i + N.length });
+    i += N.length;
+  }
+  return out;
+}
+
+/* ---------- routing ---------- */
+let V = { name: "home" };
+function parseHash() {
+  const h = location.hash.slice(1);
+  let m;
+  if (h === "words") return { name: "words" };
+  if (h === "sync") return { name: "sync" };
+  if ((m = h.match(/^paper-([a-z0-9-]+)$/))) return { name: "paper", pid: m[1] };
+  if ((m = h.match(/^read-([a-z0-9-]+)-(\d+)$/))) return { name: "page", pid: m[1], n: +m[2] };
+  return { name: "home" };
+}
+function go(hash) { if (location.hash.slice(1) === hash) route(); else location.hash = hash }
+function route() {
+  stopTimer(); closeSheet();
+  V = parseHash();
+  if ((V.name === "paper" || V.name === "page") && !S.papers[V.pid]) V = { name: "home" };
+  if (V.name === "page") {
+    const pg = S.papers[V.pid].pages.find(p => p.n === V.n);
+    if (!pg) V = { name: "paper", pid: V.pid };
+    else Object.assign(V, { pg, tab: ls.get("tab", "text"), checked: null, focusQ: null, answers: ls.get("draft." + rkey(V.pid, V.n), {}) });
+  }
+  rerender(); window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+
+function onData(kind) {
+  if (V.name === "page") { if (kind === "words" || kind === "sync") renderPassage(); return }
+  if (V.name === "sync") return;
+  rerender();
+}
+function rerender() {
+  if (!S.index) return;
+  if (V.name === "home") renderHome();
+  else if (V.name === "words") renderWords();
+  else if (V.name === "paper") renderPaper();
+  else if (V.name === "page") renderPage();
+  else if (V.name === "sync") renderSync();
+}
+
+const bar = (title, { back, right = "", brand } = {}) => `<header class="bar"><div class="bar-in">
+  ${back ? `<button class="icon-btn" data-go="${esc(back)}" aria-label="Назад">${ICON.back}</button>` : ""}
+  <h1 class="${brand ? "brand" : ""}">${esc(title)}</h1>${right}</div></header>`;
+const nav = cur => `<nav class="nav" aria-label="Разделы">
+  <button data-go="" ${cur === "home" ? 'aria-current="page"' : ""}>${ICON.book}Статьи</button>
+  <button data-go="words" ${cur === "words" ? 'aria-current="page"' : ""}>${ICON.words}Слова${S.words.length ? " · " + S.words.length : ""}</button>
+  <button data-go="sync" ${cur === "sync" ? 'aria-current="page"' : ""}>${ICON.sync}Синхронизация</button></nav>`;
+
+/* ---------- sync settings ---------- */
+function renderSync() {
+  const g = GH() || {}, on = !!g.token;
+  $app.innerHTML = bar("Синхронизация") + `<main class="wrap">
+    <p class="lead" style="margin-top:0">Слова и результаты хранятся на этом устройстве. Синхронизация сохраняет их в файл в твоём приватном репозитории на GitHub, откуда их читаю я, и переносит прогресс между телефоном и компьютером.</p>
+    <div class="note-box" style="margin-top:14px"><div class="row"><b style="color:var(--ink)">${on ? "Подключено" : "Не подключено"}</b>
+      <span class="sync-state ${SYNC.err ? "err" : ""}" id="sync-state">${esc(SYNC.state)}</span></div>
+      ${on ? `<div class="row" style="margin-top:10px"><button class="btn primary" data-act="sync-now">Синхронизировать</button><button class="btn" data-act="sync-off">Отключить</button></div>` : ""}</div>
+    <form class="form" id="sync-form">
+      <label>Владелец репозитория<input class="txt" id="gh-owner" value="${esc(g.owner || "")}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="твой логин на GitHub" required></label>
+      <label>Приватный репозиторий для данных<input class="txt" id="gh-repo" value="${esc(g.repo || "ml-reading-data")}" autocomplete="off" autocapitalize="off" spellcheck="false" required></label>
+      <div class="row" style="align-items:stretch">
+        <label style="flex:1;min-width:120px">Ветка<input class="txt" id="gh-branch" value="${esc(g.branch || "main")}" autocomplete="off" autocapitalize="off" spellcheck="false" required></label>
+        <label style="flex:2;min-width:160px">Файл<input class="txt" id="gh-path" value="${esc(g.path || "progress.json")}" autocomplete="off" autocapitalize="off" spellcheck="false" required></label></div>
+      <label>Токен (fine-grained)<input class="txt" id="gh-token" type="password" value="${esc(g.token || "")}" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required></label>
+      <div class="row"><button class="btn primary" type="submit">Сохранить и синхронизировать</button></div>
+    </form>
+    <h3 class="section-h">Как получить токен</h3>
+    <ol class="steps">
+      <li>GitHub → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+      <li>Repository access: <b>Only select repositories</b> → выбери только репозиторий с данными.</li>
+      <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Больше ничего не нужно.</li>
+      <li>Срок действия выбирай сам. Когда токен истечёт, здесь появится ошибка «токен неверный или истёк», тогда вставь новый.</li>
+    </ol>
+    <p class="note-box" style="margin-top:14px">Токен хранится только в браузере этого устройства и отправляется только в api.github.com. Он даёт доступ к одному репозиторию с данными, поэтому, даже если его украдут, остальные репозитории не пострадают.</p>
+  </main>` + nav("sync");
+}
+
+/* ---------- home ---------- */
+function renderHome() {
+  const cards = S.index.papers.map(id => {
+    const p = S.papers[id], done = p.pages.filter(pg => lastAttempt(id, pg.n)).length;
+    return `<button class="paper" data-go="paper-${esc(id)}">
+      <span class="eyebrow">${esc(p.year)} · ${esc(p.authors)}</span>
+      <span class="t">${esc(p.title)}</span>
+      <span class="m">${done} из ${p.pages.length} ${plural(p.pages.length, "страницы", "страниц", "страниц")} пройдено · в статье ~28 страниц, новые добавляются по мере чтения</span>
+      <span class="progress"><i style="width:${Math.round(done / p.pages.length * 100)}%"></i></span></button>`;
+  }).join("");
+  const attempts = Object.values(S.results).flatMap(r => r.attempts || []);
+  const sc = attempts.reduce((a, t) => a + t.score, 0), tot = attempts.reduce((a, t) => a + t.total, 0);
+  const road = S.index.roadmap.map(r => `<li><span class="y">${r.year}</span><span class="n"><b>${esc(r.title)}</b> · ${esc(r.authors)}</span></li>`).join("");
+  $app.innerHTML = bar("ML Reading Room", { brand: true }) + `<main class="wrap">
+    <p class="eyebrow">Чтение статей · IELTS Academic</p>
+    <h2 style="margin-top:6px;font-size:26px">Фундаментальные работы по ML</h2>
+    <p class="lead">${tot ? `Правильных ответов: ${sc} из ${tot} (${Math.round(sc / tot * 100)}%). ` : ""}Слов в списке: ${S.words.length}.</p>
+    <h3 class="section-h">Сейчас читаю</h3>${cards}
+    <h3 class="section-h">Дальше по плану</h3><ul class="road">${road}</ul></main>` + nav("home");
+}
+
+/* ---------- paper ---------- */
+function renderPaper() {
+  const p = S.papers[V.pid];
+  const rows = p.pages.map(pg => `<button class="page-row" data-go="read-${esc(p.id)}-${pg.n}">
+    <span class="num">стр.${pg.n}</span><span class="tt"><b>${esc(pg.title)}</b><span>${esc(pg.note)}</span></span>${pillFor(lastAttempt(p.id, pg.n))}</button>`).join("");
+  $app.innerHTML = bar(p.authors + " " + p.year, { back: "" }) + `<main class="wrap">
+    <p class="eyebrow">${esc(p.venue)}</p>
+    <h2 style="margin-top:6px;font-family:var(--f-read);font-size:26px">${esc(p.title)}</h2>
+    <p class="lead">${esc(p.about)}</p>
+    <h3 class="section-h">Страницы</h3><div class="pages">${rows}</div>
+    <p class="note-box" style="margin-top:16px">Следующие страницы я добавляю, когда ты проходишь предыдущие. Напиши мне в Claude Code, что пора.</p></main>` + nav("home");
+}
+
+/* ---------- page / reader ---------- */
+let timerInt = null;
+function tkey() { return "timer." + rkey(V.pid, V.n) }
+function timerState() { return ls.get(tkey(), { left: V.pg.minutes * 60, run: false, at: 0 }) }
+function timerLeft(t) { return t.run ? t.left - Math.floor((Date.now() - t.at) / 1000) : t.left }
+function fmt(sec) { const neg = sec < 0, a = Math.abs(sec); return (neg ? "−" : "") + Math.floor(a / 60) + ":" + String(a % 60).padStart(2, "0") }
+function timerHtml() {
+  const t = timerState(), left = timerLeft(t);
+  return `<button class="timer" id="timer" data-act="timer" data-run="${t.run ? 1 : 0}" data-over="${left < 0 ? 1 : 0}" aria-label="Таймер: старт или пауза">${t.run ? ICON.pause : ICON.play}<span>${fmt(left)}</span></button>`;
+}
+function paintTimer() { const el = document.getElementById("timer"); if (el) el.outerHTML = timerHtml() }
+function stopTimer() { clearInterval(timerInt); timerInt = null }
+function toggleTimer() {
+  const t = timerState();
+  if (t.run) { ls.set(tkey(), { left: timerLeft(t), run: false, at: 0 }); stopTimer() }
+  else { ls.set(tkey(), { left: timerLeft(t), run: true, at: Date.now() }); startTick() }
+  paintTimer();
+}
+function startTick() { stopTimer(); timerInt = setInterval(paintTimer, 1000) }
+
+function renderPage() {
+  const p = S.papers[V.pid], pg = V.pg;
+  $app.innerHTML = bar(`Стр. ${pg.n} · ${pg.title}`, { back: "paper-" + p.id, right: timerHtml() }) + `
+  <div class="reader" data-tab="${V.tab}">
+    <div class="tabs"><div class="seg" role="group" aria-label="Что показать">
+      <button data-act="tab" data-tab="text" aria-pressed="${V.tab === "text"}">Текст</button>
+      <button data-act="tab" data-tab="q" aria-pressed="${V.tab === "q"}">Вопросы · ${pg.total}</button></div></div>
+    <div class="split"><section class="pane pane-t" id="pane-t"><div class="passage" id="passage"></div></section>
+    <section class="pane pane-q" id="pane-q"><div class="qwrap" id="qs"></div></section></div>
+  </div><div id="dock"></div>`;
+  renderPassage(); renderQuestions(); renderDock();
+  if (timerState().run) startTick();
+}
+
+let SEL = null; // {pi, i0, i1, anchor}
+function renderPassage() {
+  const el = document.getElementById("passage"); if (!el) return;
+  const p = S.papers[V.pid], pg = V.pg;
+  const ev = V.focusQ ? (findQ(V.focusQ)?.ev || []) : [];
+  const saved = S.words.filter(w => w.paper === p.id).map(w => w.word);
+  let pi = -1;
+  const body = pg.text.map(x => {
+    if (x.h) return `<h2>${esc(x.h)}</h2>`;
+    pi++;
+    const text = x.p, toks = tokenize(text), ranges = [];
+    ev.forEach(e => findAllRaw(text, e).forEach(r => ranges.push({ ...r, c: "ev" })));
+    saved.forEach(sw => findAll(text, sw).forEach(r => ranges.push({ ...r, c: "sv" })));
+    const html = toks.map((t, i) => {
+      const cls = [];
+      if (t.w) cls.push("w");
+      for (const r of ranges) if (t.s < r.e && t.e > r.s && !cls.includes(r.c)) cls.push(r.c);
+      if (SEL && SEL.pi === pi && i >= SEL.i0 && i <= SEL.i1) cls.push("sel");
+      if (!cls.length) return esc(t.t);
+      const attrs = t.w ? ` data-pi="${pi}" data-i="${i}"` : "";
+      return `<span class="${cls.join(" ")}"${attrs}>${esc(t.t)}</span>`;
+    }).join("");
+    return `<p>${html}</p>`;
+  }).join("");
+  el.innerHTML = `<p class="src">${esc(p.authors)} (${p.year}). ${esc(p.title)}. <i>${esc(p.venue)}</i>. ${esc(pg.note)}</p>
+    ${S.words.length < 3 ? '<p class="hint">Нажми на незнакомое слово, чтобы сохранить его. Если нажать ещё одно слово рядом, выделится целая фраза.</p>' : ""}${body}`;
+}
+function findAllRaw(hay, needle) { const out = []; let i = 0; while (needle && (i = hay.indexOf(needle, i)) !== -1) { out.push({ s: i, e: i + needle.length }); i += needle.length } return out }
+function paraText(pi) { return V.pg.text.filter(x => x.p)[pi].p }
+
+function findQ(id) { for (const g of V.pg.groups) for (const q of g.questions) if (q.id === id) return q }
+function optionsFor(g) { return g.kind === "tfng" ? ["TRUE", "FALSE", "NOT GIVEN"] : g.kind === "ynng" ? ["YES", "NO", "NOT GIVEN"] : null }
+
+function grade(g, q, ans) {
+  if (!ans || !String(ans).trim()) return { ok: false, why: "Нет ответа." };
+  if (g.kind === "gap" || g.kind === "short") {
+    const n = norm(ans), count = n.split(" ").filter(Boolean).length;
+    if (g.limit && count > g.limit) return { ok: false, why: `Больше ${g.limit === 1 ? "одного слова" : g.limit + " слов"}. На экзамене за это ставят 0, даже если смысл верный.` };
+    const ok = [q.a, ...(q.alt || [])].map(norm).includes(n);
+    return { ok, why: ok ? "" : "Нужно слово из текста, без ошибок в написании." };
+  }
+  return { ok: ans === q.a, why: "" };
+}
+
+function renderQuestions() {
+  const el = document.getElementById("qs"); if (!el) return;
+  const pg = V.pg, C = V.checked, A = C ? C.answers : V.answers;
+  let html = "";
+  if (C) {
+    const pct = C.score / C.total;
+    const msg = pct >= .9 ? "Отлично, это уровень 8+." : pct >= .75 ? "Хорошо. Посмотри, на чём ошибся." : pct >= .6 ? "Нормально для начала. Разбери каждую ошибку." : "Разбери ошибки и перечитай текст: ловушки повторяются.";
+    const prev = (S.results[rkey(V.pid, pg.n)]?.attempts || []);
+    html += `<div class="score"><span class="eyebrow">Результат</span><span class="big">${C.score}<small> / ${C.total}</small></span>
+      <p>${msg}${prev.length > 1 ? ` Попыток: ${prev.length}.` : ""}</p>
+      <div class="row"><button class="btn" data-act="retry">Пройти заново</button>${nextPageBtn()}</div></div>`;
+  } else {
+    html += `<p class="hint" style="font-family:var(--f-ui)">Время на страницу: ${pg.minutes} мин. Таймер запускается кнопкой вверху. Ответы проверяются все сразу, как на экзамене.</p>`;
+  }
+  for (const g of pg.groups) {
+    html += `<div class="group"><h3>${esc(g.title)}</h3><p class="ins">${esc(g.instructions)}</p>`;
+    for (const q of g.questions) {
+      const a = A[q.id] || "", res = C ? C.res[q.id] : null, cls = res ? (res.ok ? "ok" : "no") : "";
+      let ctrl = "";
+      const opts = optionsFor(g);
+      if (opts) ctrl = `<div class="opts">${opts.map(o => `<button class="opt ${C && o === q.a && !res.ok ? "right" : ""}" data-act="pick" data-q="${q.id}" data-v="${o}" aria-pressed="${a === o}" ${C ? "disabled" : ""}>${o}</button>`).join("")}</div>`;
+      else if (g.kind === "mcq") ctrl = `<div class="opts mcq">${q.opts.map((o, i) => { const L = "ABCD"[i]; return `<button class="opt ${C && L === q.a && !res.ok ? "right" : ""}" data-act="pick" data-q="${q.id}" data-v="${L}" aria-pressed="${a === L}" ${C ? "disabled" : ""}><b>${L}</b><span>${esc(o)}</span></button>` }).join("")}</div>`;
+      else ctrl = `<input class="gap" id="ans-${esc(V.pid)}-${pg.n}-${q.id}" data-q="${q.id}" value="${esc(a)}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${g.limit === 1 ? "одно слово" : "до " + g.limit + " слов"}" ${C ? "disabled" : ""}>`;
+      let fb = "";
+      if (res) {
+        const right = g.kind === "mcq" ? q.a + ". " + q.opts["ABCD".indexOf(q.a)] : q.a;
+        fb = `<div class="fb"><span class="verdict">${res.ok ? "Верно" : "Неверно · правильно: " + esc(right)}</span>
+          ${res.why ? `<span class="why">${esc(res.why)}</span>` : ""}
+          <span class="why">${esc(q.ex)}</span>
+          ${q.ev.length ? `<button class="link" data-act="show" data-q="${q.id}">Показать в тексте</button>` : ""}</div>`;
+      }
+      html += `<div class="q ${cls}" id="q-${q.id}"><span class="qn">${q.id}</span><div class="qb"><p class="qt">${esc(q.q)}</p>${ctrl}${fb}</div></div>`;
+    }
+    html += `</div>`;
+  }
+  el.innerHTML = html;
+}
+function nextPageBtn() {
+  const p = S.papers[V.pid], nx = p.pages.find(x => x.n === V.n + 1);
+  return nx ? `<button class="btn primary" data-go="read-${esc(p.id)}-${nx.n}">Страница ${nx.n}</button>` : "";
+}
+function renderDock() {
+  const el = document.getElementById("dock"); if (!el) return;
+  if (V.checked || V.tab !== "q" && window.innerWidth < 900) { el.innerHTML = ""; return }
+  const n = Object.values(V.answers).filter(v => String(v).trim()).length;
+  el.innerHTML = `<div class="dock"><div class="dock-in"><span class="info">Отвечено ${n} из ${V.pg.total}</span>
+    <button class="btn primary" data-act="check">Проверить</button></div></div>`;
+}
+function updateDockCount() { const i = document.querySelector(".dock .info"); if (i) i.textContent = `Отвечено ${Object.values(V.answers).filter(v => String(v).trim()).length} из ${V.pg.total}` }
+
+async function check() {
+  const pg = V.pg, res = {}; let score = 0;
+  for (const g of pg.groups) for (const q of g.questions) { const r = grade(g, q, V.answers[q.id]); res[q.id] = r; if (r.ok) score++ }
+  const t = timerState(), used = pg.minutes * 60 - timerLeft(t);
+  V.checked = { answers: { ...V.answers }, res, score, total: pg.total };
+  if (t.run) { ls.set(tkey(), { left: timerLeft(t), run: false, at: 0 }); stopTimer(); paintTimer() }
+  const key = rkey(V.pid, pg.n), prev = S.results[key];
+  const att = { answers: { ...V.answers }, score, total: pg.total, wrong: Object.keys(res).filter(k => !res[k].ok).map(Number), seconds: t.left === pg.minutes * 60 && !t.run ? null : used, at: new Date().toISOString() };
+  const doc = { paper: V.pid, page: pg.n, attempts: [...(prev?.attempts || []), att] };
+  renderQuestions(); renderDock();
+  document.getElementById("pane-q").scrollTop = 0; window.scrollTo(0, 0);
+  ls.del("draft." + key);
+  if (await saveResult(key, doc)) toast(GH()?.token ? "Результат сохранён, синхронизирую" : "Результат сохранён на этом устройстве");
+}
+
+/* ---------- word sheet ---------- */
+function openSheet() {
+  const text = paraText(SEL.pi), toks = tokenize(text);
+  const s = toks[SEL.i0].s, e = toks[SEL.i1].e, phrase = text.slice(s, e);
+  const { a, b } = sentenceAround(text, s, e);
+  const ctxHtml = esc(text.slice(a, s)) + "<b>" + esc(phrase) + "</b>" + esc(text.slice(e, b));
+  const exists = S.words.some(w => norm(w.word) === norm(phrase));
+  const keepNote = document.getElementById("w-note")?.value || "";
+  $sheet.innerHTML = `<div class="sheet" role="dialog" aria-label="Сохранить слово"><div class="sheet-in">
+    <div class="row" style="justify-content:space-between"><span class="eyebrow">Новое слово</span><button class="icon-btn" data-act="sheet-close" aria-label="Закрыть">✕</button></div>
+    <div class="phrase">${esc(phrase)}</div>
+    <div class="ctx">${ctxHtml.trim()}</div>
+    <label for="w-note">Как ты понял (можно пусто, значение я допишу сам)</label>
+    <input class="txt" id="w-note" value="${esc(keepNote)}" autocomplete="off" placeholder="например: неотличимый">
+    <div class="row"><button class="btn primary" data-act="sheet-save" ${exists ? "disabled" : ""}>${exists ? "Уже в списке" : "Сохранить"}</button>
+    <span style="font-size:13px;color:var(--muted);flex:1;min-width:140px">Нажми слово рядом, чтобы выделить фразу</span></div></div></div>`;
+  SEL.phrase = phrase; SEL.context = text.slice(a, b).trim();
+}
+function closeSheet() { $sheet.innerHTML = ""; if (SEL) { SEL = null; renderPassage() } }
+
+/* ---------- words view ---------- */
+let WF = "all";
+function renderWords() {
+  const list = S.words.filter(w => WF === "all" || (WF === "new" ? w.status !== "done" : w.status === "done"));
+  const label = id => { const p = S.papers[id]; return p ? p.authors.split(" ").pop() + " " + p.year : id };
+  const items = list.map(w => {
+    const c = esc(w.context || ""), hl = w.word ? c.replace(new RegExp(esc(w.word).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => "<b>" + m + "</b>") : c;
+    return `<article class="word"><div class="top"><span class="wd">${esc(w.word)}</span>${w.status === "done" ? '<span class="tag done">в словаре</span>' : '<span class="tag">новое</span>'}</div>
+      ${w.meaning ? `<div class="mean">${esc(w.meaning)}</div>` : ""}
+      ${w.note ? `<div class="note">Моя версия: ${esc(w.note)}</div>` : ""}
+      ${c ? `<div class="ctx">${hl}</div>` : ""}
+      <div class="meta"><span>${esc(label(w.paper))} · стр. ${esc(w.page)}</span><span class="sp"></span><button class="del" data-act="del" data-id="${esc(w.id)}">удалить</button></div></article>`;
+  }).join("");
+  const nNew = S.words.filter(w => w.status !== "done").length;
+  $app.innerHTML = bar("Мои слова", { brand: false }) + `<main class="wrap">
+    <p class="note-box">${GH()?.token
+      ? "Список синхронизируется с твоим репозиторием, и я читаю его оттуда. Напиши мне «разбери новые слова», и я допишу значения и отмечу слова как «в словаре»."
+      : 'Сейчас список хранится только на этом устройстве. Подключи <button class="link" data-go="sync">синхронизацию</button>, чтобы я видел его сам, или скопируй список и пришли мне.'}</p>
+    <div class="chips" role="group" aria-label="Фильтр">
+      <button class="chip" data-act="wf" data-v="all" aria-pressed="${WF === "all"}">Все · ${S.words.length}</button>
+      <button class="chip" data-act="wf" data-v="new" aria-pressed="${WF === "new"}">Новые · ${nNew}</button>
+      <button class="chip" data-act="wf" data-v="done" aria-pressed="${WF === "done"}">В словаре · ${S.words.length - nNew}</button></div>
+    ${items || `<div class="empty">${S.words.length ? "Здесь пусто." : "Пока нет слов. Открой страницу статьи и нажми на незнакомое слово в тексте."}</div>`}
+    ${S.words.length ? `<div class="row" style="margin-top:14px"><button class="btn" data-act="copy">Скопировать список</button></div><div id="copy-box"></div>` : ""}
+  </main>` + nav("words");
+}
+function wordsText() {
+  return S.words.map(w => `${w.word}${w.note ? " — " + w.note : ""} | ${w.context || ""} (${w.paper}, p.${w.page})`).join("\n");
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", async e => {
+  const g = e.target.closest("[data-go]");
+  if (g) { go(g.dataset.go); return }
+  const w = e.target.closest(".w[data-pi]");
+  if (w && V.name === "page") {
+    const pi = +w.dataset.pi, i = +w.dataset.i;
+    if (SEL && SEL.pi === pi && $sheet.innerHTML) {
+      if (i < SEL.i0) SEL.i0 = i; else if (i > SEL.i1) SEL.i1 = i; else SEL.i0 = SEL.i1 = i;
+      if (SEL.i1 - SEL.i0 > 24) SEL.i0 = SEL.i1 = i;
+    } else SEL = { pi, i0: i, i1: i };
+    renderPassage(); openSheet(); return;
+  }
+  const a = e.target.closest("[data-act]"); if (!a) return;
+  const act = a.dataset.act;
+  if (act === "tab") { V.tab = a.dataset.tab; ls.set("tab", V.tab); document.querySelector(".reader").dataset.tab = V.tab;
+    document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === V.tab)); renderDock(); window.scrollTo(0, 0) }
+  else if (act === "timer") toggleTimer();
+  else if (act === "pick") { const q = +a.dataset.q; V.answers[q] = V.answers[q] === a.dataset.v ? "" : a.dataset.v; ls.set("draft." + rkey(V.pid, V.n), V.answers);
+    a.parentElement.querySelectorAll(".opt").forEach(b => b.setAttribute("aria-pressed", V.answers[q] === b.dataset.v)); updateDockCount() }
+  else if (act === "check") {
+    const n = Object.values(V.answers).filter(v => String(v).trim()).length;
+    if (n < V.pg.total && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = `Пустых ${V.pg.total - n}. Всё равно проверить?`; return }
+    check();
+  }
+  else if (act === "retry") { V.checked = null; V.answers = {}; V.focusQ = null; ls.del(tkey()); renderPage(); }
+  else if (act === "show") { V.focusQ = +a.dataset.q; renderPassage();
+    if (window.innerWidth < 900) { V.tab = "text"; document.querySelector(".reader").dataset.tab = "text"; document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === "text")); renderDock() }
+    const m = document.querySelector("#passage .ev"); if (m) m.scrollIntoView({ block: "center", behavior: "smooth" }) }
+  else if (act === "sheet-close") closeSheet();
+  else if (act === "sheet-save") {
+    a.disabled = true;
+    const ok = await addWord({ word: SEL.phrase, note: document.getElementById("w-note").value.trim(), context: SEL.context, paper: V.pid, page: V.n });
+    if (ok) { toast("Сохранено: " + SEL.phrase); closeSheet() } else a.disabled = false;
+  }
+  else if (act === "wf") { WF = a.dataset.v; renderWords() }
+  else if (act === "sync-now") sync(true);
+  else if (act === "sync-off") { const g = GH(); ls.set("gh", { ...g, token: "" }); ls.del("syncState"); SYNC.state = ""; SYNC.err = false; toast("Синхронизация отключена, токен удалён с устройства"); renderSync() }
+  else if (act === "del") {
+    if (a.dataset.armed === "1") { deleteWord(a.dataset.id); return }
+    a.dataset.armed = "1"; a.textContent = "точно удалить?"; setTimeout(() => { if (a.isConnected) { a.dataset.armed = "0"; a.textContent = "удалить" } }, 3000);
+  }
+  else if (act === "copy") {
+    const txt = wordsText();
+    try { await navigator.clipboard.writeText(txt); toast("Список скопирован") }
+    catch { const box = document.getElementById("copy-box"); box.innerHTML = `<textarea class="copy-area" id="copy-ta" readonly></textarea>`; const ta = document.getElementById("copy-ta"); ta.value = txt; ta.focus(); ta.select(); toast("Выдели текст и скопируй вручную") }
+  }
+});
+document.addEventListener("submit", e => {
+  if (e.target.id !== "sync-form") return;
+  e.preventDefault();
+  const val = id => document.getElementById(id).value.trim();
+  ls.set("gh", { owner: val("gh-owner"), repo: val("gh-repo"), branch: val("gh-branch") || "main", path: val("gh-path").replace(/^\/+/, "") || "progress.json", token: val("gh-token") });
+  renderSync(); sync(true);
+});
+document.addEventListener("input", e => {
+  if (e.target.matches("input.gap") && V.name === "page" && !V.checked) {
+    V.answers[+e.target.dataset.q] = e.target.value; ls.set("draft." + rkey(V.pid, V.n), V.answers); updateDockCount();
+  }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && $sheet.innerHTML) closeSheet();
+  if (e.key === "Enter" && e.target.id === "w-note") document.querySelector('[data-act="sheet-save"]')?.click();
+});
+window.addEventListener("resize", () => { if (V.name === "page") renderDock() });
+
+/* ---------- boot ---------- */
+(async () => {
+  try { await loadContent() } catch { $app.innerHTML = '<div class="wrap"><h2>Не удалось загрузить статьи</h2><p class="lead">Обнови страницу.</p></div>'; return }
+  route();
+  if (GH()?.token) sync(false);
+})();
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && GH()?.token) sync(false) });
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+})();
+</script>
+</body>
+</html>

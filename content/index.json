@@ -1,0 +1,24 @@
+{
+ "papers": ["turing-1950"],
+ "roadmap": [
+  {"title": "The Perceptron", "authors": "Rosenblatt", "year": 1958},
+  {"title": "Learning Representations by Back-propagating Errors", "authors": "Rumelhart, Hinton, Williams", "year": 1986},
+  {"title": "Statistical Modeling: The Two Cultures", "authors": "Breiman", "year": 2001},
+  {"title": "Gradient-Based Learning Applied to Document Recognition", "authors": "LeCun et al.", "year": 1998},
+  {"title": "Long Short-Term Memory", "authors": "Hochreiter, Schmidhuber", "year": 1997},
+  {"title": "ImageNet Classification with Deep CNNs (AlexNet)", "authors": "Krizhevsky et al.", "year": 2012},
+  {"title": "Efficient Estimation of Word Representations (word2vec)", "authors": "Mikolov et al.", "year": 2013},
+  {"title": "Dropout", "authors": "Srivastava et al.", "year": 2014},
+  {"title": "Adam: A Method for Stochastic Optimization", "authors": "Kingma, Ba", "year": 2014},
+  {"title": "Generative Adversarial Nets", "authors": "Goodfellow et al.", "year": 2014},
+  {"title": "Neural Machine Translation by Jointly Learning to Align and Translate", "authors": "Bahdanau et al.", "year": 2014},
+  {"title": "Batch Normalization", "authors": "Ioffe, Szegedy", "year": 2015},
+  {"title": "Deep Residual Learning (ResNet)", "authors": "He et al.", "year": 2015},
+  {"title": "Attention Is All You Need", "authors": "Vaswani et al.", "year": 2017},
+  {"title": "BERT", "authors": "Devlin et al.", "year": 2018},
+  {"title": "Language Models are Few-Shot Learners (GPT-3)", "authors": "Brown et al.", "year": 2020},
+  {"title": "Scaling Laws for Neural Language Models", "authors": "Kaplan et al.", "year": 2020},
+  {"title": "Denoising Diffusion Probabilistic Models", "authors": "Ho et al.", "year": 2020},
+  {"title": "Training Language Models to Follow Instructions (InstructGPT)", "authors": "Ouyang et al.", "year": 2022}
+ ]
+}

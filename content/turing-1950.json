@@ -1,0 +1,605 @@
+{
+ "id": "turing-1950",
+ "title": "Computing Machinery and Intelligence",
+ "authors": "A. M. Turing",
+ "year": 1950,
+ "venue": "Mind 59(236): 433–460",
+ "about": "Тьюринг заменяет вопрос «может ли машина мыслить?» проверяемой игрой в имитацию и разбирает возражения. В конце статьи он предлагает учить машину как ребёнка, то есть описывает машинное обучение.",
+ "pages": [
+  {
+   "n": 1,
+   "title": "The Imitation Game",
+   "minutes": 20,
+   "note": "From the start of the paper to \"...Can machines think?\"",
+   "text": [
+    {
+     "h": "1. The Imitation Game"
+    },
+    {
+     "p": "I propose to consider the question, \"Can machines think?\" This should begin with definitions of the meaning of the terms \"machine\" and \"think.\" The definitions might be framed so as to reflect so far as possible the normal use of the words, but this attitude is dangerous. If the meaning of the words \"machine\" and \"think\" are to be found by examining how they are commonly used it is difficult to escape the conclusion that the meaning and the answer to the question, \"Can machines think?\" is to be sought in a statistical survey such as a Gallup poll. But this is absurd. Instead of attempting such a definition I shall replace the question by another, which is closely related to it and is expressed in relatively unambiguous words."
+    },
+    {
+     "p": "The new form of the problem can be described in terms of a game which we call the \"imitation game.\" It is played with three people, a man (A), a woman (B), and an interrogator (C) who may be of either sex. The interrogator stays in a room apart from the other two. The object of the game for the interrogator is to determine which of the other two is the man and which is the woman. He knows them by labels X and Y, and at the end of the game he says either \"X is A and Y is B\" or \"X is B and Y is A.\" The interrogator is allowed to put questions to A and B thus:"
+    },
+    {
+     "p": "C: Will X please tell me the length of his or her hair?"
+    },
+    {
+     "p": "Now suppose X is actually A, then A must answer. It is A's object in the game to try and cause C to make the wrong identification. His answer might therefore be:"
+    },
+    {
+     "p": "\"My hair is shingled, and the longest strands are about nine inches long.\""
+    },
+    {
+     "p": "In order that tones of voice may not help the interrogator the answers should be written, or better still, typewritten. The ideal arrangement is to have a teleprinter communicating between the two rooms. Alternatively the question and answers can be repeated by an intermediary. The object of the game for the third player (B) is to help the interrogator. The best strategy for her is probably to give truthful answers. She can add such things as \"I am the woman, don't listen to him!\" to her answers, but it will avail nothing as the man can make similar remarks."
+    },
+    {
+     "p": "We now ask the question, \"What will happen when a machine takes the part of A in this game?\" Will the interrogator decide wrongly as often when the game is played like this as he does when the game is played between a man and a woman? These questions replace our original, \"Can machines think?\""
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing regards the everyday use of words as a safe basis for defining \"machine\" and \"think\".",
+       "a": "FALSE",
+       "ev": [
+        "but this attitude is dangerous",
+        "But this is absurd"
+       ],
+       "ex": "Фраза «might be framed so as to reflect... the normal use» только вводит идею, а затем Тьюринг её отвергает: dangerous, absurd. Читай мысль до конца и ищи but, however, instead.",
+       "id": 1
+      },
+      {
+       "q": "During the game, the interrogator is physically separated from both other players.",
+       "a": "TRUE",
+       "ev": [
+        "The interrogator stays in a room apart from the other two"
+       ],
+       "ex": "«stays in a room apart from the other two» = находится отдельно от обоих.",
+       "id": 2
+      },
+      {
+       "q": "The role of interrogator must be taken by a man.",
+       "a": "FALSE",
+       "ev": [
+        "who may be of either sex"
+       ],
+       "ex": "«may be of either sex» = может быть любого пола. Это противоречит «must be a man».",
+       "id": 3
+      },
+      {
+       "q": "Turing had already tried out the game using a teleprinter.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "The ideal arrangement is to have a teleprinter"
+       ],
+       "ex": "Телетайп назван «идеальным вариантом», но о проведённых опытах ничего не сказано.",
+       "id": 4
+      },
+      {
+       "q": "The aims of player A and player B are in conflict.",
+       "a": "TRUE",
+       "ev": [
+        "try and cause C to make the wrong identification",
+        "The object of the game for the third player (B) is to help the interrogator"
+       ],
+       "ex": "A хочет, чтобы C ошибся, а B хочет помочь C. Цели противоположны. Ответ складывается из двух мест абзаца; object здесь значит «цель».",
+       "id": 5
+      },
+      {
+       "q": "In the version with a man and a woman, the interrogator is usually correct.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "Will the interrogator decide wrongly as often"
+       ],
+       "ex": "Тьюринг только спрашивает, будет ли C ошибаться так же часто. Как часто он ошибается на самом деле, не сказано.",
+       "id": 6
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "To ensure that a player's ______ does not assist the interrogator, replies should be given in writing",
+       "a": "voice",
+       "alt": [
+        "voices"
+       ],
+       "ev": [
+        "In order that tones of voice may not help the interrogator"
+       ],
+       "ex": "tones of voice → «voice».",
+       "id": 7
+      },
+      {
+       "q": "...and, preferably, be ______.",
+       "a": "typewritten",
+       "ev": [
+        "or better still, typewritten"
+       ],
+       "ex": "better still = preferably.",
+       "id": 8
+      },
+      {
+       "q": "Ideally, a ______ would link the two rooms.",
+       "a": "teleprinter",
+       "ev": [
+        "The ideal arrangement is to have a teleprinter communicating between the two rooms"
+       ],
+       "ex": "ideal arrangement = ideally.",
+       "id": 9
+      },
+      {
+       "q": "Another possibility is for an ______ to repeat what each side says.",
+       "a": "intermediary",
+       "ev": [
+        "repeated by an intermediary"
+       ],
+       "ex": "Alternatively = another possibility. Артикль «an» подсказывает, что слово начинается с гласной.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–12",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does Turing mention a Gallup poll?",
+       "a": "C",
+       "opts": [
+        "to recommend a way of collecting data",
+        "to report what the public believes about machines",
+        "to show that a certain approach leads to an unreasonable result",
+        "to compare two kinds of statistical survey"
+       ],
+       "ev": [
+        "But this is absurd"
+       ],
+       "ex": "absurd = unreasonable result. Для D нужны два вида опросов, а упомянут один.",
+       "id": 11
+      },
+      {
+       "q": "What does Turing say about statements such as \"I am the woman\"?",
+       "a": "B",
+       "opts": [
+        "They are against the rules of the game.",
+        "They are ineffective because A can say similar things.",
+        "They are the best strategy available to B.",
+        "They are likely to confuse B."
+       ],
+       "ev": [
+        "but it will avail nothing as the man can make similar remarks"
+       ],
+       "ex": "avail nothing = ничего не даст. Лучшая стратегия для B — truthful answers, а такие фразы она лишь can add.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "short",
+     "limit": 1,
+     "instructions": "Choose ONE WORD ONLY from the passage.",
+     "questions": [
+      {
+       "q": "What physical feature is the subject of the example question put to X?",
+       "a": "hair",
+       "ev": [
+        "the length of his or her hair"
+       ],
+       "ex": "«the length of his or her hair».",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 2,
+   "title": "Critique of the New Problem",
+   "minutes": 20,
+   "note": "Section 2, up to \"...troubled by this objection.\"",
+   "text": [
+    {
+     "h": "2. Critique of the New Problem"
+    },
+    {
+     "p": "As well as asking, \"What is the answer to this new form of the question,\" one may ask, \"Is this new question a worthy one to investigate?\" This latter question we investigate without further ado, thereby cutting short an infinite regress."
+    },
+    {
+     "p": "The new problem has the advantage of drawing a fairly sharp line between the physical and the intellectual capacities of a man. No engineer or chemist claims to be able to produce a material which is indistinguishable from the human skin. It is possible that at some time this might be done, but even supposing this invention available we should feel there was little point in trying to make a \"thinking machine\" more human by dressing it up in such artificial flesh. The form in which we have set the problem reflects this fact in the condition which prevents the interrogator from seeing or touching the other competitors, or hearing their voices. Some other advantages of the proposed criterion may be shown up by specimen questions and answers. Thus:"
+    },
+    {
+     "p": "Q: Please write me a sonnet on the subject of the Forth Bridge."
+    },
+    {
+     "p": "A: Count me out on this one. I never could write poetry."
+    },
+    {
+     "p": "Q: Add 34957 to 70764."
+    },
+    {
+     "p": "A: (Pause about 30 seconds and then give as answer) 105621."
+    },
+    {
+     "p": "Q: Do you play chess?"
+    },
+    {
+     "p": "A: Yes."
+    },
+    {
+     "p": "Q: I have K at my K1, and no other pieces. You have only K at K6 and R at R1. It is your move. What do you play?"
+    },
+    {
+     "p": "A: (After a pause of 15 seconds) R-R8 mate."
+    },
+    {
+     "p": "The question and answer method seems to be suitable for introducing almost any one of the fields of human endeavour that we wish to include. We do not wish to penalise the machine for its inability to shine in beauty competitions, nor to penalise a man for losing in a race against an aeroplane. The conditions of our game make these disabilities irrelevant. The \"witnesses\" can brag, if they consider it advisable, as much as they please about their charms, strength or heroism, but the interrogator cannot demand practical demonstrations."
+    },
+    {
+     "p": "The game may perhaps be criticised on the ground that the odds are weighted too heavily against the machine. If the man were to try and pretend to be the machine he would clearly make a very poor showing. He would be given away at once by slowness and inaccuracy in arithmetic. May not machines carry out something which ought to be described as thinking but which is very different from what a man does? This objection is a very strong one, but at least we can say that if, nevertheless, a machine can be constructed to play the imitation game satisfactorily, we need not be troubled by this objection."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "kind": "ynng",
+     "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "The new problem separates a person's physical abilities from their intellectual ones.",
+       "a": "YES",
+       "ev": [
+        "drawing a fairly sharp line between the physical and the intellectual capacities of a man"
+       ],
+       "ex": "draw a sharp line between = чётко разделять.",
+       "id": 1
+      },
+      {
+       "q": "It is certain that a material identical to human skin will be produced.",
+       "a": "NO",
+       "ev": [
+        "It is possible that at some time this might be done"
+       ],
+       "ex": "possible / might ≠ certain. Сравнивай степень уверенности.",
+       "id": 2
+      },
+      {
+       "q": "There would be little value in giving a thinking machine a human-like body.",
+       "a": "YES",
+       "ev": [
+        "there was little point in trying to make a \"thinking machine\" more human"
+       ],
+       "ex": "little point = little value.",
+       "id": 3
+      },
+      {
+       "q": "Chess is a better test of a machine than poetry.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Шахматы и сонет даны просто как примеры вопросов. Их никто не сравнивает.",
+       "id": 4
+      },
+      {
+       "q": "A machine should lose marks for being unable to compete in beauty contests.",
+       "a": "NO",
+       "ev": [
+        "We do not wish to penalise the machine for its inability to shine in beauty competitions"
+       ],
+       "ex": "do not wish to penalise = не наказывать.",
+       "id": 5
+      },
+      {
+       "q": "Most interrogators would find the question and answer method difficult to use.",
+       "a": "NOT GIVEN",
+       "ev": [
+        "The question and answer method seems to be suitable"
+       ],
+       "ex": "Сказано, что метод подходит почти для любой области. Насколько им легко пользоваться, не сказано. Если не можешь подчеркнуть конкретные слова в тексте, ответ NOT GIVEN.",
+       "id": 6
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "kind": "gap",
+     "limit": 1,
+     "instructions": "Complete the summary. Choose ONE WORD ONLY from the passage for each answer.",
+     "questions": [
+      {
+       "q": "The conditions of the game stop the interrogator from seeing or touching the competitors, or hearing their ______.",
+       "a": "voices",
+       "ev": [
+        "or hearing their voices"
+       ],
+       "ex": "«hearing their voices».",
+       "id": 7
+      },
+      {
+       "q": "The question and answer method can cover nearly all ______ of human activity.",
+       "a": "fields",
+       "ev": [
+        "almost any one of the fields of human endeavour"
+       ],
+       "ex": "endeavour = activity. Нужно существительное во множественном числе. Подставь найденное слово в пропуск и проверь грамматику.",
+       "id": 8
+      },
+      {
+       "q": "Competitors may boast, but the interrogator cannot insist on practical ______.",
+       "a": "demonstrations",
+       "ev": [
+        "the interrogator cannot demand practical demonstrations"
+       ],
+       "ex": "brag = boast, demand = insist on.",
+       "id": 9
+      },
+      {
+       "q": "A man pretending to be a machine would be exposed by his slow speed and his ______ when calculating.",
+       "a": "inaccuracy",
+       "ev": [
+        "by slowness and inaccuracy in arithmetic"
+       ],
+       "ex": "be given away = be exposed.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–12",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does the writer mention artificial skin?",
+       "a": "B",
+       "opts": [
+        "to predict a future achievement of chemistry",
+        "to show that physical likeness is not what matters in the game",
+        "to argue that machines should look more human",
+        "to explain why machines cannot think"
+       ],
+       "ev": [
+        "little point in trying to make a \"thinking machine\" more human"
+       ],
+       "ex": "Пример с кожей показывает, что внешнее сходство с человеком не важно.",
+       "id": 11
+      },
+      {
+       "q": "How does the writer respond to the idea that machines may think differently from people?",
+       "a": "C",
+       "opts": [
+        "He rejects it as a weak argument.",
+        "He says it makes the game useless.",
+        "He accepts its force, but says it would not matter if a machine played the game well.",
+        "He says it has already been disproved by experiment."
+       ],
+       "ev": [
+        "This objection is a very strong one, but at least we can say"
+       ],
+       "ex": "very strong one = accepts its force; but... we need not be troubled.",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "short",
+     "limit": 1,
+     "instructions": "Choose ONE WORD ONLY from the passage.",
+     "questions": [
+      {
+       "q": "What type of poem is requested in the specimen questions?",
+       "a": "sonnet",
+       "ev": [
+        "Please write me a sonnet"
+       ],
+       "ex": "«write me a sonnet».",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  },
+  {
+   "n": 3,
+   "title": "The Machines Concerned in the Game",
+   "minutes": 20,
+   "note": "From \"It might be urged...\" to the end of section 3.",
+   "text": [
+    {
+     "p": "It might be urged that when playing the \"imitation game\" the best strategy for the machine may possibly be something other than imitation of the behaviour of a man. This may be, but I think it is unlikely that there is any great effect of this kind. In any case there is no intention to investigate here the theory of the game, and it will be assumed that the best strategy is to try to provide answers that would naturally be given by a man."
+    },
+    {
+     "h": "3. The Machines Concerned in the Game"
+    },
+    {
+     "p": "The question which we put in 1 will not be quite definite until we have specified what we mean by the word \"machine.\" It is natural that we should wish to permit every kind of engineering technique to be used in our machines. We also wish to allow the possibility that an engineer or team of engineers may construct a machine which works, but whose manner of operation cannot be satisfactorily described by its constructors because they have applied a method which is largely experimental. Finally, we wish to exclude from the machines men born in the usual manner. It is difficult to frame the definitions so as to satisfy these three conditions. One might for instance insist that the team of engineers should be all of one sex, but this would not really be satisfactory, for it is probably possible to rear a complete individual from a single cell of the skin (say) of a man. To do so would be a feat of biological technique deserving of the very highest praise, but we would not be inclined to regard it as a case of \"constructing a thinking machine.\" This prompts us to abandon the requirement that every kind of technique should be permitted. We are the more ready to do so in view of the fact that the present interest in \"thinking machines\" has been aroused by a particular kind of machine, usually called an \"electronic computer\" or \"digital computer.\" Following this suggestion we only permit digital computers to take part in our game."
+    },
+    {
+     "p": "This restriction appears at first sight to be a very drastic one. I shall attempt to show that it is not so in reality. To do this necessitates a short account of the nature and properties of these computers."
+    },
+    {
+     "p": "It may also be said that this identification of machines with digital computers, like our criterion for \"thinking,\" will only be unsatisfactory if (contrary to my belief), it turns out that digital computers are unable to give a good showing in the game."
+    },
+    {
+     "p": "There are already a number of digital computers in working order, and it may be asked, \"Why not try the experiment straight away? It would be easy to satisfy the conditions of the game. A number of interrogators could be used, and statistics compiled to show how often the right identification was given.\" The short answer is that we are not asking whether all digital computers would do well in the game nor whether the computers at present available would do well, but whether there are imaginable computers which would do well. But this is only the short answer. We shall see this question in a different light later."
+    }
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–6",
+     "kind": "tfng",
+     "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "q": "Turing intends to examine the theory of the game in this paper.",
+       "a": "FALSE",
+       "ev": [
+        "there is no intention to investigate here the theory of the game"
+       ],
+       "ex": "no intention to investigate here = не собирается здесь изучать.",
+       "id": 1
+      },
+      {
+       "q": "Turing wants to include machines whose builders cannot fully explain how they work.",
+       "a": "TRUE",
+       "ev": [
+        "whose manner of operation cannot be satisfactorily described by its constructors"
+       ],
+       "ex": "«We also wish to allow the possibility... cannot be satisfactorily described by its constructors». Интересно, что это почти точное описание современных нейросетей.",
+       "id": 2
+      },
+      {
+       "q": "Limiting the game to digital computers is as severe a restriction as it first appears.",
+       "a": "FALSE",
+       "ev": [
+        "This restriction appears at first sight to be a very drastic one. I shall attempt to show that it is not so in reality"
+       ],
+       "ex": "drastic = severe. Ограничение только кажется жёстким: «it is not so in reality».",
+       "id": 3
+      },
+      {
+       "q": "Turing expects that digital computers will perform badly in the game.",
+       "a": "FALSE",
+       "ev": [
+        "(contrary to my belief)"
+       ],
+       "ex": "«only be unsatisfactory if (contrary to my belief), it turns out that digital computers are unable...». Он уверен, что они справятся.",
+       "id": 4
+      },
+      {
+       "q": "Several digital computers were already operating when Turing was writing.",
+       "a": "TRUE",
+       "ev": [
+        "There are already a number of digital computers in working order"
+       ],
+       "ex": "in working order = operating; a number of = several.",
+       "id": 5
+      },
+      {
+       "q": "Most of the computers available at that time had been built by teams of engineers.",
+       "a": "NOT GIVEN",
+       "ev": [],
+       "ex": "Команды инженеров упоминаются в другом контексте, при определении «машины». Кто строил существующие компьютеры, не сказано.",
+       "id": 6
+      }
+     ]
+    },
+    {
+     "title": "Questions 7–10",
+     "kind": "gap",
+     "limit": 3,
+     "instructions": "Complete the sentences. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+     "questions": [
+      {
+       "q": "Requiring the engineers to be ______ would not solve the problem of definition.",
+       "a": "of one sex",
+       "alt": [
+        "one sex"
+       ],
+       "ev": [
+        "should be all of one sex"
+       ],
+       "ex": "«should be all of one sex». Вариант «all of one sex» — это 4 слова, больше лимита, поэтому ответ «of one sex».",
+       "id": 7
+      },
+      {
+       "q": "Producing a whole person from a single skin cell would be a remarkable ______ of biological technique.",
+       "a": "feat",
+       "ev": [
+        "a feat of biological technique"
+       ],
+       "ex": "feat = выдающееся достижение.",
+       "id": 8
+      },
+      {
+       "q": "Current interest in thinking machines has been ______ by one particular type of machine.",
+       "a": "aroused",
+       "ev": [
+        "has been aroused by a particular kind of machine"
+       ],
+       "ex": "arouse interest = вызвать интерес.",
+       "id": 9
+      },
+      {
+       "q": "Turing's real question is whether there are ______ computers that would succeed in the game.",
+       "a": "imaginable",
+       "ev": [
+        "whether there are imaginable computers which would do well"
+       ],
+       "ex": "imaginable = мыслимые, возможные в принципе.",
+       "id": 10
+      }
+     ]
+    },
+    {
+     "title": "Questions 11–12",
+     "kind": "mcq",
+     "instructions": "Choose the correct letter, A, B, C or D.",
+     "questions": [
+      {
+       "q": "Why does Turing mention rearing a person from a skin cell?",
+       "a": "B",
+       "opts": [
+        "to describe a recent scientific discovery",
+        "to show that permitting every technique leads to an unwanted result",
+        "to argue that biology is more advanced than engineering",
+        "to suggest that the engineers should all be of one sex"
+       ],
+       "ev": [
+        "This prompts us to abandon the requirement that every kind of technique should be permitted"
+       ],
+       "ex": "Если разрешить любую технику, «машиной» окажется и выращенный человек. Поэтому Тьюринг отказывается от этого требования.",
+       "id": 11
+      },
+      {
+       "q": "Why does Turing not simply test existing computers straight away?",
+       "a": "C",
+       "opts": [
+        "Not enough interrogators are available.",
+        "The conditions of the game are too difficult to satisfy.",
+        "His question concerns what computers could possibly do, not what current ones can do.",
+        "He believes the results would be unfavourable."
+       ],
+       "ev": [
+        "but whether there are imaginable computers which would do well"
+       ],
+       "ex": "«not... whether the computers at present available would do well, but whether there are imaginable computers». B противоречит тексту: «It would be easy to satisfy the conditions».",
+       "id": 12
+      }
+     ]
+    },
+    {
+     "title": "Question 13",
+     "kind": "short",
+     "limit": 1,
+     "instructions": "Choose ONE WORD ONLY from the passage.",
+     "questions": [
+      {
+       "q": "Apart from \"digital\", what other word does Turing use to describe this kind of computer?",
+       "a": "electronic",
+       "ev": [
+        "usually called an \"electronic computer\""
+       ],
+       "ex": "«usually called an \"electronic computer\" or \"digital computer\"».",
+       "id": 13
+      }
+     ]
+    }
+   ],
+   "total": 13
+  }
+ ]
+}
